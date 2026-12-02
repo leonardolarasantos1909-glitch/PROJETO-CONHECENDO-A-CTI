@@ -1,0 +1,226 @@
+.dilution-panel {
+  --dilution-ink: #30282a;
+  --dilution-border: #e6d6da;
+  --dilution-tint: #fdf6f7;
+  --dilution-accent: #98253b;
+  color: var(--dilution-ink);
+}
+
+.dilution-panel h1 {
+  font-size: clamp(1.42rem, 3vw, 2rem);
+}
+
+.dilution-notice {
+  display: grid;
+  gap: 6px;
+  margin-block: 18px 22px;
+  padding: 14px 16px;
+  border: 1px solid var(--dilution-border);
+  border-radius: 10px;
+  background: var(--dilution-tint);
+  font-size: 0.875rem;
+}
+
+.dilution-panel .dilution-notice p {
+  margin: 0;
+  color: #53434a;
+  line-height: 1.55;
+}
+
+.dilution-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.dilution-controls label {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.dilution-controls input,
+.dilution-controls select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border-color: var(--dilution-border);
+  font-weight: 400;
+}
+
+.dilution-panel .dilution-count {
+  margin-block: 14px 10px;
+  color: #624f56;
+  font-size: 0.8125rem;
+}
+
+.dilution-catalog {
+  display: grid;
+  gap: 10px;
+}
+
+.dilution-card {
+  min-width: 0;
+  border: 1px solid var(--dilution-border);
+  border-radius: 11px;
+  background: #fff;
+}
+
+.dilution-card > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 6px;
+  min-height: 48px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: var(--dilution-ink);
+  list-style: none;
+  cursor: pointer;
+}
+
+.dilution-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.dilution-card > summary::after {
+  content: "";
+  grid-area: 1 / 2;
+  width: 7px;
+  height: 7px;
+  margin: 0 3px 3px;
+  border: solid var(--dilution-accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.dilution-card[open] > summary {
+  border-bottom: 1px solid var(--dilution-border);
+  border-radius: 10px 10px 0 0;
+  background: var(--dilution-tint);
+}
+
+.dilution-card[open] > summary::after {
+  margin: 3px 3px 0;
+  transform: rotate(225deg);
+}
+
+.dilution-card > summary:focus-visible {
+  outline: 3px solid var(--dilution-accent);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  .dilution-card > summary:hover {
+    background: var(--dilution-tint);
+  }
+}
+
+.dilution-card-title,
+.dilution-field dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.dilution-card-title {
+  grid-area: 1 / 1;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.dilution-badges {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.dilution-badges:empty {
+  display: none;
+}
+
+.dilution-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #f4edf0;
+  color: #614b55;
+  font-size: 0.75rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.dilution-badge-alert {
+  background: #fff1df;
+  color: #7a420d;
+}
+
+.dilution-badge-restricted {
+  background: #f9e6ec;
+  color: #832940;
+}
+
+.dilution-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 14px;
+}
+
+.dilution-field {
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--dilution-border);
+  border-radius: 8px;
+}
+
+.dilution-field dt {
+  color: #624f56;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.dilution-field dd {
+  margin: 4px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.dilution-field-highlight {
+  background: var(--dilution-tint);
+}
+
+.dilution-field-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 620px) {
+  .dilution-panel {
+    padding: 16px;
+  }
+
+  .dilution-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dilution-controls label:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .dilution-detail-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 380px) {
+  .dilution-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

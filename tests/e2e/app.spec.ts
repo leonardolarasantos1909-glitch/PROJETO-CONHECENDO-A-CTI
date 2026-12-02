@@ -49,6 +49,53 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
     ).toBeVisible();
   }
 });
+test("Diluição preserva apresentações e filtra nomes, vias e riscos", async ({
+  page,
+}) => {
+  await page.goto("/#diluicao");
+  const catalog = page.locator(".dilution-panel");
+  const cards = catalog.locator(".dilution-card");
+  const search = catalog.getByRole("searchbox", {
+    name: "Princípio ativo ou nome comercial",
+  });
+  const route = catalog.getByLabel("Via de administração", { exact: true });
+  const risk = catalog.getByLabel("Vesicante ou irritante");
+  await expect(catalog.getByRole("status")).toContainText(
+    "193 medicamentos cadastrados",
+  );
+  await expect(cards).toHaveCount(193);
+  await expect(cards.first()).toContainText("ACETILCISTEÍNA");
+
+  await search.fill("ÁcIdO ZOLEDRONICO");
+  await expect(cards).toHaveCount(2);
+  await expect(cards.nth(0)).toContainText("Aclasta®");
+  await expect(cards.nth(1)).toContainText("Zolibbs®");
+  await route.selectOption({ label: "Intramuscular (IM)" });
+  await expect(cards).toHaveCount(0);
+  await route.selectOption({ label: "IV em infusão" });
+  await search.fill("ZOLIBBS");
+  await expect(cards).toHaveCount(1);
+  await cards.locator("summary").click();
+  await expect(cards.locator("dt")).toHaveCount(7);
+  await expect(cards.locator("dd").nth(1)).toHaveText("_");
+  await expect(cards.locator("dd").nth(2)).toContainText("Padrão HMV:");
+
+  await route.selectOption("");
+  await search.fill("");
+  await risk.selectOption("vesicante");
+  await expect(cards).toHaveCount(28);
+  await risk.selectOption("irritante");
+  await expect(cards).toHaveCount(49);
+  await risk.selectOption("");
+
+  await search.fill("albumina humana");
+  await cards.locator("summary").click();
+  await expect(cards.getByText("Campo em branco na planilha")).toBeVisible();
+  await search.fill("abelcet");
+  await expect(cards.locator(".dilution-badge")).toHaveText("Alta vigilância");
+  await search.fill("adenocard");
+  await expect(cards.locator(".dilution-badge")).toHaveText("Uso restrito");
+});
 test("favoritos, checklists, busca e armazenamento bloqueado", async ({
   page,
 }) => {

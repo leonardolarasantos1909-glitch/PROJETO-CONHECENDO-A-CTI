@@ -77,30 +77,6 @@ export function Clinical() {
     </section>
   );
 }
-export function Dilution() {
-  const [query, setQuery] = useState("");
-  return (
-    <section className="panel">
-      <h1>Tabela institucional de diluição</h1>
-      <label>
-        Medicamento ou apresentação
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
-      </label>
-      <p role="status">
-        A tabela institucional ainda precisa ser fornecida. Nenhum medicamento,
-        unidade, concentração ou observação foi preenchido por inferência.
-      </p>
-      <p>
-        Diluição não demonstra compatibilidade entre medicamentos. A consulta
-        estará disponível após inclusão e conferência da tabela original.
-      </p>
-    </section>
-  );
-}
 const integration = [
   {
     id: "responsavel",

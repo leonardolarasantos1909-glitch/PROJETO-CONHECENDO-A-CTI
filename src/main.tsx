@@ -71,11 +71,7 @@ const Clinical = lazy(() =>
     default: m.Clinical,
   })),
 );
-const Dilution = lazy(() =>
-  import("./features/knowledge/Knowledge").then((m) => ({
-    default: m.Dilution,
-  })),
-);
+const Dilution = lazy(() => import("./features/knowledge/Dilution"));
 const Integration = lazy(() =>
   import("./features/knowledge/Knowledge").then((m) => ({
     default: m.Integration,
@@ -420,7 +416,7 @@ function App() {
                     </a>
                     <a href="#diluicao">
                       <strong>Diluição</strong>
-                      <span>Tabela institucional: pendente</span>
+                      <span>Consulta de medicamentos e apresentações</span>
                     </a>
                   </section>
                   <LearningShortcuts />
