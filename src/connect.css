@@ -14,13 +14,11 @@ h3,
   font-family: Poppins, Inter, sans-serif;
 }
 .button,
-.rcp-fab,
-.rcp-arrival {
+.rcp-fab {
   background: var(--brand);
   color: white;
 }
-.button:hover,
-.rcp-arrival:hover {
+.button:hover {
   background: var(--brand-dark);
 }
 input,
@@ -40,7 +38,6 @@ textarea {
   margin: 24px 0;
 }
 .tool-form label,
-.rcp label,
 .panel > label {
   display: grid;
   gap: 6px;
@@ -57,40 +54,6 @@ textarea {
   flex-wrap: wrap;
   margin: 20px 0;
 }
-.rcp {
-  display: grid;
-  gap: 20px;
-}
-.rcp button:not(.button):not(.rcp-arrival) {
-  padding: 12px;
-  border: 1px solid #d5cdd0;
-  border-radius: 8px;
-  background: #fff;
-  color: #98253b;
-}
-.rcp-start {
-  justify-content: center;
-  min-height: 65px;
-}
-.rcp-clock {
-  font-size: 20px;
-  display: flex;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-.rcp-clock strong {
-  font-variant-numeric: tabular-nums;
-  font-size: 36px;
-}
-.rcp-arrival {
-  border-radius: 50%;
-  width: 220px;
-  height: 220px;
-  justify-self: center;
-  padding: 30px;
-  font-size: 22px;
-  font-weight: 600;
-}
 .rcp-fab {
   position: fixed;
   right: 24px;
@@ -103,12 +66,49 @@ textarea {
   z-index: 20;
   box-shadow: 0 4px 18px #98253b40;
 }
-.report {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  background: #f7f3f4;
-  padding: 16px;
-  border-radius: 8px;
+.rcp-shell {
+  min-height: 100dvh;
+  background: #fff;
+}
+.rcp-main {
+  max-width: none;
+  padding: 0;
+}
+.rcp-shell > .topbar,
+.rcp-main > .breadcrumb,
+.rcp-main > footer,
+.rcp-shell ~ .install-hint {
+  display: none;
+}
+.rcp-main > .notice {
+  max-width: 604px;
+  margin: 0 auto;
+}
+@media (max-width: 760px) {
+  .rcp-main {
+    padding-bottom: calc(63px + env(safe-area-inset-bottom));
+  }
+  .rcp-main > .notice {
+    margin-inline: 18px;
+  }
+  .rcp-mobile-nav {
+    background: #fff;
+    backdrop-filter: none;
+    border-top-color: #e2d8da;
+    padding-top: 9px;
+    padding-bottom: calc(9px + env(safe-area-inset-bottom));
+  }
+  .rcp-mobile-nav a {
+    gap: 5px;
+    color: #88656c;
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  .rcp-mobile-nav svg {
+    width: 20px;
+    height: 20px;
+    stroke-width: 1.8;
+  }
 }
 .integration-item {
   display: flex !important;
@@ -267,10 +267,6 @@ textarea {
     max-width: calc(100vw - 24px);
     max-height: 90dvh;
     overflow: auto;
-  }
-  .rcp-arrival {
-    width: 200px;
-    height: 200px;
   }
   .install-hint {
     bottom: 155px;

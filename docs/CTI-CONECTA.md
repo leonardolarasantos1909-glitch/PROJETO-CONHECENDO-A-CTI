@@ -44,7 +44,7 @@ O Playwright inicia a versão de produção na porta 4175. Execute o build antes
 - Checklist de primeiro dia existente e checklist organizacional de integração, favoritos e visitas mantidos nas chaves existentes, tolerando armazenamento bloqueado.
 - QR Code calculado localmente para a origem real da publicação, sem usar o QR da conta antiga. Orientações de instalação uma vez por navegador, com acesso permanente no rodapé.
 
-O CTI virtual é um índice navegável dos módulos reais, não uma simulação tridimensional. O RCP registra eventos, não prescreve doses nem condutas. Não há atalho por ampola sem apresentações institucionais confirmadas. O temporizador depende da execução do navegador e pode ser suspenso em segundo plano.
+O CTI virtual é um índice navegável dos módulos reais, não uma simulação tridimensional. O RCP registra eventos e permite contar ampolas já administradas, sem indicar doses, concentrações ou condutas. O temporizador depende da execução do navegador e pode ser suspenso em segundo plano.
 
 ## Pendências de conteúdo
 

@@ -10,6 +10,7 @@ import {
   ArrowRight,
   ArrowLeft,
   Stethoscope,
+  Search,
   Activity,
   ClipboardList,
   ShieldCheck,
@@ -25,6 +26,7 @@ import {
   Monitor,
   Wind,
   Syringe,
+  Pill,
   ClipboardCheck,
   Languages,
   Bookmark,
@@ -122,6 +124,7 @@ function App() {
   const [calculator, setCalculator] = useState(false);
   const [routeBase, routeQuery] = routePath.split("?");
   const [route, target] = routeBase.split("/");
+  const isRcpRoute = route === "rcp";
   const glossaryQuery = new URLSearchParams(routeQuery).get("q") ?? undefined;
   const favorites = useFavorites();
   const [clearStatus, setClearStatus] = useState("");
@@ -293,7 +296,7 @@ function App() {
             <Monitor size={19} />
             CTI virtual
           </a>
-          <a href="#rcp">
+          <a className={isRcpRoute ? "active" : ""} href="#rcp">
             <HeartPulse size={19} />
             Registro de RCP
           </a>
@@ -330,7 +333,7 @@ function App() {
         </div>
         <div className="sidebar-footer">PBL · ENFERMAGEM INTENSIVA</div>
       </aside>
-      <div className="page">
+      <div className={isRcpRoute ? "page rcp-shell" : "page"}>
         <header className="topbar">
           <a href="#inicio" className="compact-brand">
             CTI Conecta
@@ -360,7 +363,7 @@ function App() {
             </span>
           </div>
         </header>
-        <main>
+        <main className={isRcpRoute ? "rcp-main" : undefined}>
           <div className="breadcrumb">
             <a href="#inicio">Início</a>
             {route !== "inicio" && (
@@ -826,13 +829,16 @@ function App() {
           </footer>
         </main>
       </div>
-      <nav className="mobile-nav" aria-label="Navegação móvel">
+      <nav
+        className={isRcpRoute ? "mobile-nav rcp-mobile-nav" : "mobile-nav"}
+        aria-label="Navegação móvel"
+      >
         <a href="#inicio">
           <House />
           Início
         </a>
         <a href="#clinica">
-          <Stethoscope />
+          {isRcpRoute ? <Search /> : <Stethoscope />}
           Clínica
         </a>
         <a className={route === "escalas" ? "active" : ""} href="#escalas">
@@ -840,7 +846,7 @@ function App() {
           Escalas
         </a>
         <a href="#diluicao">
-          <Syringe />
+          {isRcpRoute ? <Pill /> : <Syringe />}
           Diluição
         </a>
         <a href="#projeto">
@@ -848,9 +854,11 @@ function App() {
           Projeto
         </a>
       </nav>
-      <a className="rcp-fab" href="#rcp" aria-label="Abrir registro de RCP">
-        <HeartPulse />
-      </a>
+      {!isRcpRoute && (
+        <a className="rcp-fab" href="#rcp" aria-label="Abrir registro de RCP">
+          <HeartPulse />
+        </a>
+      )}
       <InstallHint />
       {calculator && (
         <Suspense fallback={<p role="status">Abrindo calculadora…</p>}>

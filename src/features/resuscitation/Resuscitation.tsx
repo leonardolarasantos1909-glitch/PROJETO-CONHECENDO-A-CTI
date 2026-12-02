@@ -1,17 +1,44 @@
 import { useEffect, useRef, useState } from "react";
+import { Activity, ArrowLeft, History, Plus } from "lucide-react";
 import {
+  ampouleLabel,
   currentSession,
-  rememberSession,
   duration,
+  eventDescription,
+  isAmpouleCount,
   record,
+  rememberSession,
   report,
   summary,
-  type Session,
   type EventKind,
+  type RcpEvent,
+  type Session,
 } from "./session";
+import "./resuscitation.css";
+
+const historyKey = "cti-rcp-history-v1";
+const medicines = [
+  "Adrenalina",
+  "Amiodarona",
+  "Lidocaína",
+  "Sulfato de magnésio",
+];
+const eventKinds: EventKind[] = [
+  "departure",
+  "arrival",
+  "pause",
+  "resume",
+  "cycle",
+  "shock",
+  "medicine",
+  "end",
+];
+const correctableKinds: EventKind[] = ["cycle", "shock", "medicine"];
+const clock = (ms: number) => duration(ms).replace(/^0(?=\d:)/, "");
+
 function readHistory(): Session[] {
   try {
-    const data = JSON.parse(localStorage.getItem("cti-rcp-history-v1") ?? "[]");
+    const data = JSON.parse(localStorage.getItem(historyKey) ?? "[]");
     return Array.isArray(data)
       ? data
           .filter(
@@ -20,19 +47,13 @@ function readHistory(): Session[] {
               Array.isArray(s.events) &&
               s.events.length > 0 &&
               s.events.every(
-                (e: { kind: string; at: number; label?: unknown }) =>
-                  [
-                    "departure",
-                    "arrival",
-                    "pause",
-                    "resume",
-                    "cycle",
-                    "shock",
-                    "medicine",
-                    "end",
-                  ].includes(e.kind) &&
+                (e: RcpEvent) =>
+                  e &&
+                  eventKinds.includes(e.kind) &&
                   Number.isFinite(e.at) &&
-                  (e.label === undefined || typeof e.label === "string"),
+                  (e.label === undefined || typeof e.label === "string") &&
+                  (e.ampoules === undefined ||
+                    (e.kind === "medicine" && isAmpouleCount(e.ampoules))),
               ),
           )
           .slice(-30)
@@ -41,33 +62,73 @@ function readHistory(): Session[] {
     return [];
   }
 }
+
+function Timeline({ session }: { session: Session }) {
+  return (
+    <details className="rcp-disclosure rcp-timeline">
+      <summary>Ver linha do tempo ({session.events.length})</summary>
+      <ol className="rcp-event-list">
+        {session.events.map((event, index) => (
+          <li key={index}>
+            <time dateTime={new Date(event.at).toISOString()}>
+              {new Date(event.at).toLocaleTimeString("pt-BR")}
+            </time>{" "}
+            {eventDescription(event, index === 0 && event.kind === "arrival")}
+          </li>
+        ))}
+      </ol>
+    </details>
+  );
+}
+
 export default function Resuscitation() {
-  const [session, setSession] = useState<Session>(currentSession),
-    [history, setHistory] = useState(readHistory),
-    [now, setNow] = useState(Date.now()),
-    [cycle, setCycle] = useState("120"),
-    [medicine, setMedicine] = useState(""),
-    [storage, setStorage] = useState(""),
-    [sound, setSound] = useState(false),
-    [reportText, setReportText] = useState("");
-  const audio = useRef<AudioContext | null>(null),
-    alertAt = useRef(0),
-    lastAlert = useRef(0);
-  useEffect(() => rememberSession(session), [session]);
-  const arrived = session.events.some((e) => e.kind === "arrival"),
-    ended = session.events.at(-1)?.kind === "end",
-    started = session.events.length > 0,
-    active =
-      arrived &&
-      !ended &&
-      session.events
-        .filter((e) => ["arrival", "pause", "resume"].includes(e.kind))
-        .at(-1)?.kind !== "pause";
+  const [session, setSession] = useState<Session>(currentSession);
+  const [history, setHistory] = useState(readHistory);
+  const [now, setNow] = useState(Date.now);
+  const [cycle, setCycle] = useState("120");
+  const [medicine, setMedicine] = useState("");
+  const [quantity, setQuantity] = useState("");
+  const [showMedicineForm, setShowMedicineForm] = useState(false);
+  const [showHistory, setShowHistory] = useState(false);
+  const [storage, setStorage] = useState("");
+  const [sound, setSound] = useState(false);
+  const [reportText, setReportText] = useState("");
+  const heading = useRef<HTMLHeadingElement>(null);
+  const information = useRef<HTMLHeadingElement>(null);
+  const medicineInput = useRef<HTMLInputElement>(null);
+  const audio = useRef<AudioContext | null>(null);
+  const alerted = useRef(false);
+
+  const recentEvents = [...session.events].reverse();
+  const arrived = session.events.some((event) => event.kind === "arrival");
+  const ended = session.events.at(-1)?.kind === "end";
+  const started = session.events.length > 0;
+  const traveling = started && !arrived && !ended;
+  const live = arrived && !ended;
+  const active =
+    live &&
+    recentEvents.find((event) =>
+      ["arrival", "pause", "resume"].includes(event.kind),
+    )?.kind !== "pause";
+  const lastCycle = recentEvents.find((event) => event.kind === "cycle");
+  const correction = recentEvents.find((event) =>
+    correctableKinds.includes(event.kind),
+  );
   const stats = summary(session, now);
+  const cycleSeconds = Number(cycle);
+  const validCycle =
+    Number.isInteger(cycleSeconds) &&
+    cycleSeconds >= 10 &&
+    cycleSeconds <= 3600;
+  const timeLeft = Math.max(0, cycleSeconds * 1000 - stats.compressionInCycle);
+  const validQuantity = quantity === "" || isAmpouleCount(Number(quantity));
+
+  useEffect(() => rememberSession(session), [session]);
   useEffect(() => {
+    if (!started || ended) return;
     const id = setInterval(() => setNow(Date.now()), 250);
     return () => clearInterval(id);
-  }, []);
+  }, [started, ended]);
   useEffect(
     () => () => {
       void audio.current?.close();
@@ -75,33 +136,43 @@ export default function Resuscitation() {
     [],
   );
   useEffect(() => {
-    const seconds = Number(cycle);
-    if (!active || !Number.isFinite(seconds) || seconds < 10 || seconds > 3600)
+    alerted.current = false;
+  }, [session.id, lastCycle, cycleSeconds]);
+  useEffect(() => {
+    const context = audio.current;
+    if (
+      !active ||
+      !validCycle ||
+      timeLeft !== 0 ||
+      alerted.current ||
+      !sound ||
+      context?.state !== "running"
+    )
       return;
-    const index = Math.floor(
-      (stats.compression - alertAt.current) / 1000 / seconds,
-    );
-    if (index > lastAlert.current) {
-      lastAlert.current = index;
-      if (sound && audio.current?.state === "running") {
-        const oscillator = audio.current.createOscillator(),
-          gain = audio.current.createGain();
-        gain.gain.value = 0.12;
-        oscillator.connect(gain);
-        gain.connect(audio.current.destination);
-        oscillator.start();
-        oscillator.stop(audio.current.currentTime + 0.4);
-      }
-    }
-  }, [now, active, cycle, sound, stats.compression]);
-  function add(kind: EventKind, label?: string) {
-    const next = record(session, kind, Date.now(), label);
+
+    alerted.current = true;
+    const oscillator = context.createOscillator();
+    const gain = context.createGain();
+    gain.gain.value = 0.12;
+    oscillator.connect(gain);
+    gain.connect(context.destination);
+    oscillator.start();
+    oscillator.stop(context.currentTime + 0.4);
+  }, [active, cycleSeconds, lastCycle, sound, timeLeft, validCycle]);
+  useEffect(() => {
+    if (showMedicineForm) medicineInput.current?.focus();
+  }, [showMedicineForm]);
+
+  function add(kind: EventKind, label?: string, ampoules?: number) {
+    const at = Date.now();
+    const next = record(session, kind, at, label, ampoules);
     setSession(next);
+    setNow(at);
     if (kind === "end") {
       const updated = [...history, next].slice(-30);
       setHistory(updated);
       try {
-        localStorage.setItem("cti-rcp-history-v1", JSON.stringify(updated));
+        localStorage.setItem(historyKey, JSON.stringify(updated));
         setStorage("Histórico salvo neste navegador.");
       } catch {
         setStorage(
@@ -110,6 +181,7 @@ export default function Resuscitation() {
       }
     }
   }
+
   function download(s: Session) {
     const text = report(s);
     setReportText(text);
@@ -122,171 +194,462 @@ export default function Resuscitation() {
     a.click();
     setTimeout(() => URL.revokeObjectURL(href), 1000);
   }
+
+  function focusSection(element: HTMLHeadingElement | null) {
+    element?.scrollIntoView({ block: "start" });
+    element?.focus({ preventScroll: true });
+  }
+
   return (
-    <section className="rcp panel">
-      <h1>Registro de RCP</h1>
-      {!started ? (
-        <button className="button rcp-start" onClick={() => add("departure")}>
-          Iniciar deslocamento
+    <section className="rcp-page">
+      <header className="rcp-header">
+        <a className="rcp-home" href="#inicio">
+          <ArrowLeft size={20} aria-hidden="true" /> Início
+        </a>
+        <h1 ref={heading} tabIndex={-1}>
+          RCP
+        </h1>
+        <button
+          type="button"
+          className="rcp-info-link"
+          onClick={() => focusSection(information.current)}
+        >
+          Informações
         </button>
-      ) : (
-        <>
-          <div className="rcp-clock">
-            {arrived ? "Após chegada" : "Deslocamento"}{" "}
-            <strong>{duration(arrived ? stats.after : stats.travel)}</strong>
+      </header>
+
+      {!started && (
+        <div className="rcp-idle">
+          <button
+            type="button"
+            className="rcp-start-circle"
+            onClick={() => add("departure")}
+          >
+            <span>
+              Iniciar
+              <br />
+              deslocamento
+            </span>
+          </button>
+          <button
+            type="button"
+            className="rcp-primary rcp-direct"
+            onClick={() => add("arrival")}
+          >
+            Já estou no local — iniciar compressões
+          </button>
+        </div>
+      )}
+
+      {traveling && (
+        <div className="rcp-travel">
+          <div className="rcp-travel-clock">
+            <span>Tempo de deslocamento</span>
+            <strong>{clock(stats.travel)}</strong>
           </div>
-          {!arrived && !ended && (
-            <button className="rcp-arrival" onClick={() => add("arrival")}>
-              Cheguei — iniciar compressões
-            </button>
-          )}
-          {arrived && !ended && (
-            <>
-              <div className="tool-actions">
-                <button
-                  className="button"
-                  onClick={() => add(active ? "pause" : "resume")}
-                >
-                  {active ? "Pausar compressões" : "Retomar compressões"}
-                </button>
-                <button onClick={() => add("cycle")}>
-                  Registrar ciclo ({stats.cycles})
-                </button>
-                <button onClick={() => add("shock")}>
-                  Registrar choque ({stats.shocks})
-                </button>
-              </div>
-              <label>
-                Ciclo de aviso (segundos)
-                <input
-                  type="number"
-                  min="10"
-                  max="3600"
-                  value={cycle}
-                  onChange={(e) => {
-                    setCycle(e.target.value);
-                    alertAt.current = stats.compression;
-                    lastAlert.current = 0;
-                  }}
-                />
-              </label>
-              {(!Number.isFinite(Number(cycle)) ||
-                Number(cycle) < 10 ||
-                Number(cycle) > 3600) && (
-                <p role="alert">
-                  Use um intervalo de 10 a 3600 segundos para o aviso.
-                </p>
-              )}
+          <button
+            type="button"
+            className="rcp-arrival-circle"
+            aria-label="Cheguei — iniciar compressões"
+            onClick={() => add("arrival")}
+          >
+            <strong>Cheguei</strong>
+            <span>
+              Iniciar
+              <br />
+              compressões
+            </span>
+          </button>
+          <button
+            type="button"
+            className="rcp-link rcp-end-travel"
+            onClick={() => add("end")}
+          >
+            Encerrar deslocamento
+          </button>
+        </div>
+      )}
+
+      {live && (
+        <div className="rcp-live">
+          <div className="rcp-live-summary">
+            <p>
+              RCP <strong>{clock(stats.after)}</strong>
+            </p>
+            <p title="Fração de compressão torácica">
+              FCT estimada{" "}
+              <strong>{stats.after ? Math.round(stats.fraction) : 100}%</strong>
+            </p>
+          </div>
+          <div className="rcp-metrics">
+            <div className="rcp-metric">
+              <span>Tempo restante do ciclo</span>
+              <strong>
+                {validCycle ? clock(Math.ceil(timeLeft / 1000) * 1000) : "–:––"}
+              </strong>
+            </div>
+            <div className="rcp-metric">
+              <span>Ciclos marcados</span>
+              <strong>{stats.cycles}</strong>
               <button
-                onClick={async () => {
-                  try {
-                    audio.current ??= new AudioContext();
-                    await audio.current.resume();
-                    setSound(true);
-                  } catch {
-                    setSound(false);
-                  }
-                }}
+                type="button"
+                className="rcp-metric-action"
+                onClick={() => add("cycle")}
               >
-                {sound ? "Áudio autorizado" : "Autorizar aviso sonoro"}
-              </button>
-              <form
-                onSubmit={(e) => {
-                  e.preventDefault();
-                  if (medicine.trim()) {
-                    add("medicine", medicine);
-                    setMedicine("");
-                  }
-                }}
-              >
-                <label>
-                  Medicamento registrado (sem dados do paciente)
-                  <input
-                    value={medicine}
-                    maxLength={80}
-                    onChange={(e) => setMedicine(e.target.value)}
-                  />
-                </label>
-                <button className="secondary" disabled={!medicine.trim()}>
-                  Registrar administração
-                </button>
-              </form>
-              <ul>
-                {Object.entries(stats.medicines).map(([name, n]) => (
-                  <li key={name}>
-                    <button onClick={() => add("medicine", name)}>
-                      {name}: {n} registros — registrar novamente
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}{" "}
-          {!ended && (
-            <button className="secondary" onClick={() => add("end")}>
-              Encerrar sessão
-            </button>
-          )}
-          {ended && (
-            <div className="tool-actions">
-              <button className="button" onClick={() => download(session)}>
-                Gerar relatório
-              </button>
-              <button
-                onClick={() => {
-                  setSession({ id: crypto.randomUUID(), events: [] });
-                  setReportText("");
-                  alertAt.current = 0;
-                  lastAlert.current = 0;
-                }}
-              >
-                Iniciar nova RCP
+                <Plus aria-hidden="true" /> <span>Próximo ciclo</span>
               </button>
             </div>
-          )}
-        </>
-      )}
-      <p>
-        Compressões: {duration(stats.compression)} · Pausas:{" "}
-        {duration(stats.pause)} · Fração manual: {stats.fraction.toFixed(1)}%
-      </p>
-      {reportText && (
-        <pre className="report" tabIndex={0}>
-          {reportText}
-        </pre>
-      )}
-      <h2>Histórico de sessões encerradas</h2>
-      {history.length === 0 ? (
-        <p>Nenhuma sessão encerrada neste navegador.</p>
-      ) : (
-        history.map((s) => (
-          <button key={s.id} onClick={() => download(s)}>
-            Relatório de {new Date(s.events[0].at).toLocaleString("pt-BR")}
+            <div className="rcp-metric">
+              <span>Choques registrados</span>
+              <strong>{stats.shocks}</strong>
+              <button
+                type="button"
+                className="rcp-metric-action"
+                onClick={() => add("shock")}
+              >
+                <Plus aria-hidden="true" /> <span>Registrar choque</span>
+              </button>
+            </div>
+          </div>
+          <button
+            type="button"
+            className="rcp-primary rcp-pause"
+            onClick={() => add(active ? "pause" : "resume")}
+          >
+            {active ? "Pausar compressões" : "Retomar compressões"}
           </button>
-        ))
+
+          <section className="rcp-medicines">
+            <h2>Medicamentos</h2>
+            <div className="rcp-medicine-grid">
+              {medicines.map((name) => {
+                const count = stats.medicines[name] ?? 0;
+                return (
+                  <button
+                    type="button"
+                    className="rcp-medicine-card"
+                    key={name}
+                    onClick={() => add("medicine", name, 1)}
+                  >
+                    <span className="rcp-medicine-name">
+                      <span>
+                        {name === "Sulfato de magnésio" ? (
+                          <>
+                            Sulfato de
+                            <br />
+                            magnésio
+                          </>
+                        ) : (
+                          name
+                        )}
+                      </span>
+                      <span
+                        className="rcp-medicine-badge"
+                        aria-label={ampouleLabel(stats.ampoules[name] ?? 0)}
+                      >
+                        {stats.ampoules[name] ?? 0}
+                      </span>
+                    </span>
+                    <span className="rcp-medicine-records">
+                      {count} {count === 1 ? "registro" : "registros"}
+                    </span>
+                    <span className="rcp-medicine-action">
+                      <Plus aria-hidden="true" /> 1 ampola
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+            <button
+              type="button"
+              className="rcp-link rcp-other-medicine"
+              aria-expanded={showMedicineForm}
+              aria-controls="rcp-medicine-form"
+              onClick={() => setShowMedicineForm(!showMedicineForm)}
+            >
+              Registrar outra quantidade ou medicamento
+            </button>
+            <form
+              id="rcp-medicine-form"
+              className="rcp-form"
+              hidden={!showMedicineForm}
+              onSubmit={(event) => {
+                event.preventDefault();
+                if (!medicine.trim() || !validQuantity) return;
+                const label =
+                  medicines.find(
+                    (name) =>
+                      name.toLowerCase() === medicine.trim().toLowerCase(),
+                  ) ?? medicine.trim();
+                add(
+                  "medicine",
+                  label,
+                  quantity === "" ? undefined : Number(quantity),
+                );
+                setMedicine("");
+                setQuantity("");
+              }}
+            >
+              <label>
+                Medicamento registrado
+                <input
+                  ref={medicineInput}
+                  list="rcp-medicine-names"
+                  value={medicine}
+                  maxLength={80}
+                  required
+                  onChange={(event) => setMedicine(event.target.value)}
+                />
+                <datalist id="rcp-medicine-names">
+                  {medicines.map((name) => (
+                    <option key={name} value={name} />
+                  ))}
+                </datalist>
+              </label>
+              <label>
+                Quantidade de ampolas (opcional)
+                <input
+                  type="number"
+                  min="1"
+                  step="1"
+                  value={quantity}
+                  onChange={(event) => setQuantity(event.target.value)}
+                />
+              </label>
+              <button
+                className="rcp-primary"
+                disabled={!medicine.trim() || !validQuantity}
+              >
+                Registrar administração
+              </button>
+            </form>
+          </section>
+
+          <details className="rcp-disclosure rcp-other-events">
+            <summary>Outros eventos e correções</summary>
+            <div className="rcp-content">
+              <p>
+                Compressões {clock(stats.compression)} · Pausas{" "}
+                {clock(stats.pause)}
+              </p>
+              {Object.entries(stats.medicines)
+                .filter(([name]) => !medicines.includes(name))
+                .map(([name, count]) => (
+                  <button
+                    type="button"
+                    className="rcp-link"
+                    key={name}
+                    onClick={() => add("medicine", name)}
+                  >
+                    {name} ({count}) · registrar novamente
+                  </button>
+                ))}
+              <button
+                type="button"
+                className="rcp-link"
+                disabled={!correction}
+                onClick={() =>
+                  setSession({
+                    ...session,
+                    events: session.events.filter(
+                      (event) => event !== correction,
+                    ),
+                  })
+                }
+              >
+                Desfazer último registro de ciclo, choque ou medicamento
+              </button>
+            </div>
+          </details>
+
+          <Timeline session={session} />
+          <button
+            type="button"
+            className="rcp-primary rcp-end-session"
+            onClick={() => add("end")}
+          >
+            Encerrar sessão
+          </button>
+        </div>
       )}
-      {storage && <p role="status">{storage}</p>}
-      <button
-        onClick={() => {
-          setHistory([]);
-          try {
-            localStorage.removeItem("cti-rcp-history-v1");
-          } catch {
-            setStorage("Não foi possível apagar o armazenamento.");
-          }
-        }}
-      >
-        Apagar histórico de RCP
-      </button>
-      <p className="muted">
-        Registro manual, sem prescrição ou orientação de condutas. Não informe
-        identificadores de pacientes. Não há apresentações institucionais
-        confirmadas: nenhum atalho de ampola, dose ou concentração foi criado.
-        Sessões em andamento ficam apenas na memória; sessões encerradas são
-        salvas localmente quando permitido. O aviso depende do áudio autorizado
-        e da execução do navegador; não substitui um temporizador clínico
-        dedicado.
-      </p>
+
+      {ended && (
+        <section className="rcp-content">
+          <h2>Sessão encerrada</h2>
+          <p>
+            Deslocamento {clock(stats.travel)} · Compressões{" "}
+            {clock(stats.compression)} · Pausas {clock(stats.pause)}
+          </p>
+          <Timeline session={session} />
+          <div className="rcp-actions">
+            <button
+              type="button"
+              className="rcp-primary"
+              onClick={() => download(session)}
+            >
+              Gerar relatório
+            </button>
+            <button
+              type="button"
+              className="rcp-link"
+              onClick={() => {
+                setSession({ id: crypto.randomUUID(), events: [] });
+                setReportText("");
+                setStorage("");
+                setMedicine("");
+                setQuantity("");
+                setShowMedicineForm(false);
+                focusSection(heading.current);
+              }}
+            >
+              Iniciar nova RCP
+            </button>
+          </div>
+        </section>
+      )}
+
+      <section className="rcp-options">
+        <h2 ref={information} tabIndex={-1}>
+          Informações e opções
+        </h2>
+        <details className="rcp-disclosure">
+          <summary>Registro manual · sem validação clínica</summary>
+          <div className="rcp-content">
+            <p>
+              Registre os eventos da sessão sem informar identificadores de
+              pacientes. A FCT estimada é a proporção do tempo de RCP registrada
+              como compressões.
+            </p>
+            <p>
+              Sessões em andamento ficam apenas na memória. Sessões encerradas
+              são salvas localmente quando permitido.
+            </p>
+          </div>
+        </details>
+
+        <div className="rcp-tabs">
+          <button
+            type="button"
+            className="rcp-tab rcp-tab-current"
+            onClick={() => focusSection(heading.current)}
+          >
+            <Activity aria-hidden="true" />{" "}
+            {started && !ended ? "Sessão em andamento" : "Sessão"}
+          </button>
+          {!traveling && (
+            <button
+              type="button"
+              className="rcp-tab"
+              aria-expanded={showHistory}
+              aria-controls="rcp-history"
+              onClick={() => setShowHistory(!showHistory)}
+            >
+              <History aria-hidden="true" /> Histórico ({history.length})
+            </button>
+          )}
+        </div>
+        {!traveling && (
+          <div id="rcp-history" className="rcp-content" hidden={!showHistory}>
+            {history.length === 0 ? (
+              <p>Nenhuma sessão encerrada neste navegador.</p>
+            ) : (
+              <>
+                {history.map((item) => (
+                  <button
+                    type="button"
+                    className="rcp-link"
+                    key={item.id}
+                    onClick={() => download(item)}
+                  >
+                    Relatório de{" "}
+                    {new Date(item.events[0].at).toLocaleString("pt-BR")}
+                  </button>
+                ))}
+                <button
+                  type="button"
+                  className="rcp-link"
+                  onClick={() => {
+                    try {
+                      localStorage.removeItem(historyKey);
+                      setHistory([]);
+                      setStorage("Histórico apagado neste navegador.");
+                    } catch {
+                      setStorage("Não foi possível apagar o armazenamento.");
+                    }
+                  }}
+                >
+                  Apagar histórico de RCP
+                </button>
+              </>
+            )}
+          </div>
+        )}
+
+        {!traveling && (
+          <>
+            <details className="rcp-disclosure">
+              <summary>Ajustar duração do ciclo</summary>
+              <div className="rcp-form">
+                <label>
+                  Duração do ciclo (segundos)
+                  <input
+                    type="number"
+                    min="10"
+                    max="3600"
+                    value={cycle}
+                    onChange={(event) => setCycle(event.target.value)}
+                  />
+                </label>
+                {!validCycle && (
+                  <p role="alert">
+                    Use um intervalo de 10 a 3600 segundos para o aviso.
+                  </p>
+                )}
+                <button
+                  type="button"
+                  className="rcp-link"
+                  disabled={sound}
+                  onClick={async () => {
+                    try {
+                      audio.current ??= new AudioContext();
+                      await audio.current.resume();
+                      setSound(true);
+                    } catch {
+                      setSound(false);
+                    }
+                  }}
+                >
+                  {sound ? "Áudio autorizado" : "Autorizar aviso sonoro"}
+                </button>
+                <p>
+                  O aviso depende da execução do navegador e do áudio
+                  autorizado.
+                </p>
+              </div>
+            </details>
+            <details className="rcp-disclosure">
+              <summary>Sobre os registros de medicamentos</summary>
+              <div className="rcp-content">
+                <p>
+                  Os atalhos registram ampolas já administradas. A quantidade
+                  serve apenas para o registro manual, sem indicação de dose ou
+                  concentração.
+                </p>
+              </div>
+            </details>
+          </>
+        )}
+        {storage && (
+          <p className="rcp-status" role="status">
+            {storage}
+          </p>
+        )}
+        {reportText && (
+          <pre className="rcp-report" tabIndex={0}>
+            {reportText}
+          </pre>
+        )}
+      </section>
     </section>
   );
 }

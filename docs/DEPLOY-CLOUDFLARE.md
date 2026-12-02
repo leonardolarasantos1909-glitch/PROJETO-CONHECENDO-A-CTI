@@ -1,45 +1,34 @@
-# Publicação do CTI Conecta em outra conta Cloudflare
+# Publicação automática do CTI Conecta
 
-O `wrangler.jsonc` publica `dist/` como assets estáticos, sem backend. Nome de destino informado: `projeto-cti-conect`. Não há `account_id`, token, rota ou domínio herdados na configuração. Se esse nome se referia à conta e não ao Worker, ajuste `name` antes de publicar.
+O Worker existente `projeto-cit-conecta` publica os arquivos estáticos de `dist/`. Alterações na branch `main` disparam o deploy quando o repositório está conectado ao Worker pelo Workers Builds. [CTI Conecta em produção](https://projeto-cit-conecta.leonardolara-santos1909.workers.dev/)
 
-## Pelo painel Workers Builds
+## Configuração do Worker existente
 
-Na **nova conta**, autorize o GitHub e conecte `leonardolarasantos1909-glitch/PROJETO-CONHECENDO-A-CTI`:
+No painel do Cloudflare, abra **Workers e Pages → projeto-cit-conecta → Configurações → Build**. Conecte ou confira a integração do GitHub nesse Worker.
 
 | Configuração | Valor |
 | --- | --- |
+| Repositório GitHub | `leonardolarasantos1909-glitch/PROJETO-CONHECENDO-A-CTI` |
 | Branch de produção | `main` |
 | Diretório raiz | Raiz do repositório |
 | Node.js | `24` |
-| Build | `npm run build` |
-| Deploy | `npx wrangler deploy` |
+| Comando de build no painel | Deixar em branco |
+| Comando de deploy | `npm run deploy` |
 | Assets | `dist/` (declarado no Wrangler) |
-| Worker | `projeto-cti-conect` |
 
-A plataforma instala pelo lockfile. O Wrangler também executa `npm run build`, permitindo o deploy direto a partir de `npm ci`. No painel haverá um segundo build; isso é intencional para que o comando de deploy isolado seja reproduzível. A integração do painel deve usar autorização da conta nova, sem copiar credenciais antigas.
+O Workers Builds instala as dependências a partir de `package-lock.json`. Ao executar `npm run deploy`, o Wrangler roda `npm run build` uma vez conforme o `wrangler.jsonc` e envia os arquivos gerados. A autorização do GitHub e o acesso do Workers Builds ao Worker são administrados pelo painel do Cloudflare.
 
-## Pela linha de comando
+## Validação local
 
 ```sh
 npm ci
-npm test
-npm run typecheck
 npm run build
+npm test
 npm run deploy:check
-npx wrangler login
-npx wrangler whoami
-npm run deploy
 ```
 
-Confira a conta exibida por `whoami` antes do deploy. Em CI externo, configure **somente nos segredos seguros do provedor** `CLOUDFLARE_API_TOKEN` (permissão Workers Scripts Edit na conta de destino) e `CLOUDFLARE_ACCOUNT_ID` dessa conta. Não envie tokens pelo chat nem os grave em arquivos versionados. O app estático não requer variáveis, segredos, D1, R2 ou KV. O painel Workers Builds gerencia a autenticação da sua integração.
+## Conferência após publicar
 
-## Conferência obrigatória após publicar
-
-1. Confira status de sucesso e commit no painel da conta nova. Copie o endereço criado pelo Cloudflare; não deduza o subdomínio da conta.
-2. Abra esse endereço e confirme “CTI Conecta”, identidade vermelha e entrada direta.
-3. Teste `/#clinica`, `/#escalas`, `/#diluicao`, `/#biblioteca`, `/clinica` e atualização da página.
-4. Abra um PDF e teste páginas, busca e download. Confira calculadora/gotejamento, favoritos, checklists e registro/relatório de RCP.
-5. Confira manifest, ícones, instalação em iPhone/Android e o QR Code da página Projeto. Teste o QR em outro aparelho antes de distribuir.
-6. Aguarde ativação do service worker e teste os materiais já armazenados offline. Apostilas são armazenadas sob demanda. Navegadores podem remover caches.
-
-Não substitua o endereço do site antigo ou seus QR Codes antes dessa conferência. As chaves de armazenamento local foram preservadas; dados de outra origem não migram automaticamente. Os ZIPs antigos de `downloads/` são históricos e não contêm esta versão. Gere a publicação a partir do build atual.
+1. Em **Deployments**, confira se o build de produção terminou com sucesso e se o SHA corresponde ao commit em `main`.
+2. Abra a URL de produção e teste `/#rcp`, incluindo começo direto, deslocamento, registro de eventos e relatório.
+3. Confira a navegação, os PDFs, o manifesto, os ícones e o QR Code na página Projeto. Teste a leitura offline após a ativação do service worker. As apostilas entram no cache sob demanda.

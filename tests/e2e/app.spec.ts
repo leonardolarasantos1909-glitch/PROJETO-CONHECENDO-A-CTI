@@ -121,9 +121,47 @@ test("registro de RCP e nova sessão preservam histórico", async ({ page }) => 
   await expect(
     page.getByRole("button", { name: "Iniciar deslocamento", exact: true }),
   ).toBeVisible();
+  await page
+    .getByRole("button", { name: "Histórico (1)", exact: true })
+    .click();
   await expect(page.getByRole("button", { name: /Relatório de/ })).toHaveCount(
     1,
   );
+});
+
+test("RCP direta registra ampolas, reinicia o ciclo e permite corrigir o último registro", async ({
+  page,
+}) => {
+  await page.clock.install({ time: new Date("2026-12-02T12:00:00Z") });
+  await page.goto("/#rcp");
+  await page
+    .getByRole("button", { name: "Já estou no local — iniciar compressões" })
+    .click();
+  const metrics = page.locator(".rcp-metrics");
+  await page.clock.fastForward(3000);
+  await expect(metrics.getByText(/1:5[67]/)).toBeVisible();
+  await page.getByRole("button", { name: "Próximo ciclo" }).click();
+  await expect(metrics.getByText("2:00")).toBeVisible();
+
+  const adrenaline = page.getByRole("button", { name: /Adrenalina/ });
+  await adrenaline.click();
+  await expect(adrenaline.getByText("1 registro")).toBeVisible();
+  await page
+    .getByRole("button", { name: "Registrar outra quantidade ou medicamento" })
+    .click();
+  await page.getByLabel("Medicamento registrado").fill("adrenalina");
+  await page.getByLabel("Quantidade de ampolas (opcional)").fill("2");
+  await page.getByRole("button", { name: "Registrar administração" }).click();
+  await expect(adrenaline.getByText("2 registros")).toBeVisible();
+  await expect(adrenaline.getByText("3", { exact: true })).toBeVisible();
+  await page.getByText("Ver linha do tempo (4)").click();
+  await expect(
+    page.getByText("Medicamento registrado: Adrenalina · 2 ampolas"),
+  ).toBeVisible();
+  await page.getByText("Outros eventos e correções").click();
+  await page.getByRole("button", { name: /Desfazer último registro/ }).click();
+  await expect(adrenaline.getByText("1 registro")).toBeVisible();
+  await expect(page.getByText("Ver linha do tempo (3)")).toBeVisible();
 });
 test("PDF real, navegação, zoom e download", async ({ page }) => {
   await page.goto("/#biblioteca");

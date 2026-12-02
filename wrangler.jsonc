@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "projeto-cti-conect",
+  "name": "projeto-cit-conecta",
   "compatibility_date": "2026-11-16",
   "build": {
     "command": "npm run build",

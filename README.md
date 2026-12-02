@@ -2,7 +2,7 @@
 
 Conectando conhecimento ao cuidado intensivo. **Aprender, acolher e cuidar.**
 
-A versão atual usa React, TypeScript, Vite, React Router e Cloudflare Workers. Consulte o [guia atual de desenvolvimento, funcionalidades e pendências](docs/CTI-CONECTA.md) e as [instruções de publicação na nova conta Cloudflare](docs/DEPLOY-CLOUDFLARE.md).
+A versão atual usa React, TypeScript, Vite, React Router e Cloudflare Workers. Consulte o [guia de desenvolvimento, funcionalidades e pendências](docs/CTI-CONECTA.md) e as [instruções de publicação automática com Workers Builds](docs/DEPLOY-CLOUDFLARE.md).
 
 ```sh
 npm ci
@@ -25,7 +25,7 @@ Protótipo PWA educativo, em português, para acolhimento de estagiários de Té
 
 ## Acesso ao protótipo e QR Code
 
-Endereço de teste informado pelo autor: https://proud-math-302f.conhecendoacti.workers.dev/ . O QR Code usa a página inicial, sem o fragmento `#acolhimento`.
+O QR Code usa a página inicial do endereço em que o app está aberto. [Produção do CTI Conecta](https://projeto-cit-conecta.leonardolara-santos1909.workers.dev/)
 
 - [QR Code em PNG](downloads/qr-conhecendo-a-cti.png).
 - [Cartaz A4 em PDF](downloads/cartaz-conhecendo-a-cti.pdf).

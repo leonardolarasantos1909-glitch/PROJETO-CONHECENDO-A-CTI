@@ -27,7 +27,7 @@ it("separa deslocamento, compressões e pausa no relatório", () => {
 });
 it("rejeita sequência impossível e preserva sessões anteriores", () => {
   const s: Session = { id: "a", events: [] };
-  expect(() => record(s, "arrival", 0)).toThrow();
+  expect(() => record(s, "shock", 0)).toThrow();
   const traveling = record(s, "departure", 0);
   expect(() => record(traveling, "pause", 1)).toThrow();
   const arrived = record(traveling, "arrival", 10);
@@ -35,4 +35,21 @@ it("rejeita sequência impossível e preserva sessões anteriores", () => {
   expect(() => record(arrived, "medicine", 20, " ")).toThrow();
   expect(() => record(arrived, "pause", 5)).toThrow();
   expect(s.events).toHaveLength(0);
+});
+
+it("inicia sem deslocamento e contabiliza apenas compressões do ciclo e ampolas informadas", () => {
+  let s = record({ id: "direct", events: [] }, "arrival", 1000);
+  s = record(s, "cycle", 5000);
+  s = record(s, "pause", 7000);
+  s = record(s, "medicine", 8000, "Adrenalina");
+  s = record(s, "medicine", 9000, "Adrenalina", 2);
+  s = record(s, "resume", 10000);
+  s = record(s, "end", 13000);
+  const stats = summary(s);
+  expect(stats.travel).toBe(0);
+  expect(stats.compressionInCycle).toBe(5000);
+  expect(stats.medicines.Adrenalina).toBe(2);
+  expect(stats.ampoules.Adrenalina).toBe(2);
+  expect(report(s)).toContain("Início das compressões");
+  expect(report(s)).toContain("Adrenalina: 2 registros · 2 ampolas");
 });
