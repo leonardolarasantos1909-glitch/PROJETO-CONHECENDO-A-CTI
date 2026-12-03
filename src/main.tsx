@@ -4,6 +4,7 @@ import InstallHint from "./InstallHint";
 import { createRoot } from "react-dom/client";
 import {
   HeartPulse,
+  HeartHandshake,
   House,
   BookOpen,
   ArrowUpRight,
@@ -392,6 +393,21 @@ function App() {
               <HomeSearch query={query} onQueryChange={setQuery} />
               {!query.trim() && (
                 <>
+                  {route === "inicio" && (
+                    <a
+                      className="materials-shortcut home-visitor-folder"
+                      href={`#pdf/${visitorFolder.id}`}
+                    >
+                      <span className="pdf-icon" aria-hidden="true">
+                        <HeartHandshake size={23} />
+                      </span>
+                      <span>
+                        <strong>{visitorFolder.title}</strong>
+                        <span>Folder para familiares e visitantes do CTI</span>
+                      </span>
+                      <ArrowRight size={20} aria-hidden="true" />
+                    </a>
+                  )}
                   <section className="connect-intro">
                     <h1 ref={title} tabIndex={-1}>
                       CTI Conecta

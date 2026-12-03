@@ -210,12 +210,14 @@ test("RCP direta registra ampolas, reinicia o ciclo e permite corrigir o último
   await expect(adrenaline.getByText("1 registro")).toBeVisible();
   await expect(page.getByText("Ver linha do tempo (3)")).toBeVisible();
 });
-test("folder para visitantes na Biblioteca e em Acolhimento", async ({
+test("folder para visitantes no Início, na Biblioteca e em Acolhimento", async ({
   page,
 }) => {
-  await page.goto("/#acolhimento");
+  await page.goto("/");
   await page
-    .getByRole("link", { name: "Acolher também é cuidar", exact: true })
+    .getByRole("link", {
+      name: /Acolher também é cuidar.*Folder para familiares/,
+    })
     .click();
   await expect(
     page.getByRole("heading", { name: "Acolher também é cuidar", exact: true }),
@@ -233,6 +235,11 @@ test("folder para visitantes na Biblioteca e em Acolhimento", async ({
   expect((await download).suggestedFilename()).toBe(
     "Folder_Acolher_tambem_e_cuidar.pdf",
   );
+
+  await page.goto("/#acolhimento");
+  await expect(
+    page.getByRole("link", { name: "Acolher também é cuidar", exact: true }),
+  ).toHaveAttribute("href", "#pdf/acolher-tambem-e-cuidar");
 
   await page.goto("/#biblioteca/acolher-tambem-e-cuidar");
   const card = page.getByRole("article", {

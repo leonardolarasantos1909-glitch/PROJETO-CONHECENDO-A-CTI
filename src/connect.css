@@ -349,6 +349,35 @@ textarea {
   outline-offset: 4px;
 }
 
+.materials-shortcut.home-visitor-folder {
+  margin-top: 0;
+  border-color: #e6bfc8;
+  background: #fdf1f4;
+  color: var(--brand-dark);
+}
+.materials-shortcut.home-visitor-folder:hover {
+  border-color: #c7818e;
+  background: #fbe8ee;
+}
+.home-visitor-folder > .pdf-icon {
+  background: var(--brand);
+  color: #fff;
+}
+.home-visitor-folder > span:nth-child(2) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.home-visitor-folder strong {
+  color: #682333;
+  font-size: clamp(0.9rem, 1.5vw, 1.0625rem);
+  line-height: 1.35;
+}
+.home-visitor-folder > span > span {
+  color: #63474e;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
 .connect-intro {
   margin: 24px 0;
   color: #303036;
