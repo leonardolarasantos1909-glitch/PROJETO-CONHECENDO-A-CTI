@@ -2,10 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { appPdfs, findAppPdf, pdfReaderLink, validPdfPage } from './pdf-catalog';
 
 describe('Acesso aos PDFs originais', () => {
-  it('permite somente os sete documentos do catálogo preservado', () => {
-    expect(appPdfs).toHaveLength(7);
-    expect(new Set(appPdfs.map(item => item.id)).size).toBe(7);
+  it('permite somente os oito documentos cadastrados', () => {
+    expect(appPdfs).toHaveLength(8);
+    expect(new Set(appPdfs.map(item => item.id)).size).toBe(appPdfs.length);
     expect(findAppPdf('curativos-feridas')?.pages).toBe(33);
+    expect(findAppPdf('acolher-tambem-e-cuidar')?.pages).toBe(2);
     for (const id of [undefined, 'desconhecido', '__proto__', '../../outro.pdf', 'https://exemplo.com']) expect(findAppPdf(id)).toBeUndefined();
     for (const item of appPdfs) {
       expect(item.href).toMatch(/^\/materiais\/(?:apostilas\/)?[a-z0-9-]+\.pdf$/);

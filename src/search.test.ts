@@ -58,9 +58,10 @@ describe('Busca por nome e assunto', () => {
   it('indexa cada nome do catálogo uma vez e mantém todos os destinos dentro do app', () => {
     expect(new Set(searchIndex.map(item => item.id)).size).toBe(searchIndex.length);
     expect(searchIndex.filter(item => item.kind === 'Módulo')).toHaveLength(8);
-    expect(searchIndex.filter(item => item.kind === 'PDF')).toHaveLength(7);
-    expect(searchIndex.filter(item => item.kind === 'Caso simulado')).toHaveLength(5);
     const materialIds = [...learningMaterials, ...apostilas].map(item => item.id);
+    expect(searchIndex.filter(item => item.kind === 'PDF').map(item => item.id)).toEqual(materialIds.map(id => `material.${id}`));
+    expect(searchContent('quem ama acolhe')[0]?.href).toBe('#biblioteca/acolher-tambem-e-cuidar');
+    expect(searchIndex.filter(item => item.kind === 'Caso simulado')).toHaveLength(5);
     for (const item of searchIndex) {
       expect(item.title).toBeTruthy();
       expect(item.description).toBeTruthy();

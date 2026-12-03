@@ -9,7 +9,19 @@ export type LearningMaterial = {
   pages: number;
   bytes: number;
   sha256: string;
-  use: 'digital' | 'print';
+  use: 'digital' | 'print' | 'folder';
+};
+
+export const visitorFolder: LearningMaterial = {
+  id: 'acolher-tambem-e-cuidar',
+  title: 'Acolher também é cuidar',
+  description: 'Folder Quem ama acolhe, com orientações para familiares e visitantes durante a internação no CTI.',
+  href: '/materiais/acolher-tambem-e-cuidar.pdf',
+  originalFilename: 'Folder_Acolher_tambem_e_cuidar.pdf',
+  pages: 2,
+  bytes: 98405,
+  sha256: '2de9b669a7cc265c07f6d8fc70b6cb76dae2fb454fdf5adb8caec6262c547959',
+  use: 'folder',
 };
 
 export const learningMaterials: LearningMaterial[] = [
@@ -35,6 +47,7 @@ export const learningMaterials: LearningMaterial[] = [
     sha256: '5cd9aa49767881706da4af5d6dc58ac09c95473915e56cba262a9d2cb94e9dd6',
     use: 'print',
   },
+  visitorFolder,
 ];
 
 export const materialSearchText = [

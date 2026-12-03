@@ -39,6 +39,7 @@ import {
   type Topic,
 } from "./content";
 import { PdfMaterials, MaterialsShortcut } from "./PdfMaterials";
+import { visitorFolder } from "./materials";
 import { InstallInstructions } from "./MobileInstructions";
 import { ApostilaMaterials, RelatedApostilas } from "./ApostilaMaterials";
 const ScalesGuide = lazy(() => import("./ScalesGuide"));
@@ -517,9 +518,14 @@ function App() {
               </div>
               <p className="page-description">{module.description}</p>
               {route === "acolhimento" && (
-                <a className="button" href="#primeiro-dia">
-                  Abrir checklist do primeiro dia <ClipboardCheck size={17} />
-                </a>
+                <div className="tool-actions">
+                  <a className="button" href="#primeiro-dia">
+                    Abrir checklist do primeiro dia <ClipboardCheck size={17} />
+                  </a>
+                  <a className="secondary" href={`#pdf/${visitorFolder.id}`}>
+                    {visitorFolder.title} <ArrowUpRight size={16} />
+                  </a>
+                </div>
               )}
               {route === "quiz" ? (
                 <>

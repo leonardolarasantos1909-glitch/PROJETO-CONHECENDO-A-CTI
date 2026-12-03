@@ -116,7 +116,7 @@ const entries: SearchEntry[] = [
     kind: 'PDF' as const,
     description: material.description,
     href: `#biblioteca/${material.id}`,
-    aliases: material.use === 'print' ? ['PDF para imprimir', 'caderno de bolso', 'quatro páginas por A4'] : ['caderno PDF', 'PDF digital'],
+    aliases: material.use === 'folder' ? ['Quem ama acolhe', 'folder para visitantes', 'acolhimento da família'] : material.use === 'print' ? ['PDF para imprimir', 'caderno de bolso', 'quatro páginas por A4'] : ['caderno PDF', 'PDF digital'],
     body: [material.originalFilename, `${material.pages} páginas`, 'PDF Biblioteca'].join(' '),
   })),
   ...apostilas.map(material => ({

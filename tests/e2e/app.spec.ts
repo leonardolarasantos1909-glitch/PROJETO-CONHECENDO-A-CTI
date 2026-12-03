@@ -210,6 +210,44 @@ test("RCP direta registra ampolas, reinicia o ciclo e permite corrigir o último
   await expect(adrenaline.getByText("1 registro")).toBeVisible();
   await expect(page.getByText("Ver linha do tempo (3)")).toBeVisible();
 });
+test("folder para visitantes na Biblioteca e em Acolhimento", async ({
+  page,
+}) => {
+  await page.goto("/#acolhimento");
+  await page
+    .getByRole("link", { name: "Acolher também é cuidar", exact: true })
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "Acolher também é cuidar", exact: true }),
+  ).toBeVisible();
+  await expect(page.locator("canvas")).toBeVisible();
+  const nextPage = page.getByRole("button", { name: "Próxima", exact: true });
+  await nextPage.click();
+  await expect(page.getByLabel("Página do PDF")).toHaveValue("2");
+  await expect(nextPage).toBeDisabled();
+  await expect(
+    page.getByText("Carregando página…", { exact: true }),
+  ).toHaveCount(0);
+  const download = page.waitForEvent("download");
+  await page.getByRole("link", { name: "Baixar PDF", exact: true }).click();
+  expect((await download).suggestedFilename()).toBe(
+    "Folder_Acolher_tambem_e_cuidar.pdf",
+  );
+
+  await page.goto("/#biblioteca/acolher-tambem-e-cuidar");
+  const card = page.getByRole("article", {
+    name: "Acolher também é cuidar",
+    exact: true,
+  });
+  await expect(card.getByRole("link", { name: "Ler folder" })).toHaveAttribute(
+    "href",
+    "#pdf/acolher-tambem-e-cuidar",
+  );
+  await expect(card.getByRole("link", { name: "Baixar PDF" })).toHaveAttribute(
+    "download",
+    "Folder_Acolher_tambem_e_cuidar.pdf",
+  );
+});
 test("PDF real, navegação, zoom e download", async ({ page }) => {
   await page.goto("/#biblioteca");
   const link = page.locator('a[href^="#pdf/"]').first();
