@@ -16,6 +16,10 @@ const modes: Record<string, { label: string; fields: string[] }> = {
   },
   convert: { label: "Conversões", fields: ["Valor"] },
   drip: { label: "Gotejamento", fields: ["Volume (mL)", "Tempo"] },
+  infusion: {
+    label: "Bomba de infusão (mL/h)",
+    fields: ["Volume total (mL)", "Tempo"],
+  },
 };
 export default function Calculator({ close }: { close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -37,14 +41,16 @@ export default function Calculator({ close }: { close: () => void }) {
   function submit(e: React.FormEvent) {
     e.preventDefault();
     try {
+      const options: Record<string, string> = {
+        math: operation,
+        convert: conversion,
+        drip: `${time}:${factor}`,
+        infusion: time,
+      };
       const r = calculate(
         kind,
         values.slice(0, modes[kind].fields.length),
-        kind === "math"
-          ? operation
-          : kind === "convert"
-            ? conversion
-            : `${time}:${factor}`,
+        options[kind],
       );
       setResult(
         `${r.value.toLocaleString("pt-BR", { maximumSignificantDigits: 12 })} ${r.unit}. ${r.note}`,
@@ -144,40 +150,41 @@ export default function Calculator({ close }: { close: () => void }) {
             </select>
           </label>
         )}
+        {(kind === "drip" || kind === "infusion") && (
+          <label>
+            Unidade do tempo
+            <select
+              value={time}
+              onChange={(e) => {
+                setTime(e.target.value);
+                setResult("");
+                setError("");
+              }}
+            >
+              <option value="h">Horas</option>
+              <option value="min">Minutos</option>
+            </select>
+          </label>
+        )}
         {kind === "drip" && (
-          <>
-            <label>
-              Unidade do tempo
-              <select
-                value={time}
-                onChange={(e) => {
-                  setTime(e.target.value);
-                  setResult("");
-                }}
-              >
-                <option value="h">Horas</option>
-                <option value="min">Minutos</option>
-              </select>
-            </label>
-            <label>
-              Fator do equipo
-              <select
-                value={factor}
-                onChange={(e) => {
-                  setFactor(e.target.value);
-                  setResult("");
-                }}
-              >
-                {[10, 15, 20, 60].map((f) => (
-                  <option key={f} value={f}>
-                    {f === 60
-                      ? "Microgotas: 60 microgotas/mL"
-                      : `Macrogotas: ${f} gotas/mL`}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </>
+          <label>
+            Fator do equipo
+            <select
+              value={factor}
+              onChange={(e) => {
+                setFactor(e.target.value);
+                setResult("");
+              }}
+            >
+              {[10, 15, 20, 60].map((f) => (
+                <option key={f} value={f}>
+                  {f === 60
+                    ? "Microgotas: 60 microgotas/mL"
+                    : `Macrogotas: ${f} gotas/mL`}
+                </option>
+              ))}
+            </select>
+          </label>
         )}
         <button className="button">Calcular</button>
         {error && <p role="alert">{error}</p>}

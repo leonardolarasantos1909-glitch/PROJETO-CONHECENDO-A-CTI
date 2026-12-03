@@ -96,6 +96,37 @@ test("Diluição preserva apresentações e filtra nomes, vias e riscos", async 
   await search.fill("adenocard");
   await expect(cards.locator(".dilution-badge")).toHaveText("Uso restrito");
 });
+test("calcula a velocidade da bomba de infusão em mL/h", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Calculadora", exact: true }).click();
+  const calculator = page.getByRole("dialog", { name: "Calculadora" });
+  await calculator
+    .getByRole("combobox", { name: "Cálculo", exact: true })
+    .selectOption("infusion");
+  await calculator.getByLabel("Volume total (mL)", { exact: true }).fill("250");
+  const time = calculator.getByLabel("Tempo", { exact: true });
+  await time.fill("5");
+  const submit = calculator.getByRole("button", {
+    name: "Calcular",
+    exact: true,
+  });
+  await submit.click();
+  await expect(calculator.locator("output")).toContainText("50 mL/h");
+  await expect(calculator.getByLabel("Fator do equipo")).toHaveCount(0);
+
+  await calculator
+    .getByRole("combobox", { name: /Unidade do tempo/ })
+    .selectOption("min");
+  await expect(calculator.locator("output")).toHaveCount(0);
+  await time.fill("300");
+  await submit.click();
+  await expect(calculator.locator("output")).toContainText("50 mL/h");
+
+  await time.fill("0");
+  await submit.click();
+  await expect(calculator.getByRole("alert")).toBeVisible();
+  await expect(calculator.locator("output")).toHaveCount(0);
+});
 test("favoritos, checklists, busca e armazenamento bloqueado", async ({
   page,
 }) => {

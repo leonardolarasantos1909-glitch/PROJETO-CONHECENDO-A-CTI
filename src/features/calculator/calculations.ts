@@ -94,6 +94,18 @@ export function calculate(
       note = `Volume × fator ÷ tempo em minutos. Arredondado: ${Math.round(value)} ${unit}.${value > 0 && Math.round(value) === 0 ? " O valor calculado é menor que 0,5; não interpretar o arredondamento como ausência de fluxo." : ""} Confira o fator na embalagem do equipo.`;
       break;
     }
+    case "infusion": {
+      const [volume, duration] = a;
+      if (a.length !== 2 || volume <= 0 || duration <= 0)
+        throw new Error("O volume e o tempo devem ser maiores que zero.");
+      if (option !== "h" && option !== "min")
+        throw new Error("Selecione horas ou minutos.");
+      value = (volume / duration) * (option === "min" ? 60 : 1);
+      unit = "mL/h";
+      note =
+        "Volume (mL) ÷ tempo em horas. Se o tempo estiver em minutos, divida-o por 60 para obter horas. Confira os valores prescritos.";
+      break;
+    }
     default:
       throw new Error("Cálculo desconhecido.");
   }

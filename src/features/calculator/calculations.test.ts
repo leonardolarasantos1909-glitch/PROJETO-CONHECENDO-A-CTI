@@ -44,6 +44,28 @@ describe("Cálculos e validações", () => {
     expect(r.value).toBeGreaterThan(0);
     expect(r.note).toContain("não interpretar");
   });
+  it("calcula a vazão em mL/h com horas, minutos e vírgula decimal", () => {
+    const result = calculate("infusion", ["250", "5"], "h");
+    expect(result).toMatchObject({ value: 50, unit: "mL/h" });
+    expect(result.note).toContain("Confira os valores prescritos.");
+    expect(calculate("infusion", ["250", "300"], "min").value).toBe(50);
+    expect(calculate("infusion", ["62,5", "37,5"], "min").value).toBeCloseTo(
+      100,
+    );
+  });
+  it.each([
+    ["", "1", "h"],
+    ["250", "", "min"],
+    ["0", "5", "h"],
+    ["-1", "5", "h"],
+    ["250", "0", "min"],
+    ["250", "-1", "h"],
+    ["Infinity", "5", "h"],
+    ["250", "5", "h:20"],
+    ["9".repeat(308), "0,1", "h"],
+  ])("rejeita vazão inválida %s/%s %s", (volume, duration, timeUnit) => {
+    expect(() => calculate("infusion", [volume, duration], timeUnit)).toThrow();
+  });
   it.each([
     ["", "1"],
     ["1", ""],
