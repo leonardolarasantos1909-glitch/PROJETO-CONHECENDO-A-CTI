@@ -10,19 +10,26 @@
   font-size: clamp(1.42rem, 3vw, 2rem);
 }
 
-.dilution-notice {
-  display: grid;
-  gap: 6px;
-  margin-block: 18px 22px;
-  padding: 14px 16px;
-  border: 1px solid var(--dilution-border);
-  border-radius: 10px;
-  background: var(--dilution-tint);
+.dilution-source {
+  margin-block-start: 8px;
   font-size: 0.875rem;
 }
 
-.dilution-panel .dilution-notice p {
-  margin: 0;
+.dilution-source > summary {
+  min-height: 44px;
+  padding-block: 10px;
+  color: #53434a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dilution-source > summary:focus-visible {
+  outline: 3px solid var(--dilution-accent);
+  outline-offset: 2px;
+}
+
+.dilution-panel .dilution-source p {
+  margin: 0 0 8px;
   color: #53434a;
   line-height: 1.55;
 }
@@ -32,6 +39,7 @@
   grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
   gap: 12px;
   align-items: end;
+  margin-block-start: 18px;
 }
 
 .dilution-controls label {

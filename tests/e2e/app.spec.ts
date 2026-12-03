@@ -60,6 +60,19 @@ test("Diluição preserva apresentações e filtra nomes, vias e riscos", async 
   });
   const route = catalog.getByLabel("Via de administração", { exact: true });
   const risk = catalog.getByLabel("Vesicante ou irritante");
+  const source = catalog.getByRole("link", {
+    name: "Planilha sem título.xlsx",
+    includeHidden: true,
+  });
+  const notices = catalog.getByText("Fonte e avisos", { exact: true });
+  await expect(source).toBeHidden();
+  await notices.click();
+  await expect(source).toBeVisible();
+  await notices.click();
+  await expect(source).toBeHidden();
+  await expect(
+    page.getByRole("link", { name: "Abrir registro de RCP" }),
+  ).toBeVisible();
   await expect(catalog.getByRole("status")).toContainText(
     "193 medicamentos cadastrados",
   );

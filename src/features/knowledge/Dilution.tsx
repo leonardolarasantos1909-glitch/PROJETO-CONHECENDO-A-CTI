@@ -106,29 +106,6 @@ export default function Dilution() {
   return (
     <section className="panel dilution-panel">
       <h1>Tabela institucional de diluição</h1>
-      <aside
-        className="dilution-notice"
-        aria-label="Fonte e conferência clínica"
-      >
-        <p>
-          <strong>Fonte</strong> ·{" "}
-          <a href={catalog.source.url}>{catalog.source.file}</a> ·{" "}
-          {catalog.source.sheet}
-        </p>
-        <p>
-          Confirme a procedência, a versão e a validade institucional da
-          planilha antes do uso assistencial.
-        </p>
-        <p>
-          Confira as informações com a prescrição, os protocolos institucionais
-          e a farmácia clínica. A tabela de diluição não confirma
-          compatibilidade entre medicamentos.
-        </p>
-        <p>
-          Campos vazios, traços e sublinhados não confirmam ausência de risco.
-        </p>
-      </aside>
-
       <div className="dilution-controls">
         <label>
           Princípio ativo ou nome comercial
@@ -164,6 +141,26 @@ export default function Dilution() {
           </select>
         </label>
       </div>
+
+      <details className="dilution-source">
+        <summary>Fonte e avisos</summary>
+        <p>
+          <a href={catalog.source.url}>{catalog.source.file}</a> ·{" "}
+          {catalog.source.sheet}
+        </p>
+        <p>
+          Confirme a procedência, a versão e a validade institucional da
+          planilha antes do uso assistencial.
+        </p>
+        <p>
+          Confira as informações com a prescrição, os protocolos institucionais
+          e a farmácia clínica. A tabela de diluição não confirma
+          compatibilidade entre medicamentos.
+        </p>
+        <p>
+          Campos vazios, traços e sublinhados não confirmam ausência de risco.
+        </p>
+      </details>
 
       <p className="dilution-count" role="status">
         {records.length} medicamentos cadastrados · {visible.length}{" "}
