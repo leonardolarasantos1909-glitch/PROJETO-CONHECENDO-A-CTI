@@ -1,0 +1,94 @@
+.tool-form.neuro-calculator output {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border: 1px solid #dbd8dc;
+  background: #f8f7f8;
+  color: #30282b;
+}
+
+.neuro-calculator output strong {
+  font-size: 1.125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.neuro-pressure-chart {
+  min-width: 0;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid #dbd8dc;
+  border-radius: 10px;
+}
+
+.neuro-pressure-chart figcaption {
+  font-weight: 600;
+}
+
+.neuro-pressure-chart > p,
+.neuro-pressure-reference {
+  font-size: 0.875rem;
+}
+
+.neuro-pressure-chart dl {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0 0;
+}
+
+.neuro-pressure-chart dl > div {
+  display: grid;
+  grid-template-columns: 3em minmax(0, 1fr);
+  align-items: center;
+  gap: 4px;
+}
+
+.neuro-pressure-chart dt {
+  font-weight: 600;
+}
+
+.neuro-pressure-chart dd {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(5rem, 35%);
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.neuro-pressure-track {
+  position: relative;
+  height: 12px;
+  background: #ece9ed;
+}
+
+.neuro-pressure-bar,
+.neuro-pressure-zero {
+  position: absolute;
+  inset-block: 0;
+}
+
+.neuro-pressure-bar {
+  background: #645767;
+}
+
+.neuro-pressure-zero {
+  inset-block: -2px;
+  border-inline-start: 1px solid #30282b;
+}
+
+.neuro-pressure-value {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.neuro-pressure-reference a {
+  color: var(--neuro-accent, #98253b);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+  .neuro-pressure-bar {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+}

@@ -91,8 +91,12 @@ const routes = [...new Set(records.flatMap((item) => item.routes))].sort(
   collator.compare,
 );
 
-export default function Dilution() {
-  const [query, setQuery] = useState("");
+export default function Dilution({
+  initialQuery = "",
+}: {
+  initialQuery?: string;
+}) {
+  const [query, setQuery] = useState(initialQuery);
   const [route, setRoute] = useState("");
   const [risk, setRisk] = useState("");
   const terms = normalizeSearch(query).split(" ").filter(Boolean);

@@ -1,0 +1,45 @@
+.neuro-scale-tools {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  margin-block-start: 16px;
+}
+
+.neuro-scale-form {
+  min-width: 0;
+  margin: 12px 0 0;
+}
+
+.neuro-scale-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  align-items: end;
+  gap: 12px;
+}
+
+.neuro-scale-form :where(label, fieldset, input, select) {
+  min-width: 0;
+}
+
+.neuro-scale-form fieldset {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--neuro-border, #e6d6da);
+  border-radius: 8px;
+}
+
+.neuro-scale-form fieldset label + label {
+  margin-top: 10px;
+}
+
+.neuro-scale-form :where(input, select) {
+  width: 100%;
+  min-height: 44px;
+}
+
+.neuro-scale-form > a {
+  justify-self: start;
+  color: var(--neuro-accent, #98253b);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

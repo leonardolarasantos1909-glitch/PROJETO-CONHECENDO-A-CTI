@@ -126,7 +126,8 @@ function App() {
   const [routeBase, routeQuery] = routePath.split("?");
   const [route, target] = routeBase.split("/");
   const isRcpRoute = route === "rcp";
-  const glossaryQuery = new URLSearchParams(routeQuery).get("q") ?? undefined;
+  const routeParams = new URLSearchParams(routeQuery);
+  const initialQuery = routeParams.get("q") ?? undefined;
   const favorites = useFavorites();
   const [clearStatus, setClearStatus] = useState("");
   const [query, setQuery] = useState("");
@@ -512,7 +513,7 @@ function App() {
               {route === "clinica" ? (
                 <Clinical />
               ) : route === "diluicao" ? (
-                <Dilution />
+                <Dilution key={initialQuery} initialQuery={initialQuery} />
               ) : route === "integracao" ? (
                 <Integration />
               ) : route === "cti-virtual" ? (
@@ -549,7 +550,10 @@ function App() {
               )}
               {route === "neuro" ? (
                 <Suspense fallback={<p role="status">Carregando CTI Neuro…</p>}>
-                  <NeuroGuide section={target} />
+                  <NeuroGuide
+                    section={target}
+                    reference={routeParams.get("ref")}
+                  />
                 </Suspense>
               ) : route === "quiz" ? (
                 <>
@@ -710,7 +714,7 @@ function App() {
                           )
                         : target
                     }
-                    initialQuery={glossaryQuery}
+                    initialQuery={initialQuery}
                     renderFavorite={(id) => (
                       <FavoriteButton id={`term.${id}`} />
                     )}

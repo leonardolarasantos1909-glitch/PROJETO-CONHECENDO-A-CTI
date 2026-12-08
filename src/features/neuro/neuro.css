@@ -72,8 +72,244 @@
   text-underline-offset: 2px;
 }
 
+.neuro-dashboard {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.neuro-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 10px;
+}
+
+.neuro-filters label {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  color: var(--neuro-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.neuro-filters :where(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border-color: var(--neuro-border);
+  font-weight: 400;
+}
+
+.neuro-category-grid,
+.neuro-tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.neuro-category-grid > li,
+.neuro-tool-grid > li {
+  min-width: 0;
+}
+
+.neuro-category-card,
+.neuro-tool-grid > a,
+.neuro-tool-grid > li > a {
+  min-width: 0;
+  border: 1px solid var(--neuro-border);
+  border-radius: 11px;
+  background: white;
+}
+
+.neuro-category-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  gap: 4px 10px;
+  align-items: start;
+  align-content: start;
+  height: 100%;
+  min-height: 100px;
+  padding: 13px;
+  line-height: 1.4;
+}
+
+.neuro-category-card > svg {
+  grid-row: 1 / span 2;
+  width: 39px;
+  height: 39px;
+  padding: 8px;
+  border-radius: 9px;
+  background: var(--neuro-tint);
+  color: var(--neuro-accent);
+}
+
+.neuro-category-card > strong {
+  color: var(--neuro-accent);
+}
+
+.neuro-category-card > span {
+  color: var(--neuro-muted);
+  font-size: 0.8125rem;
+}
+
+.neuro-category-card:hover,
+.neuro-tool-grid > a:hover,
+.neuro-tool-grid > li > a:hover {
+  border-color: #cf99a6;
+  background: var(--neuro-tint);
+}
+
+.neuro-section-nav,
+.neuro-inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.neuro-section-nav a,
+.neuro-inline-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--neuro-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.neuro-tool-grid {
+  margin-block: 12px;
+}
+
+.neuro-tool-grid > a,
+.neuro-tool-grid > li > a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--neuro-accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.neuro-disclosure {
+  min-width: 0;
+  margin-top: 10px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 9px;
+}
+
+.neuro-disclosure > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 13px;
+  border-radius: 8px;
+  color: var(--neuro-accent);
+  font-weight: 600;
+  line-height: 1.4;
+  list-style: none;
+  cursor: pointer;
+}
+
+.neuro-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.neuro-disclosure > summary::after {
+  content: "";
+  flex: 0 0 7px;
+  height: 7px;
+  margin: -3px 2px 0;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.neuro-disclosure[open] > summary {
+  border-bottom: 1px solid var(--neuro-border);
+  border-radius: 8px 8px 0 0;
+  background: var(--neuro-tint);
+}
+
+.neuro-disclosure[open] > summary::after {
+  margin-top: 3px;
+  transform: rotate(225deg);
+}
+
+.neuro-disclosure > summary:focus-visible {
+  outline: 3px solid var(--neuro-accent);
+  outline-offset: 2px;
+}
+
+.neuro-disclosure > :not(summary) {
+  margin-inline: 13px;
+}
+
+.neuro-disclosure > :last-child:not(summary) {
+  margin-bottom: 13px;
+}
+
+.neuro-alert {
+  padding: 12px 14px;
+  border: 1px solid var(--neuro-border);
+  border-left: 4px solid var(--neuro-accent);
+  border-radius: 8px;
+  background: var(--neuro-tint);
+  color: #682333;
+}
+
+.neuro-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+  background: var(--neuro-tint);
+}
+
+.neuro-progress progress {
+  flex: 1 1 110px;
+  min-width: 0;
+  max-width: 100%;
+  height: 14px;
+  accent-color: var(--neuro-accent);
+}
+
+.neuro-progress button,
+.neuro-inline-links button {
+  min-height: 44px;
+}
+
 .neuro-section > h2 {
   scroll-margin-top: 16px;
+}
+
+.neuro-section > .neuro-section-nav {
+  margin-block: 8px;
+}
+
+.neuro-section-note {
+  color: var(--neuro-muted);
+  font-size: 0.8125rem;
 }
 
 .neuro-content {
@@ -92,6 +328,11 @@
 
 .neuro-content li + li {
   margin-top: 4px;
+}
+
+.neuro-reference-list > li {
+  scroll-margin-top: 16px;
+  margin-bottom: 18px;
 }
 
 .neuro-content blockquote {
@@ -156,7 +397,7 @@
   list-style: none;
 }
 
-.neuro-case fieldset {
+.neuro-guide :where(.neuro-checklist, .neuro-case) fieldset {
   display: grid;
   gap: 8px;
   min-inline-size: 0;
@@ -166,7 +407,7 @@
   border-radius: 8px;
 }
 
-.neuro-case legend {
+.neuro-guide :where(.neuro-checklist, .neuro-case) legend {
   padding-inline: 4px;
   font-weight: 600;
 }
@@ -203,4 +444,14 @@
   border-left: 3px solid var(--neuro-accent);
   border-radius: 0 8px 8px 0;
   background: var(--neuro-tint);
+}
+
+@media (max-width: 520px) {
+  .neuro-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .neuro-category-card {
+    min-height: 78px;
+  }
 }

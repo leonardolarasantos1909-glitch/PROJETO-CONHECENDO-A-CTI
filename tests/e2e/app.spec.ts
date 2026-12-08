@@ -49,63 +49,171 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
     ).toBeVisible();
   }
 });
-test("CTI Neuro apresenta o guia e as ferramentas de estudo", async ({
+test("CTI Neuro navega pelas 12 categorias e integra fontes e Diluição", async ({
   page,
 }) => {
   await page.goto("/");
   await page
-    .getByRole("link", { name: /CTI Neuro.*enfermagem neurointensiva/ })
+    .getByRole("link", {
+      name: /CTI Neuro.*Assistência de Enfermagem Neurointensiva/,
+    })
     .click();
   await expect(
     page.getByRole("heading", { name: "CTI Neuro", exact: true }),
   ).toBeVisible();
   await expect(
-    page.getByText(/proposta educacional, pendente de validação/),
+    page.getByText("Material educacional com validação clínica pendente."),
   ).toBeVisible();
-  const index = page.getByRole("navigation", { name: "Índice do CTI Neuro" });
-  await expect(index.getByRole("link")).toHaveCount(12);
-  await expect(page.getByRole("table")).toHaveCount(3);
+  const dashboard = page.getByRole("navigation", {
+    name: "Categorias do CTI Neuro",
+  });
+  await expect(dashboard.getByRole("link")).toHaveCount(12);
+  const search = page.getByRole("searchbox", { name: "Buscar no CTI Neuro" });
+  await search.fill("aneurisma");
+  await page
+    .getByRole("combobox", { name: "Categoria", exact: true })
+    .selectOption("patologias");
+  await expect(dashboard.getByRole("link")).toHaveCount(1);
+  await dashboard.getByRole("link").click();
+  await expect(page).toHaveURL(/#neuro\/patologias$/);
+  await expect(page.getByRole("table")).toBeVisible();
+  await page.getByRole("link", { name: /Categorias do CTI Neuro/ }).click();
+  await expect(search).toHaveValue("aneurisma");
 
-  await index.getByRole("link", { name: /Calculadora educacional/ }).click();
-  await expect(page).toHaveURL(/#neuro\/ppc$/);
+  for (const [id, title] of [
+    ["avaliacao", "Avaliação neurológica"],
+    ["dispositivos", "Dispositivos e monitorização"],
+    ["escalas", "Escalas neurológicas interativas"],
+    ["patologias", "Patologias neurológicas"],
+    ["cuidados", "Cuidados de enfermagem"],
+    ["medicamentos", "Medicamentos neurointensivos"],
+    ["alertas", "Emergências neurológicas"],
+    ["ppc", "Calculadora neurointensiva"],
+    ["checklist", "Checklist de plantão"],
+    ["registros", "Laboratório de anotações de enfermagem"],
+    ["casos", "Simulador de casos clínicos"],
+    ["referencias", "Referências científicas"],
+  ]) {
+    await page.goto("/#neuro/" + id);
+    await expect(
+      page.getByRole("heading", { name: title, exact: true }),
+    ).toBeFocused();
+    await expect(page.locator(".neuro-section")).toHaveCount(1);
+  }
+  await expect(page.locator(".neuro-reference-list > li")).toHaveCount(19);
+  await expect(page.locator(".neuro-section a[href^='https://']")).toHaveCount(
+    24,
+  );
+
+  await page.goto("/#neuro/avaliacao");
+  await page.getByRole("link", { name: "[1]", exact: true }).click();
+  await expect(page.locator("#neuro-reference-1")).toBeFocused();
+  await expect(page.locator("#neuro-reference-1")).toContainText(
+    "Brain Trauma Foundation",
+  );
+
+  await page.goto("/#neuro/dispositivos");
   await expect(
-    page.getByRole("heading", { name: /Calculadora educacional/ }),
-  ).toBeFocused();
+    page.getByRole("region", {
+      name: "Esquemas de dispositivos e monitorização",
+    }),
+  ).toBeVisible();
+  await page
+    .getByText("DVE — Derivação Ventricular Externa", { exact: true })
+    .last()
+    .click();
+  await expect(page.getByText(/Por que o nivelamento importa/)).toBeVisible();
+
+  await page.goto("/#neuro/medicamentos");
+  await page.getByRole("link", { name: "Levetiracetam", exact: true }).click();
+  await expect(
+    page.locator(".dilution-panel input[type='search']"),
+  ).toHaveValue("levetiracetam");
+  await expect(page.locator(".dilution-card").first()).toContainText(
+    /levetiracetam/i,
+  );
+});
+
+test("CTI Neuro calcula PPC em tempo real e não soma Glasgow não testável", async ({
+  page,
+}) => {
+  await page.goto("/#neuro/ppc");
   await page.getByLabel("PAM medida (mmHg)").fill("75");
   const pic = page.getByLabel("PIC (mmHg)", { exact: true });
   await pic.fill("25");
-  const calculate = page.getByRole("button", { name: "Calcular PPC" });
-  await calculate.click();
   await expect(page.locator("output")).toContainText("50 mmHg");
+  await expect(page.getByText("Comparação das pressões em mmHg")).toBeVisible();
   await pic.fill("-2,5");
-  await calculate.click();
   await expect(page.locator("output")).toContainText("77,5 mmHg");
   await page
     .getByRole("combobox", { name: /Origem da PAM/ })
     .selectOption("estimated");
   await page.getByLabel("PAS (mmHg)", { exact: true }).fill("120");
-  await page.getByLabel("PAD (mmHg)", { exact: true }).fill("75");
+  const pad = page.getByLabel("PAD (mmHg)", { exact: true });
+  await pad.fill("75");
   await pic.fill("25");
-  await calculate.click();
   await expect(page.locator("output")).toContainText("PAM estimada de 90 mmHg");
+  await pad.fill("125");
+  await expect(page.getByRole("alert")).toContainText("PAS");
+  await expect(page.getByText("Comparação das pressões em mmHg")).toHaveCount(
+    0,
+  );
 
+  await page.goto("/#neuro/escalas");
+  await expect(page.locator(".neuro-scale")).toHaveCount(6);
+  await page
+    .locator(".neuro-scale > summary")
+    .getByText("Glasgow (GCS)", { exact: true })
+    .click();
+  await page
+    .getByRole("combobox", { name: /Abertura ocular/ })
+    .selectOption("4");
+  await page
+    .getByRole("combobox", { name: /Resposta motora/ })
+    .selectOption("6");
+  const verbal = page.getByRole("combobox", { name: /Resposta verbal/ });
+  await verbal.selectOption("5");
+  await expect(page.locator(".neuro-scale[open] output")).toContainText(
+    "15/15",
+  );
+  await verbal.selectOption("nt");
+  await expect(page.locator(".neuro-scale[open] output")).toContainText(
+    "Sem total",
+  );
+});
+
+test("CTI Neuro acompanha e reinicia checklist e casos", async ({ page }) => {
   await page.goto("/#neuro/checklist");
   const item = page.getByRole("checkbox", { name: /Confirmar diagnóstico/ });
+  const checklist = page.getByRole("progressbar", {
+    name: "Progresso do checklist",
+  });
   await item.check();
-  await expect(item).toBeChecked();
-  await page.reload();
+  await expect(checklist).toHaveAttribute("value", "1");
+  await page.getByRole("button", { name: "Reiniciar checklist" }).click();
   await expect(item).not.toBeChecked();
+  await expect(checklist).toHaveAttribute("value", "0");
 
   await page.goto("/#neuro/casos");
-  const cases = page.locator(".neuro-case");
-  await expect(cases).toHaveCount(5);
-  const first = cases.first();
-  await expect(first.getByRole("status")).toHaveCount(0);
-  await first
-    .getByRole("radio", { name: /Comunicar imediatamente o enfermeiro/ })
-    .check();
-  await first.getByRole("button", { name: "Conferir resposta" }).click();
-  await expect(first.getByRole("status")).toContainText("Resposta correta.");
+  const progress = page.getByRole("progressbar", {
+    name: "Progresso dos casos",
+  });
+  const caseForm = page.locator(".neuro-case");
+  await expect(caseForm.getByRole("status")).toHaveCount(0);
+  for (const [index, answer] of ["C", "B", "B", "B", "C"].entries()) {
+    await caseForm.locator('input[value="' + answer + '"]').check();
+    await caseForm.getByRole("button", { name: "Conferir resposta" }).click();
+    await expect(caseForm.getByRole("status")).toContainText(
+      "Resposta correta.",
+    );
+    await expect(progress).toHaveAttribute("value", String(index + 1));
+    if (index < 4)
+      await page.getByRole("button", { name: "Próximo caso" }).click();
+  }
+  await expect(page.getByText(/Pontuação final.*5 de 5 acertos/)).toBeVisible();
+  await page.getByRole("button", { name: "Repetir treinamento" }).click();
+  await expect(progress).toHaveAttribute("value", "0");
+  await expect(caseForm.getByText(/Caso 1/)).toBeVisible();
 });
 test("Diluição preserva apresentações e filtra nomes, vias e riscos", async ({
   page,
