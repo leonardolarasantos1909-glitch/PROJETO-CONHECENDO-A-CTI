@@ -49,6 +49,64 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
     ).toBeVisible();
   }
 });
+test("CTI Neuro apresenta o guia e as ferramentas de estudo", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("link", { name: /CTI Neuro.*enfermagem neurointensiva/ })
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "CTI Neuro", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(/proposta educacional, pendente de validação/),
+  ).toBeVisible();
+  const index = page.getByRole("navigation", { name: "Índice do CTI Neuro" });
+  await expect(index.getByRole("link")).toHaveCount(12);
+  await expect(page.getByRole("table")).toHaveCount(3);
+
+  await index.getByRole("link", { name: /Calculadora educacional/ }).click();
+  await expect(page).toHaveURL(/#neuro\/ppc$/);
+  await expect(
+    page.getByRole("heading", { name: /Calculadora educacional/ }),
+  ).toBeFocused();
+  await page.getByLabel("PAM medida (mmHg)").fill("75");
+  const pic = page.getByLabel("PIC (mmHg)", { exact: true });
+  await pic.fill("25");
+  const calculate = page.getByRole("button", { name: "Calcular PPC" });
+  await calculate.click();
+  await expect(page.locator("output")).toContainText("50 mmHg");
+  await pic.fill("-2,5");
+  await calculate.click();
+  await expect(page.locator("output")).toContainText("77,5 mmHg");
+  await page
+    .getByRole("combobox", { name: /Origem da PAM/ })
+    .selectOption("estimated");
+  await page.getByLabel("PAS (mmHg)", { exact: true }).fill("120");
+  await page.getByLabel("PAD (mmHg)", { exact: true }).fill("75");
+  await pic.fill("25");
+  await calculate.click();
+  await expect(page.locator("output")).toContainText("PAM estimada de 90 mmHg");
+
+  await page.goto("/#neuro/checklist");
+  const item = page.getByRole("checkbox", { name: /Confirmar diagnóstico/ });
+  await item.check();
+  await expect(item).toBeChecked();
+  await page.reload();
+  await expect(item).not.toBeChecked();
+
+  await page.goto("/#neuro/casos");
+  const cases = page.locator(".neuro-case");
+  await expect(cases).toHaveCount(5);
+  const first = cases.first();
+  await expect(first.getByRole("status")).toHaveCount(0);
+  await first
+    .getByRole("radio", { name: /Comunicar imediatamente o enfermeiro/ })
+    .check();
+  await first.getByRole("button", { name: "Conferir resposta" }).click();
+  await expect(first.getByRole("status")).toContainText("Resposta correta.");
+});
 test("Diluição preserva apresentações e filtra nomes, vias e riscos", async ({
   page,
 }) => {

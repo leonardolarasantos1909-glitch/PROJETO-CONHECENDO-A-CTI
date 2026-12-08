@@ -1,0 +1,206 @@
+.neuro-guide {
+  --neuro-ink: #30282b;
+  --neuro-muted: #624d55;
+  --neuro-border: #e6d6da;
+  --neuro-tint: #fdf4f6;
+  --neuro-accent: var(--brand-dark, #98253b);
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--neuro-ink);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.neuro-guide :where(.neuro-overview, .neuro-index, .neuro-section) {
+  min-width: 0;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid var(--neuro-border);
+  border-radius: 12px;
+  background: white;
+}
+
+.neuro-guide .neuro-overview {
+  background: var(--neuro-tint);
+}
+
+.neuro-guide :where(h2, h3, h4) {
+  line-height: 1.4;
+}
+
+.neuro-guide h2 {
+  font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+}
+
+.neuro-overview > .neuro-content {
+  margin-top: 0;
+}
+
+.neuro-content a {
+  color: var(--neuro-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.neuro-index :where(ul, ol) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.neuro-index a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+  background: var(--neuro-tint);
+  color: var(--neuro-accent);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.neuro-index a:hover,
+.neuro-index a[aria-current="location"] {
+  border-color: #cf99a6;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.neuro-section > h2 {
+  scroll-margin-top: 16px;
+}
+
+.neuro-content {
+  min-width: 0;
+  margin-top: 12px;
+}
+
+.neuro-content > * + * {
+  margin-top: 12px;
+}
+
+.neuro-content :where(ul, ol) {
+  margin-bottom: 0;
+  padding-left: 1.45em;
+}
+
+.neuro-content li + li {
+  margin-top: 4px;
+}
+
+.neuro-content blockquote {
+  margin-inline: 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--neuro-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--neuro-tint);
+}
+
+.neuro-content blockquote p + p {
+  margin-top: 8px;
+}
+
+.neuro-table-scroll {
+  max-width: 100%;
+  overflow: auto;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+}
+
+.neuro-table-scroll:focus-visible {
+  outline: 3px solid var(--neuro-accent);
+  outline-offset: 2px;
+}
+
+.neuro-table-scroll table {
+  width: 100%;
+  min-width: min-content;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  overflow-wrap: normal;
+}
+
+.neuro-table-scroll :where(th, td) {
+  min-width: 135px;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--neuro-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.neuro-table-scroll th {
+  background: var(--neuro-tint);
+  color: var(--neuro-muted);
+}
+
+.neuro-table-scroll tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.neuro-guide :where(.neuro-checklist, .neuro-case) {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  margin-top: 12px;
+}
+
+.neuro-checklist ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.neuro-case fieldset {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+}
+
+.neuro-case legend {
+  padding-inline: 4px;
+  font-weight: 600;
+}
+
+.neuro-guide :where(.neuro-checklist, .neuro-case) label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.neuro-guide :where(.neuro-checklist, .neuro-case) label:focus-within {
+  border-color: var(--neuro-accent);
+}
+
+.neuro-guide :where(.neuro-checklist, .neuro-case) input {
+  flex: 0 0 auto;
+  margin: 5px 0 0;
+  accent-color: var(--neuro-accent);
+}
+
+.neuro-case .button {
+  justify-self: start;
+  min-height: 44px;
+  font-size: 0.875rem;
+}
+
+.neuro-case-result {
+  padding: 10px 12px;
+  border-left: 3px solid var(--neuro-accent);
+  border-radius: 0 8px 8px 0;
+  background: var(--neuro-tint);
+}

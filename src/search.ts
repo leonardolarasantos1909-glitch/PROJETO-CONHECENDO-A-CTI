@@ -33,6 +33,7 @@ const moduleAliases: Record<string, string[]> = {
   registros: ['registros', 'anotação', 'anotações'],
   quiz: ['quiz', 'questões', 'perguntas', 'teste de conhecimentos'],
   biblioteca: ['biblioteca', 'materiais', 'apostilas', 'PDF'],
+  neuro: ['neurointensivismo', 'DVE', 'derivação ventricular externa', 'DVP', 'PIC', 'pressão intracraniana', 'PPC', 'pressão de perfusão cerebral', 'EEG', 'NIHSS', 'FOUR', 'CAM-ICU', 'pupilas', 'AVC', 'TCE', 'HSA'],
 };
 
 const entries: SearchEntry[] = [

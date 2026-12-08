@@ -5,6 +5,7 @@ import { createRoot } from "react-dom/client";
 import {
   HeartPulse,
   HeartHandshake,
+  Brain,
   House,
   BookOpen,
   ArrowUpRight,
@@ -86,6 +87,7 @@ const VirtualCti = lazy(() =>
 );
 const BookReader = lazy(() => import("./BookReader"));
 const PdfReader = lazy(() => import("./PdfReader"));
+const NeuroGuide = lazy(() => import("./features/neuro/NeuroGuide"));
 const icons = [
   HeartPulse,
   ClipboardList,
@@ -95,6 +97,7 @@ const icons = [
   FilePenLine,
   GraduationCap,
   Library,
+  Brain,
 ];
 type InstallEvent = Event & {
   prompt: () => Promise<void>;
@@ -257,7 +260,8 @@ function App() {
             href="#modulos"
           >
             <BookOpen size={19} />
-            Módulos de aprendizado<span className="nav-count">8</span>
+            Módulos de aprendizado
+            <span className="nav-count">{modules.length}</span>
           </a>
           <a className={route === "escalas" ? "active" : ""} href="#escalas">
             <Activity size={19} />
@@ -543,7 +547,11 @@ function App() {
                   </a>
                 </div>
               )}
-              {route === "quiz" ? (
+              {route === "neuro" ? (
+                <Suspense fallback={<p role="status">Carregando CTI Neuro…</p>}>
+                  <NeuroGuide section={target} />
+                </Suspense>
+              ) : route === "quiz" ? (
                 <>
                   <CaseStudies initialCase={target} />
                   <h2 className="scales-extra-heading">Quiz de revisão</h2>
