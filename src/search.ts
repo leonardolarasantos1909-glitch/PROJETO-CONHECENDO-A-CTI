@@ -34,6 +34,7 @@ const moduleAliases: Record<string, string[]> = {
   quiz: ['quiz', 'questões', 'perguntas', 'teste de conhecimentos'],
   biblioteca: ['biblioteca', 'materiais', 'apostilas', 'PDF'],
   neuro: ['neurointensivismo', 'DVE', 'derivação ventricular externa', 'DVP', 'PIC', 'pressão intracraniana', 'PPC', 'pressão de perfusão cerebral', 'EEG', 'NIHSS', 'FOUR', 'CAM-ICU', 'pupilas', 'AVC', 'TCE', 'HSA'],
+  cardio: ['cardiologia', 'hemodinâmica', 'simulador de ECG', 'monitor cardíaco', 'arritmias', 'Swan-Ganz', 'Impella', 'balão intra-aórtico', 'marcapasso', 'ECMO VA', 'cirurgia cardíaca', 'Killip', 'NYHA', 'SCAI'],
 };
 
 const entries: SearchEntry[] = [
@@ -98,7 +99,7 @@ const entries: SearchEntry[] = [
   },
   {
     id: 'tool.glossario', title: 'Siglário', kind: 'Ferramenta',
-    description: 'Consulte as 746 siglas e definições da transcrição enviada para o projeto, dentro do aplicativo.',
+    description: 'Consulte siglas e definições do projeto e filtre por especialidade.',
     href: '#glossario', aliases: ['siglas', 'siglário', 'glossário', 'glossário de siglas', 'termos'], body: '',
   },
   {

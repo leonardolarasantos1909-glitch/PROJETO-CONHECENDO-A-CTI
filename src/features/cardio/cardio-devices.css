@@ -1,0 +1,87 @@
+.cardio-device-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.cardio-device {
+  min-width: 0;
+  border: 1px solid #e6d6da;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.cardio-device > summary {
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--brand-dark, #98253b);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cardio-device > summary:focus-visible {
+  outline: 2px solid var(--brand-dark, #98253b);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.cardio-device-content {
+  padding: 12px;
+  border-top: 1px solid #e6d6da;
+}
+
+.cardio-device-content h3 {
+  margin-top: 14px;
+  font-size: 1rem;
+}
+
+.cardio-device-figure {
+  margin: 0;
+}
+
+.cardio-device-figure figcaption {
+  margin-bottom: 6px;
+  color: #624d55;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.cardio-device-flow {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+
+.cardio-device-flow li {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.cardio-device-node {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding: 8px 4px;
+  border: 1px solid #e6d6da;
+  border-radius: 6px;
+  background: #fdf4f6;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.cardio-device-arrow {
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  width: 16px;
+  color: var(--brand-dark, #98253b);
+  text-align: center;
+  font-weight: 700;
+  transform: translateY(-50%);
+}

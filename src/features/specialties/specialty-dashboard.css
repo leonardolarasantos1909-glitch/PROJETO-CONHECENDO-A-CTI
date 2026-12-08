@@ -1,0 +1,102 @@
+.specialty-dashboard {
+  --specialty-dashboard-ink: #30282b;
+  --specialty-dashboard-muted: #624d55;
+  --specialty-dashboard-border: #e6d6da;
+  --specialty-dashboard-tint: #fdf4f6;
+  --specialty-dashboard-accent: var(--brand-dark, #98253b);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  color: var(--specialty-dashboard-ink);
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.specialty-dashboard-overview {
+  min-width: 0;
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid var(--specialty-dashboard-border);
+  border-radius: 12px;
+  background: var(--specialty-dashboard-tint);
+}
+
+.specialty-dashboard-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 10px;
+}
+
+.specialty-dashboard-filters label {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  color: var(--specialty-dashboard-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.specialty-dashboard-filters :where(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border-color: var(--specialty-dashboard-border);
+  font-weight: 400;
+}
+
+.specialty-dashboard-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+
+.specialty-dashboard-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  align-content: start;
+  gap: 4px 10px;
+  min-width: 0;
+  min-height: 100px;
+  padding: 13px;
+  border: 1px solid var(--specialty-dashboard-border);
+  border-radius: 11px;
+  background: white;
+  line-height: 1.4;
+}
+
+.specialty-dashboard-card > svg {
+  grid-row: 1 / span 2;
+  width: 39px;
+  height: 39px;
+  padding: 8px;
+  border-radius: 9px;
+  background: var(--specialty-dashboard-tint);
+  color: var(--specialty-dashboard-accent);
+}
+
+.specialty-dashboard-card > strong {
+  color: var(--specialty-dashboard-accent);
+}
+
+.specialty-dashboard-card > span {
+  color: var(--specialty-dashboard-muted);
+  font-size: 0.8125rem;
+}
+
+.specialty-dashboard-card:hover {
+  border-color: #cf99a6;
+  background: var(--specialty-dashboard-tint);
+}
+
+@media (max-width: 520px) {
+  .specialty-dashboard-filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .specialty-dashboard-card {
+    min-height: 78px;
+  }
+}

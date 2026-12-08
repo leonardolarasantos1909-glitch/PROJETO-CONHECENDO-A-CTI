@@ -72,99 +72,6 @@
   text-underline-offset: 2px;
 }
 
-.neuro-dashboard {
-  display: grid;
-  gap: 14px;
-  min-width: 0;
-}
-
-.neuro-filters {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  align-items: end;
-  gap: 10px;
-}
-
-.neuro-filters label {
-  display: grid;
-  min-width: 0;
-  gap: 4px;
-  color: var(--neuro-muted);
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.neuro-filters :where(input, select) {
-  width: 100%;
-  min-width: 0;
-  min-height: 44px;
-  border-color: var(--neuro-border);
-  font-weight: 400;
-}
-
-.neuro-category-grid,
-.neuro-tool-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.neuro-category-grid > li,
-.neuro-tool-grid > li {
-  min-width: 0;
-}
-
-.neuro-category-card,
-.neuro-tool-grid > a,
-.neuro-tool-grid > li > a {
-  min-width: 0;
-  border: 1px solid var(--neuro-border);
-  border-radius: 11px;
-  background: white;
-}
-
-.neuro-category-card {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  grid-template-rows: auto 1fr;
-  gap: 4px 10px;
-  align-items: start;
-  align-content: start;
-  height: 100%;
-  min-height: 100px;
-  padding: 13px;
-  line-height: 1.4;
-}
-
-.neuro-category-card > svg {
-  grid-row: 1 / span 2;
-  width: 39px;
-  height: 39px;
-  padding: 8px;
-  border-radius: 9px;
-  background: var(--neuro-tint);
-  color: var(--neuro-accent);
-}
-
-.neuro-category-card > strong {
-  color: var(--neuro-accent);
-}
-
-.neuro-category-card > span {
-  color: var(--neuro-muted);
-  font-size: 0.8125rem;
-}
-
-.neuro-category-card:hover,
-.neuro-tool-grid > a:hover,
-.neuro-tool-grid > li > a:hover {
-  border-color: #cf99a6;
-  background: var(--neuro-tint);
-}
-
 .neuro-section-nav,
 .neuro-inline-links {
   display: flex;
@@ -444,14 +351,4 @@
   border-left: 3px solid var(--neuro-accent);
   border-radius: 0 8px 8px 0;
   background: var(--neuro-tint);
-}
-
-@media (max-width: 520px) {
-  .neuro-filters {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .neuro-category-card {
-    min-height: 78px;
-  }
 }

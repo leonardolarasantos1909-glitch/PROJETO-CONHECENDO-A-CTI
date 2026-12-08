@@ -1,6 +1,8 @@
 import transcription from './data/glossario-hospital.txt?raw';
 import confirmation from './data/siglario-confirmacao.json';
 
+export type GlossarySpecialty = 'cardio';
+
 export type GlossaryTerm = {
   id: string;
   term: string;
@@ -13,12 +15,47 @@ export type GlossaryTerm = {
   supplement?: string;
   reference?: { label: string; href: string };
   group: string;
+  specialty?: GlossarySpecialty;
 };
 
 export const glossarySource = {
   label: 'Transcrição fornecida para o projeto; fonte indicada: glossário no Google Looker Studio',
   href: 'https://datastudio.google.com/u/0/reporting/43feb19a-9a1e-41e5-b86a-2dd1914020ea/page/p_tx8e7de5fd',
 };
+
+export const cardioGlossarySource = {
+  label: 'CTI Cardio · Glossário',
+  href: '#cardio/glossario',
+};
+
+// Only acronym matches with the same meaning in the original transcription.
+const sharedCardioTerms = new Set([
+  'SCA', 'IAM', 'IAMCSST', 'IAMSSST', 'IC', 'EAP', 'PCR', 'FV', 'TV', 'TSV',
+  'BAV', 'AESP', 'PAM', 'PVC', 'CVC', 'TEP',
+]);
+
+// CTI_Conecta_Modulo_Cardio.md, seção 14.
+const newCardioTerms = [
+  ['ICFEr', 'IC com fração de ejeção reduzida'],
+  ['FEVE', 'fração de ejeção do ventrículo esquerdo'],
+  ['RCP', 'ressuscitação cardiopulmonar'],
+  ['RCE', 'retorno da circulação espontânea'],
+  ['DEA', 'desfibrilador externo automático'],
+  ['FA', 'fibrilação atrial'],
+  ['PAI', 'pressão arterial invasiva'],
+  ['PAS', 'pressão sistólica'],
+  ['PAD', 'pressão diastólica'],
+  ['DC', 'débito cardíaco'],
+  ['VS', 'volume sistólico'],
+  ['SC', 'superfície corporal'],
+  ['BIA', 'balão intra-aórtico'],
+  ['ECMO VA', 'oxigenação por membrana extracorpórea venoarterial'],
+  ['CRM', 'cirurgia de revascularização miocárdica'],
+  ['CEC', 'circulação extracorpórea'],
+  ['TAVI', 'implante transcateter de valva aórtica'],
+  ['CDI', 'cardiodesfibrilador implantável'],
+  ['SBAR', 'situação, breve histórico, avaliação, recomendação/solicitação'],
+] as const;
 
 const reviewNotes: Record<string, string> = {
   MSSA: 'A redação mantida traz “resistant” em inglês e “sensível” em português na mesma definição.',
@@ -66,36 +103,63 @@ for (let i = 0; i < lines.length;) {
   }
 }
 
+function termSlug(term: string): string {
+  return term.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'termo';
+}
+
+function termGroup(term: string): string {
+  const initial = term.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().charAt(0);
+  return /[0-9]/.test(initial) ? '0–9' : /[A-Z]/.test(initial) ? initial : 'O';
+}
+
 const ids = new Map<string, number>();
-export const glossaryTerms: GlossaryTerm[] = pairs.map(({ term, definition }) => {
+const originalGlossaryTerms: GlossaryTerm[] = pairs.map(({ term, definition }) => {
   const update = Object.hasOwn(suppliedUpdates, term) ? suppliedUpdates[term] : undefined;
   const visibleTerm = update?.term ?? term;
   // IDs remain based on the original transcription, preserving saved links and favorites.
-  const base = term.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'termo';
+  const base = termSlug(term);
   const count = (ids.get(base) ?? 0) + 1;
   ids.set(base, count);
-  const initial = visibleTerm.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase().charAt(0);
+  const supplement = term === 'IC'
+    ? [update?.supplement, 'No CTI Cardio, IC também significa índice cardíaco. Explicite o contexto.'].filter(Boolean).join(' ')
+    : update?.supplement;
   return {
     id: count === 1 ? base : `${base}-${count}`,
     term: visibleTerm, definition: update?.definition ?? definition, aliases: visibleTerm === term ? [] : [term],
     href: Object.hasOwn(related, term) ? related[term] : undefined,
     sourceLabel: update ? glossaryConfirmationLabel : glossarySource.label,
     reviewNote: Object.hasOwn(reviewNotes, term) ? reviewNotes[term] : undefined,
-    supplement: update?.supplement,
+    supplement,
     reference: update?.reference,
-    group: term === 'ºC' ? 'C' : /[0-9]/.test(initial) ? '0–9' : /[A-Z]/.test(initial) ? initial : 'O',
+    group: term === 'ºC' ? 'C' : termGroup(visibleTerm),
+    specialty: sharedCardioTerms.has(term) ? 'cardio' : undefined,
   };
 });
+
+export const glossaryTerms: GlossaryTerm[] = [
+  ...originalGlossaryTerms,
+  ...newCardioTerms.map(([term, definition]): GlossaryTerm => ({
+    id: `cardio-${termSlug(term)}`,
+    term,
+    definition,
+    aliases: [],
+    group: termGroup(term),
+    sourceLabel: cardioGlossarySource.label,
+    specialty: 'cardio',
+  })),
+];
 
 const normalize = (value: string) => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/\s*([+/*.-])\s*/g, '$1').replace(/\s+/g, ' ').trim();
 
 /** Search the supplied text locally, preserving meaningful punctuation and case. */
-export function filterGlossary(query: string): GlossaryTerm[] {
+export function filterGlossary(query: string, specialty?: GlossarySpecialty): GlossaryTerm[] {
+  const terms = specialty ? glossaryTerms.filter(item => item.specialty === specialty) : glossaryTerms;
   const normalized = normalize(query);
-  if (!normalized) return glossaryTerms;
+  if (!normalized) return terms;
   const words = normalized.split(' ');
-  return glossaryTerms.filter(item => {
+  return terms.filter(item => {
     const text = normalize([item.term, ...item.aliases, item.definition, item.supplement ?? ''].join(' '));
     return words.every(word => text.includes(word));
   }).sort((a, b) => {

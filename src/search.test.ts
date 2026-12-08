@@ -59,6 +59,7 @@ describe('Busca por nome e assunto', () => {
     expect(new Set(searchIndex.map(item => item.id)).size).toBe(searchIndex.length);
     expect(searchIndex.filter(item => item.kind === 'Módulo')).toHaveLength(modules.length);
     expect(searchContent('derivacao ventricular externa')[0]?.href).toBe('#neuro');
+    expect(searchContent('simulador de ECG')[0]?.href).toBe('#cardio');
     const materialIds = [...learningMaterials, ...apostilas].map(item => item.id);
     expect(searchIndex.filter(item => item.kind === 'PDF').map(item => item.id)).toEqual(materialIds.map(id => `material.${id}`));
     expect(searchContent('quem ama acolhe')[0]?.href).toBe('#biblioteca/acolher-tambem-e-cuidar');
@@ -86,7 +87,7 @@ describe('Busca por nome e assunto', () => {
       expect(searchContent(query)[0].title).toBe('Siglário');
       expect(searchContent(query)[0].href).toBe('#glossario');
     }
-    expect(searchIndex.filter(item => item.kind === 'Siglário')).toHaveLength(746);
+    expect(searchIndex.filter(item => item.kind === 'Siglário')).toHaveLength(glossaryTerms.length);
     expect(searchIndex.some(item => item.kind as string === 'Glossário')).toBe(false);
   });
 

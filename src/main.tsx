@@ -88,6 +88,7 @@ const VirtualCti = lazy(() =>
 const BookReader = lazy(() => import("./BookReader"));
 const PdfReader = lazy(() => import("./PdfReader"));
 const NeuroGuide = lazy(() => import("./features/neuro/NeuroGuide"));
+const CardioGuide = lazy(() => import("./features/cardio/CardioGuide"));
 const icons = [
   HeartPulse,
   ClipboardList,
@@ -98,6 +99,7 @@ const icons = [
   GraduationCap,
   Library,
   Brain,
+  HeartPulse,
 ];
 type InstallEvent = Event & {
   prompt: () => Promise<void>;
@@ -555,6 +557,15 @@ function App() {
                     reference={routeParams.get("ref")}
                   />
                 </Suspense>
+              ) : route === "cardio" ? (
+                <Suspense
+                  fallback={<p role="status">Carregando CTI Cardio…</p>}
+                >
+                  <CardioGuide
+                    section={target}
+                    reference={routeParams.get("ref")}
+                  />
+                </Suspense>
               ) : route === "quiz" ? (
                 <>
                   <CaseStudies initialCase={target} />
@@ -715,6 +726,9 @@ function App() {
                         : target
                     }
                     initialQuery={initialQuery}
+                    initialSpecialty={
+                      routeParams.get("especialidade") ?? undefined
+                    }
                     renderFavorite={(id) => (
                       <FavoriteButton id={`term.${id}`} />
                     )}

@@ -1,0 +1,32 @@
+.cardio-calculators {
+  display: grid;
+  gap: 10px;
+  margin-block-start: 12px;
+}
+
+.cardio-calculator > .cardio-calculator-form {
+  gap: 12px;
+  margin-block: 0 12px;
+}
+
+.cardio-calculator-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 12px;
+}
+
+.cardio-calculator-fields input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+}
+
+.cardio-calculator-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cardio-calculator-actions button {
+  min-height: 44px;
+}

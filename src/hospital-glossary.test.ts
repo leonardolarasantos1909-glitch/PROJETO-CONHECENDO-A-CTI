@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import raw from './data/glossario-hospital.txt?raw';
 import confirmation from './data/siglario-confirmacao.json';
-import { filterGlossary, glossaryConfirmationLabel, glossarySource, glossaryTerms } from './hospital-glossary';
+import { cardioGlossarySource, filterGlossary, glossaryConfirmationLabel, glossarySource, glossaryTerms } from './hospital-glossary';
 import { searchContent } from './search';
 import { findFavorites } from './favorites';
 
@@ -11,20 +11,45 @@ describe('Transcrição do glossário fornecido para o projeto', () => {
   it('preserva o arquivo recebido e as 746 entradas sem duplicar o primeiro envio parcial', async () => {
     const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
     expect(Array.from(new Uint8Array(digest), value => value.toString(16).padStart(2, '0')).join('')).toBe('b4d467453c57ee43fce01d3087965587254677f96c104ccc0d2451630b8bbfa3');
-    expect(glossaryTerms).toHaveLength(746);
-    expect(new Set(glossaryTerms.map(item => item.id)).size).toBe(746);
-    expect(new Set(glossaryTerms.map(item => item.term)).size).toBe(745);
+    const originalTerms = glossaryTerms.filter(item => item.sourceLabel !== cardioGlossarySource.label);
+    expect(originalTerms).toHaveLength(746);
+    expect(glossaryTerms.slice(0, 746)).toEqual(originalTerms);
+    expect(new Set(originalTerms.map(item => item.term)).size).toBe(745);
     expect(byTerm('2D')).toHaveLength(1);
     expect(byTerm('CTI')[0].definition).toBe('Centro de Tratamento Intensivo');
     expect(byTerm('AVP')[0].definition).toBe('Acesso Vascular Periférico');
     expect(byTerm('ºC')[0].definition).toBe('Graus Celsius');
-    for (const item of glossaryTerms) {
+    for (const item of originalTerms) {
       expect(item.id).toMatch(/^[a-z0-9-]+$/);
       expect(item.definition.length).toBeGreaterThan(0);
       expect([glossarySource.label, glossaryConfirmationLabel]).toContain(item.sourceLabel);
       expect(item.group).toMatch(/^(0–9|[A-Z])$/);
       if (item.href) expect(item.href).toMatch(/^#[a-z-]+$/);
     }
+  });
+
+  it('filtra o CTI Cardio preservando os termos, contextos e favoritos da transcrição', () => {
+    const cardio = filterGlossary('', 'cardio');
+    expect(cardio).toHaveLength(35);
+    expect(cardio.filter(item => item.sourceLabel === cardioGlossarySource.label)).toHaveLength(19);
+    expect(glossaryTerms).toHaveLength(765);
+    expect(new Set(glossaryTerms.map(item => item.id)).size).toBe(glossaryTerms.length);
+    expect(byTerm('IC')).toHaveLength(1);
+    expect(filterGlossary('índice cardíaco', 'cardio')[0]).toMatchObject({
+      id: 'ic',
+      definition: 'Insuficiência cardíaca',
+    });
+    expect(filterGlossary('PAI', 'cardio')[0]).toMatchObject({
+      id: 'cardio-pai',
+      definition: 'pressão arterial invasiva',
+    });
+    expect(byTerm('PAI + CD')[0].definition).toBe('Anticorpos irregulares + coombs direto');
+    expect(byTerm('PAI + CD')[0].specialty).toBeUndefined();
+    expect(byTerm('SC').map(item => item.definition)).toEqual(['Subcutâneo', 'superfície corporal']);
+    expect(byTerm('CRM').map(item => item.definition)).toEqual(['Conselho Regional de Medicina', 'cirurgia de revascularização miocárdica']);
+    expect(filterGlossary('CRM', 'cardio').map(item => item.id)).toEqual(['cardio-crm']);
+    expect(findFavorites(['term.crm'])[0].href).toBe('#glossario/crm');
+    expect(findFavorites(['term.cardio-crm'])[0].href).toBe('#glossario/cardio-crm');
   });
 
   it('mantém ambos os significados de HD e os códigos que diferem por caixa ou pontuação', () => {

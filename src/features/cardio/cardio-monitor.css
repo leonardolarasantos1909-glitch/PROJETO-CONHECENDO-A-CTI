@@ -1,0 +1,198 @@
+.cardio-monitor {
+  --cardio-monitor-border: #e6d6da;
+  --cardio-monitor-tint: #fdf4f6;
+  --cardio-monitor-accent: var(--brand-dark, #98253b);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  margin-block: 16px;
+}
+
+.cardio-monitor-intro p {
+  margin-top: 4px;
+  color: #624d55;
+  font-size: 0.875rem;
+}
+
+.cardio-monitor-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+}
+
+.cardio-monitor-modes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cardio-monitor-modes button {
+  min-height: 44px;
+  padding: 8px 11px;
+  border: 1px solid var(--cardio-monitor-border);
+  border-radius: 8px;
+  background: white;
+  color: var(--cardio-monitor-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.cardio-monitor-modes button[aria-pressed="true"] {
+  border-color: var(--cardio-monitor-accent);
+  background: var(--cardio-monitor-accent);
+  color: white;
+}
+
+.cardio-monitor-select {
+  display: grid;
+  flex: 1 1 220px;
+  gap: 4px;
+  min-width: 0;
+  color: #624d55;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.cardio-monitor-select select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border-color: var(--cardio-monitor-border);
+  font-weight: 400;
+}
+
+.cardio-monitor-screen {
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #43343e;
+  border-radius: 12px;
+  background: #221a20;
+  color: #f3eaf0;
+}
+
+.cardio-monitor-screen-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+  padding: 0 4px;
+  font-size: 0.8125rem;
+}
+
+.cardio-monitor-screen-label > span,
+.cardio-monitor-screen-label button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+
+.cardio-monitor-screen-label button {
+  padding-inline: 5px;
+  background: transparent;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cardio-monitor-screen-label button:focus-visible {
+  outline-color: #e9a8b8;
+}
+
+.cardio-monitor-trace {
+  display: block;
+  width: 100%;
+  height: clamp(130px, 25vw, 230px);
+  border-radius: 6px;
+  background: #171316;
+}
+
+.cardio-monitor-study,
+.cardio-monitor-scenario,
+.cardio-monitor-feedback {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid var(--cardio-monitor-border);
+  border-radius: 8px;
+  background: var(--cardio-monitor-tint);
+}
+
+.cardio-monitor-study dl {
+  margin: 4px 0 0;
+}
+
+.cardio-monitor-study dt {
+  font-weight: 600;
+}
+
+.cardio-monitor-study dd {
+  margin: 0;
+}
+
+.cardio-monitor-study dd + dt {
+  margin-top: 8px;
+}
+
+.cardio-monitor-training {
+  display: grid;
+  justify-items: start;
+  gap: 10px;
+}
+
+.cardio-monitor-training fieldset {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 8px 0 0;
+  border: 0;
+}
+
+.cardio-monitor-training legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+.cardio-monitor-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 8px;
+}
+
+.cardio-monitor-choices label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--cardio-monitor-border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.cardio-monitor-choices label:has(input:checked) {
+  border-color: var(--cardio-monitor-accent);
+  background: var(--cardio-monitor-tint);
+}
+
+.cardio-monitor-choices input {
+  flex: 0 0 auto;
+  margin: 5px 0 0;
+  accent-color: var(--cardio-monitor-accent);
+}
+
+.cardio-monitor-training .button {
+  min-height: 44px;
+  font-size: 0.875rem;
+}
+
+.cardio-monitor-training .button:disabled {
+  opacity: 0.6;
+}
+
+.cardio-monitor-feedback {
+  display: block;
+  border-left: 4px solid var(--cardio-monitor-accent);
+}

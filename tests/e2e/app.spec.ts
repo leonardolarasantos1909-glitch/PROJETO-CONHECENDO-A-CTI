@@ -49,6 +49,209 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
     ).toBeVisible();
   }
 });
+test("CTI Cardio navega pelas 18 categorias e integra o catálogo existente", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page
+    .getByRole("link", {
+      name: /CTI Cardio.*Assistência de Enfermagem Cardiovascular/,
+    })
+    .click();
+  await expect(
+    page.getByRole("heading", { name: "CTI Cardio", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByText(
+      "Material educacional com validação clínica institucional pendente.",
+    ),
+  ).toBeVisible();
+  const categories = page.getByRole("navigation", {
+    name: "Categorias do CTI Cardio",
+  });
+  await expect(categories.getByRole("link")).toHaveCount(18);
+  const search = page.getByRole("searchbox", { name: "Buscar no CTI Cardio" });
+  await search.fill("marcapasso");
+  await page
+    .getByRole("combobox", { name: "Categoria", exact: true })
+    .selectOption("dispositivos");
+  await expect(categories.getByRole("link")).toHaveCount(1);
+  await categories.getByRole("link").click();
+  await expect(page).toHaveURL(/#cardio\/dispositivos$/);
+  await page.getByRole("link", { name: /Categorias do CTI Cardio/ }).click();
+  await expect(search).toHaveValue("marcapasso");
+
+  for (const [id, title] of [
+    ["anatomia", "Anatomia e fisiologia cardiovascular"],
+    ["avaliacao", "Avaliação cardiovascular"],
+    ["hemodinamica", "Monitorização hemodinâmica"],
+    ["ecg", "Eletrocardiograma"],
+    ["arritmias", "Arritmias cardíacas"],
+    ["dispositivos", "Dispositivos cardiovasculares"],
+    ["patologias", "Patologias cardiovasculares"],
+    ["pos-operatorio", "Pós-operatório de cirurgia cardíaca"],
+    ["medicamentos", "Medicamentos cardiovasculares"],
+    ["exames", "Exames laboratoriais e diagnósticos"],
+    ["escalas", "Escalas e classificações"],
+    ["emergencias", "Emergências cardiovasculares"],
+    ["calculadoras", "Calculadoras hemodinâmicas"],
+    ["checklist", "Checklist de plantão"],
+    ["registros", "Laboratório de anotações de enfermagem"],
+    ["casos", "Simulador de casos clínicos"],
+    ["glossario", "Glossário cardiovascular"],
+    ["referencias", "Referências científicas"],
+  ]) {
+    await page.goto("/#cardio/" + id);
+    await expect(
+      page.getByRole("heading", { name: title, exact: true }),
+    ).toBeFocused();
+    await expect(page.locator(".cardio-guide .neuro-section")).toHaveCount(1);
+  }
+  await expect(page.locator(".neuro-reference-list > li")).toHaveCount(15);
+  await expect(page.locator(".cardio-guide a[href^='https://']")).toHaveCount(
+    17,
+  );
+
+  await page.goto("/#cardio/medicamentos");
+  await page.getByRole("link", { name: "[3]", exact: true }).click();
+  await expect(page.locator("#cardio-reference-3")).toBeFocused();
+  await page.goto("/#cardio/medicamentos");
+  await page.getByRole("link", { name: "Noradrenalina", exact: true }).click();
+  await expect(
+    page.locator(".dilution-panel input[type='search']"),
+  ).toHaveValue("norepinefrina");
+
+  await page.goto("/#cardio/glossario");
+  await page
+    .getByRole("link", { name: "Abrir Siglário filtrado por CTI Cardio" })
+    .click();
+  await expect(
+    page.getByRole("combobox", { name: "Especialidade", exact: true }),
+  ).toHaveValue("cardio");
+  await expect(page.locator(".starter-results")).toContainText(
+    "35 termos encontrados",
+  );
+});
+test("CTI Cardio estuda e treina com monitor de ECG simulado", async ({
+  page,
+}) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/#cardio/arritmias");
+  const monitor = page.getByRole("region", {
+    name: "Simulador de monitor cardíaco",
+  });
+  await expect(
+    monitor.getByRole("img", { name: /Traçado sintético de ECG/ }),
+  ).toBeVisible();
+  await expect(
+    monitor.getByText("Traçado estático", { exact: true }),
+  ).toBeVisible();
+  const rhythm = monitor.getByRole("combobox", { name: /Ritmo ou cenário/ });
+  await expect(rhythm.locator("option")).toHaveCount(17);
+  await rhythm.selectOption("aesp");
+  await expect(
+    monitor.getByRole("heading", {
+      name: "Atividade elétrica sem pulso (AESP)",
+    }),
+  ).toBeVisible();
+  await expect(
+    monitor.getByText(/Não é ritmo identificável apenas por desenho de ECG/),
+  ).toBeVisible();
+
+  await monitor.getByRole("button", { name: "Modo treinamento" }).click();
+  await expect(rhythm).toHaveCount(0);
+  await expect(monitor.getByRole("status")).toHaveCount(0);
+  await monitor.getByRole("radio").first().check();
+  await monitor.getByRole("button", { name: "Conferir resposta" }).click();
+  await expect(monitor.getByRole("status")).toContainText(
+    /Resposta (correta|esperada)/,
+  );
+  await monitor.getByRole("button", { name: "Próximo traçado" }).click();
+  await expect(monitor.getByRole("status")).toHaveCount(0);
+});
+
+test("CTI Cardio reproduz os exemplos de cálculo e valida campos", async ({
+  page,
+}) => {
+  await page.goto("/#cardio/calculadoras");
+  const tools = page.locator(".cardio-calculator");
+  for (const [title, expected] of [
+    ["PAM estimada", "80 mmHg"],
+    ["Pressão de pulso", "60 mmHg"],
+    ["Débito cardíaco", "5,6 L/min"],
+    ["Índice cardíaco", "3,11 L/min/m²"],
+    ["Superfície corporal (Mosteller)", "2,00 m²"],
+    ["Índice de choque", "1,22 adimensional"],
+    ["Diurese por peso/hora", "0,50 mL/kg/h"],
+    ["Balanço hídrico", "+400 mL"],
+    ["FC em ECG regular", "75 bpm"],
+    ["FC em ECG irregular", "72 bpm"],
+  ]) {
+    await tools.locator("summary").filter({ hasText: title }).click();
+    const form = page.getByRole("form", { name: title, exact: true });
+    await form.getByRole("button", { name: "Usar exemplo" }).click();
+    await expect(form.locator("output")).toHaveText(expected);
+    await form.getByRole("button", { name: "Limpar" }).click();
+    await expect(form.locator("output")).toHaveCount(0);
+  }
+  const rate = page.getByRole("form", {
+    name: "FC em ECG regular",
+    exact: true,
+  });
+  const squares = rate.getByLabel("Quadrados grandes entre R");
+  await squares.fill("2,5");
+  await expect(rate.locator("output")).toHaveText("120 bpm");
+  await squares.fill("0");
+  await expect(rate.getByRole("alert")).toBeVisible();
+  await expect(rate.locator("output")).toHaveCount(0);
+});
+test("CTI Cardio acompanha e reinicia checklist e simulador de casos", async ({
+  page,
+}) => {
+  await page.goto("/#cardio/checklist");
+  const items = page.getByRole("checkbox");
+  await expect(items).toHaveCount(25);
+  await items.first().check();
+  const checklist = page.getByRole("progressbar", {
+    name: "Progresso do checklist",
+  });
+  await expect(checklist).toHaveAttribute("value", "1");
+  await page.getByRole("button", { name: "Reiniciar checklist" }).click();
+  await expect(checklist).toHaveAttribute("value", "0");
+  await expect(items.first()).not.toBeChecked();
+
+  await page.goto("/#cardio/casos");
+  const progress = page.getByRole("progressbar", {
+    name: "Progresso dos casos",
+  });
+  const training = page.locator(".neuro-case");
+  for (const [index, answer] of [
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "D",
+    "A",
+    "C",
+    "B",
+    "D",
+  ].entries()) {
+    await training.locator('input[value="' + answer + '"]').check();
+    await training.getByRole("button", { name: "Conferir resposta" }).click();
+    await expect(training.getByRole("status")).toContainText(
+      "Resposta correta.",
+    );
+    await expect(progress).toHaveAttribute("value", String(index + 1));
+    if (index < 9)
+      await page.getByRole("button", { name: "Próximo caso" }).click();
+  }
+  await expect(
+    page.getByText(/Pontuação final.*10 de 10 acertos/),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Repetir treinamento" }).click();
+  await expect(progress).toHaveAttribute("value", "0");
+});
 test("CTI Neuro navega pelas 12 categorias e integra fontes e Diluição", async ({
   page,
 }) => {

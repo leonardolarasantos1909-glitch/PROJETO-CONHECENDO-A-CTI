@@ -1,7 +1,7 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { ArrowRight, ArrowUpRight, Check, ClipboardCheck, Search, X } from 'lucide-react';
 import { filterGlossary, firstDayItems, glossaryTerms } from './starter-data';
-import { glossarySource } from './hospital-glossary';
+import { cardioGlossarySource, glossarySource, type GlossarySpecialty } from './hospital-glossary';
 import { readSavedIds, writeSavedIds } from './learning-storage';
 import './starter-tools.css';
 
@@ -49,11 +49,16 @@ export function FirstDayChecklist() {
 const GLOSSARY_PAGE_SIZE = 40;
 const GLOSSARY_INITIALS = ['0–9', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
 
-export function Glossary({ renderFavorite, initialTerm, initialQuery }: { renderFavorite?: (id: string) => ReactNode; initialTerm?: string; initialQuery?: string }) {
+function glossarySpecialty(value?: string): GlossarySpecialty | '' {
+  return value === 'cardio' ? value : '';
+}
+
+export function Glossary({ renderFavorite, initialTerm, initialQuery, initialSpecialty }: { renderFavorite?: (id: string) => ReactNode; initialTerm?: string; initialQuery?: string; initialSpecialty?: string }) {
   const initialEntry = glossaryTerms.find(item => item.id === initialTerm);
   const [query, setQuery] = useState(() => initialEntry?.term ?? initialQuery ?? '');
   const [selectedTermId, setSelectedTermId] = useState<string | undefined>(() => initialEntry?.id);
   const [group, setGroup] = useState('');
+  const [specialty, setSpecialty] = useState(() => glossarySpecialty(initialSpecialty));
   const [limit, setLimit] = useState(GLOSSARY_PAGE_SIZE);
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsHeadingRef = useRef<HTMLHeadingElement>(null);
@@ -61,7 +66,7 @@ export function Glossary({ renderFavorite, initialTerm, initialQuery }: { render
   const firstNewResultRef = useRef<number | null>(null);
   const prefix = useId();
   const groups = GLOSSARY_INITIALS;
-  const results = filterGlossary(query).filter(item => (!group || item.group === group) && (!selectedTermId || item.id === selectedTermId));
+  const results = filterGlossary(query, specialty || undefined).filter(item => (!group || item.group === group) && (!selectedTermId || item.id === selectedTermId));
   const visibleResults = results.slice(0, limit);
 
   useEffect(() => {
@@ -69,16 +74,17 @@ export function Glossary({ renderFavorite, initialTerm, initialQuery }: { render
     setQuery(entry?.term ?? initialQuery ?? '');
     setSelectedTermId(entry?.id);
     setGroup('');
+    setSpecialty(glossarySpecialty(initialSpecialty));
     setLimit(GLOSSARY_PAGE_SIZE);
     firstNewResultRef.current = null;
-  }, [initialTerm, initialQuery]);
+  }, [initialTerm, initialQuery, initialSpecialty]);
 
   useEffect(() => {
     const index = firstNewResultRef.current;
     if (index === null) return;
     firstNewResultRef.current = null;
     gridRef.current?.querySelectorAll<HTMLElement>('.starter-term')[index]?.focus();
-  }, [limit, query, group, selectedTermId]);
+  }, [limit, query, group, specialty, selectedTermId]);
 
   function updateQuery(value: string) {
     firstNewResultRef.current = null;
@@ -106,9 +112,21 @@ export function Glossary({ renderFavorite, initialTerm, initialQuery }: { render
         setGroup(event.target.value);
         setLimit(GLOSSARY_PAGE_SIZE);
       }}><option value="">Todas as iniciais</option>{groups.map(initial => <option key={initial} value={initial}>{initial}</option>)}</select></label>
+      <label className="glossary-initial-filter" htmlFor={`${prefix}-specialty`}>
+        <span>Especialidade</span>
+        <select id={`${prefix}-specialty`} value={specialty} onChange={event => {
+          firstNewResultRef.current = null;
+          setSelectedTermId(undefined);
+          setSpecialty(glossarySpecialty(event.target.value));
+          setLimit(GLOSSARY_PAGE_SIZE);
+        }}>
+          <option value="">Todas as especialidades</option>
+          <option value="cardio">CTI Cardio</option>
+        </select>
+      </label>
     </form>
     <h3 className="glossary-results-heading" ref={resultsHeadingRef} tabIndex={-1}>Resultados do siglário</h3>
-    <p className="starter-results" role="status" aria-live="polite" aria-atomic="true">{results.length === 1 ? '1 termo encontrado' : `${results.length} termos encontrados`}{query ? ` para “${query}”` : ''}{group ? ` com inicial ${group}` : ''}. Mostrando {visibleResults.length} de {results.length}. O siglário tem {glossaryTerms.length} entradas.</p>
+    <p className="starter-results" role="status" aria-live="polite" aria-atomic="true">{results.length === 1 ? '1 termo encontrado' : `${results.length} termos encontrados`}{query ? ` para “${query}”` : ''}{group ? ` com inicial ${group}` : ''}{specialty === 'cardio' ? ' em CTI Cardio' : ''}. Mostrando {visibleResults.length} de {results.length}. O siglário tem {glossaryTerms.length} entradas.</p>
     <div ref={gridRef} className="starter-glossary-grid" id={`${prefix}-results`}>{visibleResults.map(item => <article className="starter-term" id={`glossary-${item.id}`} key={item.id} tabIndex={-1} aria-labelledby={`${prefix}-term-${item.id}`}>
       <div className="starter-term-top"><h3 id={`${prefix}-term-${item.id}`}>{item.term}</h3>{renderFavorite?.(item.id)}</div>
       <p>{item.definition}</p>
@@ -116,13 +134,17 @@ export function Glossary({ renderFavorite, initialTerm, initialQuery }: { render
       {item.reviewNote && <div className="glossary-review-note"><strong>Conferir com a fonte</strong><p>{item.reviewNote}</p></div>}
       {item.href && <a className="starter-related" href={item.href}>Explorar assunto relacionado <ArrowRight size={17} aria-hidden="true"/></a>}
       {item.reference && <div className="starter-term-source"><a href={item.reference.href} target="_blank" rel="noopener noreferrer">{item.reference.label} <ArrowUpRight size={15} aria-hidden="true"/></a></div>}
-      {item.sourceLabel !== glossarySource.label && <p className="starter-term-source">{item.sourceLabel}</p>}
+      {item.specialty === 'cardio' && <div className="starter-term-source"><a href={cardioGlossarySource.href}>{cardioGlossarySource.label} <ArrowRight size={15} aria-hidden="true"/></a></div>}
+      {item.sourceLabel !== glossarySource.label && item.sourceLabel !== cardioGlossarySource.label && <p className="starter-term-source">{item.sourceLabel}</p>}
     </article>)}</div>
     {visibleResults.length < results.length && <button className="starter-secondary glossary-more" type="button" aria-controls={`${prefix}-results`} onClick={() => {
       firstNewResultRef.current = visibleResults.length;
       setLimit(previous => previous + GLOSSARY_PAGE_SIZE);
     }}>Mostrar mais termos</button>}
-    {!results.length && <div className="starter-empty"><h3>Nenhum termo encontrado.</h3><p>Tente outra sigla ou palavra da definição, ou limpe a pesquisa e o filtro.</p><button className="starter-secondary" type="button" onClick={clearSearch}>Mostrar todos os termos</button></div>}
+    {!results.length && <div className="starter-empty"><h3>Nenhum termo encontrado.</h3><p>Tente outra sigla ou palavra da definição, ou limpe a pesquisa e os filtros.</p><button className="starter-secondary" type="button" onClick={() => {
+      setSpecialty('');
+      clearSearch();
+    }}>Mostrar todos os termos</button></div>}
     <p className="starter-review glossary-transcription-source">Transcrição fornecida para este projeto, a partir do glossário indicado no Google Looker Studio, com atualizações enviadas pelo responsável, que informou conferência com a instituição. Essa confirmação foi relatada pelo responsável; não representa aprovação institucional do aplicativo. Revisão clínica e institucional do aplicativo pendente.</p>
   </section>;
 }

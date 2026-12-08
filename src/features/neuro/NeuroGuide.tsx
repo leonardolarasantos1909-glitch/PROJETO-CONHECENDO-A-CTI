@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
-import Markdown, { type Components } from "react-markdown";
-import remarkGfm from "remark-gfm";
-import { normalizeSearch } from "../../search";
+import { SpecialtyDashboard } from "../specialties/SpecialtyDashboard";
+import { SpecialtyMarkdown } from "../specialties/SpecialtyMarkdown";
 import { NeuroCalculator } from "./NeuroCalculator";
 import { NeuroDiagrams } from "./NeuroDiagrams";
 import { NeuroScales } from "./NeuroScales";
@@ -16,33 +15,6 @@ import {
 } from "./neuro-content";
 import "./neuro.css";
 
-const markdownComponents: Components = {
-  table({ children }) {
-    return (
-      <div
-        className="neuro-table-scroll"
-        role="region"
-        aria-label="Tabela do módulo CTI Neuro"
-        tabIndex={0}
-      >
-        <table>{children}</table>
-      </div>
-    );
-  },
-  a({ href, children }) {
-    const external = href?.startsWith("https://");
-    return (
-      <a
-        href={href}
-        target={external ? "_blank" : undefined}
-        rel={external ? "noopener noreferrer" : undefined}
-      >
-        {children}
-      </a>
-    );
-  },
-};
-
 function NeuroMarkdown({
   children,
   citations = true,
@@ -50,19 +22,13 @@ function NeuroMarkdown({
   children: string;
   citations?: boolean;
 }) {
-  const text = citations
-    ? children.replace(
-        /\[(\d+)\]/g,
-        (_, number: string) =>
-          "[\\[" + number + "\\]](#neuro/referencias?ref=" + number + ")",
-      )
-    : children;
   return (
-    <div className="neuro-content">
-      <Markdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
-        {text}
-      </Markdown>
-    </div>
+    <SpecialtyMarkdown
+      specialty="CTI Neuro"
+      referenceRoute={citations ? "#neuro/referencias" : undefined}
+    >
+      {children}
+    </SpecialtyMarkdown>
   );
 }
 
@@ -302,100 +268,15 @@ function SectionContent({ section }: { section: NeuroSection }) {
   }
 }
 
-const searchableSections = neuroSections.map((section) => ({
-  section,
-  text: normalizeSearch(
-    [
-      section.title,
-      section.summary,
-      section.markdown,
-      section.id === "patologias"
-        ? "AVC hemorrágico aneurisma cerebral hematomas intracranianos"
-        : "",
-    ].join(" "),
-  ),
+const neuroCategories = neuroSections.map((section) => ({
+  ...section,
+  href: "#neuro/" + section.id,
+  searchText:
+    section.markdown +
+    (section.id === "patologias"
+      ? " AVC hemorrágico aneurisma cerebral hematomas intracranianos"
+      : ""),
 }));
-
-function Dashboard({
-  query,
-  category,
-  onQuery,
-  onCategory,
-}: {
-  query: string;
-  category: string;
-  onQuery: (value: string) => void;
-  onCategory: (value: string) => void;
-}) {
-  const terms = normalizeSearch(query).split(" ").filter(Boolean);
-  const visible = searchableSections.filter(
-    ({ section, text }) =>
-      (!category || section.id === category) &&
-      terms.every((term) => text.includes(term)),
-  );
-
-  return (
-    <div className="neuro-dashboard">
-      <div className="neuro-overview">
-        <p>
-          <strong>Material educacional com validação clínica pendente.</strong>{" "}
-          Em deterioração aguda, acione a equipe imediatamente.
-        </p>
-        <Disclosure
-          title="Público, versão e orientações de uso"
-          markdown={neuroIntroduction}
-        />
-      </div>
-      <div className="neuro-filters">
-        <label>
-          Buscar no CTI Neuro
-          <input
-            type="search"
-            value={query}
-            onChange={(event) => onQuery(event.target.value)}
-          />
-        </label>
-        <label>
-          <span id="neuro-category-filter">Categoria</span>
-          <select
-            aria-labelledby="neuro-category-filter"
-            value={category}
-            onChange={(event) => onCategory(event.target.value)}
-          >
-            <option value="">Todas as categorias</option>
-            {neuroSections.map(({ id, title }) => (
-              <option value={id} key={id}>
-                {title}
-              </option>
-            ))}
-          </select>
-        </label>
-      </div>
-      <p role="status">
-        {visible.length}{" "}
-        {visible.length === 1
-          ? "categoria encontrada"
-          : "categorias encontradas"}
-      </p>
-      {visible.length > 0 ? (
-        <nav
-          className="neuro-category-grid"
-          aria-label="Categorias do CTI Neuro"
-        >
-          {visible.map(({ section: { id, title, summary, icon: Icon } }) => (
-            <a className="neuro-category-card" href={"#neuro/" + id} key={id}>
-              <Icon size={24} aria-hidden="true" />
-              <strong>{title}</strong>
-              <span>{summary}</span>
-            </a>
-          ))}
-        </nav>
-      ) : (
-        <p>Nenhuma categoria corresponde aos filtros.</p>
-      )}
-    </div>
-  );
-}
 
 export default function NeuroGuide({
   section,
@@ -485,7 +366,23 @@ export default function NeuroGuide({
           </nav>
         </>
       ) : (
-        <Dashboard
+        <SpecialtyDashboard
+          specialty="CTI Neuro"
+          overview={
+            <>
+              <p>
+                <strong>
+                  Material educacional com validação clínica pendente.
+                </strong>{" "}
+                Em deterioração aguda, acione a equipe imediatamente.
+              </p>
+              <Disclosure
+                title="Público, versão e orientações de uso"
+                markdown={neuroIntroduction}
+              />
+            </>
+          }
+          categories={neuroCategories}
           query={query}
           category={category}
           onQuery={setQuery}
