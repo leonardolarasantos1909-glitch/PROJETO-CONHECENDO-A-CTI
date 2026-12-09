@@ -307,6 +307,10 @@
 }
 
 @media print {
+  body:has(> .cart-checklist-report[open]) {
+    page: cart-checklist-report;
+  }
+
   body:has(> .cart-checklist-report[open]) > :not(.cart-checklist-report) {
     display: none !important;
   }
@@ -316,8 +320,8 @@
     --report-surface: #fff;
     --report-border: #777;
     --report-tint: #eee;
-    page: cart-checklist-report;
     position: static;
+    inset: auto;
     width: auto;
     max-width: none;
     max-height: none;

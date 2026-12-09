@@ -333,7 +333,7 @@ export function CartChecklist() {
         className="cart-checklist-section"
         aria-labelledby="cart-checklist-data"
       >
-        <h3 id="cart-checklist-data">Dados da conferência</h3>
+        <h2 id="cart-checklist-data">Dados da conferência</h2>
         <p>
           Use números fictícios. O exercício permanece nesta tela, sem registro
           oficial nem autorização para abrir lacres.
@@ -401,7 +401,7 @@ export function CartChecklist() {
         className="cart-checklist-section"
         aria-labelledby="cart-checklist-items"
       >
-        <h3 id="cart-checklist-items">Conferência dos itens</h3>
+        <h2 id="cart-checklist-items">Conferência dos itens</h2>
         <dl
           className="cart-checklist-totals"
           aria-label="Indicadores da conferência"
@@ -478,7 +478,7 @@ export function CartChecklist() {
         className="cart-checklist-section"
         aria-labelledby="cart-checklist-closing"
       >
-        <h3 id="cart-checklist-closing">Encerramento demonstrativo</h3>
+        <h2 id="cart-checklist-closing">Encerramento demonstrativo</h2>
         <SealGroup
           label="Novo lacre"
           seals={session.closingSeals}
