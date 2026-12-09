@@ -16,6 +16,7 @@ import {
   Activity,
   ClipboardList,
   ShieldCheck,
+  ShieldPlus,
   FilePenLine,
   GraduationCap,
   Library,
@@ -89,6 +90,7 @@ const BookReader = lazy(() => import("./BookReader"));
 const PdfReader = lazy(() => import("./PdfReader"));
 const NeuroGuide = lazy(() => import("./features/neuro/NeuroGuide"));
 const CardioGuide = lazy(() => import("./features/cardio/CardioGuide"));
+const Area3Guide = lazy(() => import("./features/area3/Area3Guide"));
 const icons = [
   HeartPulse,
   ClipboardList,
@@ -100,6 +102,7 @@ const icons = [
   Library,
   Brain,
   HeartPulse,
+  ShieldPlus,
 ];
 type InstallEvent = Event & {
   prompt: () => Promise<void>;
@@ -124,9 +127,9 @@ function App() {
     locationState.pathname.replace(/^\//, "") + locationState.search ||
     "inicio";
   const [, setRoutePath] = useState(routePath);
-  const [calculator, setCalculator] = useState(false);
+  const [calculator, setCalculator] = useState<string | null>(null);
   const [routeBase, routeQuery] = routePath.split("?");
-  const [route, target] = routeBase.split("/");
+  const [route, target, item] = routeBase.split("/");
   const isRcpRoute = route === "rcp";
   const routeParams = new URLSearchParams(routeQuery);
   const initialQuery = routeParams.get("q") ?? undefined;
@@ -357,7 +360,7 @@ function App() {
                 <a href="#rcp">Registro de RCP</a>
               </nav>
             </details>
-            <button className="secondary" onClick={() => setCalculator(true)}>
+            <button className="secondary" onClick={() => setCalculator("math")}>
               Calculadora
             </button>
             <span className="badge">
@@ -564,6 +567,18 @@ function App() {
                   <CardioGuide
                     section={target}
                     reference={routeParams.get("ref")}
+                  />
+                </Suspense>
+              ) : route === "area-3" ? (
+                <Suspense
+                  fallback={<p role="status">Carregando CTI Área 3…</p>}
+                >
+                  <Area3Guide
+                    section={target}
+                    item={item}
+                    query={initialQuery}
+                    reference={routeParams.get("ref")}
+                    openCalculator={setCalculator}
                   />
                 </Suspense>
               ) : route === "quiz" ? (
@@ -906,7 +921,10 @@ function App() {
       <InstallHint />
       {calculator && (
         <Suspense fallback={<p role="status">Abrindo calculadora…</p>}>
-          <Calculator close={() => setCalculator(false)} />
+          <Calculator
+            initialKind={calculator}
+            close={() => setCalculator(null)}
+          />
         </Suspense>
       )}
       {detail && (

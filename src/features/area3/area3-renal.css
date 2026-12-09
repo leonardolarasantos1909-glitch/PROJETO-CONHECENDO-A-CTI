@@ -1,0 +1,30 @@
+.area3-nephron {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  align-items: center;
+  gap: 8px 18px;
+  margin: 12px 0 0;
+  padding: 14px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+  background: var(--neuro-tint);
+}
+
+.area3-nephron figcaption {
+  grid-column: 1 / -1;
+}
+
+.area3-nephron figcaption span {
+  display: block;
+  color: var(--neuro-muted);
+  font-size: 0.875rem;
+}
+
+.area3-nephron svg {
+  width: min(100%, 310px);
+  justify-self: center;
+}
+
+.area3-nephron ol {
+  margin: 0;
+}

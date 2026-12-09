@@ -1,0 +1,208 @@
+export const area3AtlasEntries = [
+  {
+    id: "kpc",
+    title: "KPC",
+    kind: "Resistência",
+    aliases: [
+      "Klebsiella pneumoniae carbapenemase",
+      "carbapenemase",
+      "enterobactéria resistente",
+      "ERC",
+    ],
+  },
+  {
+    id: "ndm",
+    title: "NDM",
+    kind: "Resistência",
+    aliases: [
+      "metalo-beta-lactamase",
+      "New Delhi metallo-beta-lactamase",
+      "carbapenemase",
+      "ERC",
+    ],
+  },
+  {
+    id: "blee",
+    title: "ESBL / BLEE",
+    kind: "Resistência",
+    aliases: [
+      "beta-lactamase de espectro estendido",
+      "β-lactamase de espectro estendido",
+      "extended spectrum beta-lactamase",
+    ],
+  },
+  {
+    id: "mrsa",
+    title: "MRSA",
+    kind: "Resistência",
+    aliases: [
+      "Staphylococcus aureus resistente à meticilina",
+      "SARM",
+      "oxacilina",
+    ],
+  },
+  {
+    id: "vre",
+    title: "VRE",
+    kind: "Resistência",
+    aliases: ["enterococo resistente à vancomicina", "ERV"],
+  },
+  {
+    id: "klebsiella-pneumoniae",
+    title: "Klebsiella pneumoniae",
+    kind: "Bactéria",
+    aliases: ["klebsiella", "K. pneumoniae", "enterobactéria"],
+  },
+  {
+    id: "acinetobacter-baumannii",
+    title: "Acinetobacter baumannii",
+    kind: "Bactéria",
+    aliases: ["acinetobacter", "A. baumannii", "CRAB", "não fermentador"],
+  },
+  {
+    id: "pseudomonas-aeruginosa",
+    title: "Pseudomonas aeruginosa",
+    kind: "Bactéria",
+    aliases: ["pseudomonas", "P. aeruginosa", "não fermentador"],
+  },
+  {
+    id: "escherichia-coli",
+    title: "Escherichia coli",
+    kind: "Bactéria",
+    aliases: ["E. coli", "E coli", "enterobactéria"],
+  },
+  {
+    id: "enterococcus-faecium",
+    title: "Enterococcus faecium",
+    kind: "Bactéria",
+    aliases: ["E. faecium", "enterococo"],
+  },
+  {
+    id: "enterococcus-faecalis",
+    title: "Enterococcus faecalis",
+    kind: "Bactéria",
+    aliases: ["E. faecalis", "enterococo"],
+  },
+  {
+    id: "candida-auris",
+    title: "Candida auris",
+    kind: "Fungo",
+    aliases: [
+      "C. auris",
+      "Candidozyma auris",
+      "levedura",
+      "candidíase invasiva",
+    ],
+  },
+  {
+    id: "clostridioides-difficile",
+    title: "Clostridioides difficile",
+    kind: "Bactéria",
+    aliases: [
+      "C. difficile",
+      "C diff",
+      "Clostridium difficile",
+      "esporos",
+      "ICD",
+      "colite",
+    ],
+  },
+  {
+    id: "mycobacterium-tuberculosis",
+    title: "Mycobacterium tuberculosis",
+    kind: "Bactéria",
+    aliases: ["M. tuberculosis", "bacilo de Koch", "tuberculose", "TB", "BAAR"],
+  },
+  {
+    id: "norovirus",
+    title: "Norovírus",
+    kind: "Vírus",
+    aliases: ["norovírus", "gastroenterite viral", "calicivírus"],
+  },
+  {
+    id: "rotavirus",
+    title: "Rotavírus",
+    kind: "Vírus",
+    aliases: ["rotavírus", "gastroenterite viral"],
+  },
+  {
+    id: "influenza",
+    title: "Influenza",
+    kind: "Vírus",
+    aliases: ["gripe", "influenza A", "influenza B"],
+  },
+  {
+    id: "sars-cov-2",
+    title: "SARS-CoV-2",
+    kind: "Vírus",
+    aliases: ["covid", "covid-19", "coronavírus", "SARS CoV 2"],
+  },
+  {
+    id: "vsr",
+    title: "Vírus sincicial respiratório",
+    kind: "Vírus",
+    aliases: ["VSR", "RSV", "bronquiolite"],
+  },
+  {
+    id: "adenovirus",
+    title: "Adenovírus",
+    kind: "Vírus",
+    aliases: ["adenovírus", "conjuntivite adenoviral", "gastroenterite viral"],
+  },
+  {
+    id: "varicela-zoster",
+    title: "Vírus varicela-zóster",
+    kind: "Vírus",
+    aliases: ["VZV", "VVZ", "varicela", "catapora", "herpes-zóster"],
+  },
+  {
+    id: "sarampo",
+    title: "Sarampo",
+    kind: "Doença",
+    aliases: ["vírus do sarampo", "morbillivirus", "measles"],
+  },
+  {
+    id: "neisseria-meningitidis",
+    title: "Neisseria meningitidis",
+    kind: "Bactéria",
+    aliases: [
+      "N. meningitidis",
+      "meningococo",
+      "meningite meningocócica",
+      "meningococcemia",
+    ],
+  },
+  {
+    id: "bordetella-pertussis",
+    title: "Bordetella pertussis",
+    kind: "Bactéria",
+    aliases: ["B. pertussis", "coqueluche", "pertussis"],
+  },
+  {
+    id: "hepatite-b",
+    title: "Hepatite B",
+    kind: "Doença",
+    aliases: ["HBV", "VHB", "vírus da hepatite B", "HBsAg"],
+  },
+  {
+    id: "hepatite-c",
+    title: "Hepatite C",
+    kind: "Doença",
+    aliases: ["HCV", "VHC", "vírus da hepatite C", "anti-HCV"],
+  },
+  {
+    id: "hiv",
+    title: "HIV",
+    kind: "Vírus",
+    aliases: ["vírus da imunodeficiência humana", "aids", "HIV 1", "HIV 2"],
+  },
+  {
+    id: "sarcoptes-scabiei",
+    title: "Sarcoptes scabiei",
+    kind: "Parasita",
+    aliases: ["sarna", "escabiose", "ácaro", "escabiose crostosa"],
+  },
+] as const;
+
+export type Area3AtlasEntry = (typeof area3AtlasEntries)[number];
+export type Area3MicrobeId = Area3AtlasEntry["id"];

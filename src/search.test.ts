@@ -6,6 +6,7 @@ import { glossaryTerms } from './starter-data';
 import { learningMaterials } from './materials';
 import { apostilas } from './apostilas';
 import { caseStudies } from './cases';
+import { area3SearchEntries } from './features/area3/area3-index';
 
 describe('Busca por nome e assunto', () => {
   it('prioriza o conteúdo específico para nomes, siglas e aliases', () => {
@@ -68,11 +69,12 @@ describe('Busca por nome e assunto', () => {
       expect(item.title).toBeTruthy();
       expect(item.description).toBeTruthy();
       expect(item.external).not.toBe(true);
-      expect(item.href).toMatch(/^#[a-z0-9-]+(?:\/[a-z0-9-]+)?$/);
+      expect(item.href).toMatch(/^#[a-z0-9-]+(?:\/[a-z0-9-]+){0,2}$/);
       const [route, target] = item.href.slice(1).split('/');
       if (route === 'glossario') { if (target) expect(glossaryTerms.some(term => term.id === target)).toBe(true); }
       else if (route === 'biblioteca') { if (target) expect(materialIds).toContain(target); }
       else if (route === 'quiz') { if (target) expect(caseStudies.some(studyCase => studyCase.id === target)).toBe(true); }
+      else if (route === 'area-3' && target) expect(area3SearchEntries.some(entry => entry.href === item.href)).toBe(true);
       else if (['caderno', 'primeiro-dia', 'favoritos', 'clinica', 'diluicao', 'integracao', 'rcp', 'cti-virtual'].includes(route)) expect(target).toBeUndefined();
       else {
         const module = modules.find(entry => entry.id === route);
@@ -81,6 +83,14 @@ describe('Busca por nome e assunto', () => {
         if (target) expect(module!.topics.some(topic => topicSlug(topic.title) === target)).toBe(true);
       }
     }
+  });
+
+  it('leva a equipamentos, agentes, doenças, alarmes e precauções do CTI Área 3', () => {
+    expect(searchContent('prismax')[0]?.href).toBe('#area-3/terapias/prismax');
+    expect(searchContent('lesao renal aguda')[0]?.href).toBe('#area-3/nefrologia/lra');
+    expect(searchContent('CÂNDIDA AURIS').map(item => item.href)).toContain('#area-3/atlas/candida-auris');
+    expect(searchContent('pressao transmembrana').map(item => item.href)).toContain('#area-3/ferramentas/alarmes');
+    expect(searchContent('precaucao para goticulas')[0]?.href).toBe('#area-3/precaucoes/goticulas');
   });
   it('encontra o Siglário pelo nome novo e pelo nome anterior', () => {
     for (const query of ['Siglário', 'siglario', 'glossario']) {

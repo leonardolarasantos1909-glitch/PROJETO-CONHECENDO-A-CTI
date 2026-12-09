@@ -59,6 +59,24 @@ export function calculate(
       unit = "mL";
       note = "Entradas menos saídas no mesmo período.";
       break;
+    case "crrt":
+      if (a.length !== 2)
+        throw new Error("Preencha a vazão de efluente e o peso.");
+      positive(1);
+      value = a[0] / a[1];
+      unit = "mL/kg/h";
+      note =
+        "Vazão de efluente ÷ peso. A estimativa não incorpora pré-diluição, interrupções ou a depuração efetiva.";
+      break;
+    case "fluid-removal":
+      if (a.length !== 2)
+        throw new Error("Preencha a taxa de remoção e o tempo efetivo.");
+      positive(1);
+      value = a[0] * a[1];
+      unit = "mL";
+      note =
+        "Taxa média de remoção líquida do paciente × tempo efetivo. Use somente o tempo em que essa taxa se aplica. O volume total de efluente é uma medida diferente.";
+      break;
     case "urine":
       positive(1, 2);
       value = a[0] / a[1] / a[2];

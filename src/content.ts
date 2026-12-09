@@ -52,7 +52,8 @@ topic('Intercorrências e comunicação','Adequado: descrever achado objetivo, h
 {id:'quiz',title:'Quiz interativo',description:'Pratique com situações fictícias e aprenda com cada resposta.',label:'Teste seus conhecimentos',topics:[]},
 {id:'biblioteca',title:'Biblioteca científica',description:'Cadernos, apostilas de estudo e fontes para aprofundar o aprendizado.',label:'Aprenda com fontes',topics:[]},
 {id:'neuro',title:'CTI Neuro',description:'Assistência de Enfermagem Neurointensiva',label:'Explore os cuidados neurointensivos',topics:[]},
-{id:'cardio',title:'CTI Cardio',description:'Assistência de Enfermagem Cardiovascular',label:'Explore os cuidados cardiovasculares',topics:[]} ];
+{id:'cardio',title:'CTI Cardio',description:'Assistência de Enfermagem Cardiovascular',label:'Explore os cuidados cardiovasculares',topics:[]},
+{id:'area-3',title:'CTI Área 3',description:'Nefrologia e Controle de Infecções',label:'Explore terapias dialíticas, precauções e microbiologia',topics:[]} ];
 export const sources = [
 {title:'Anvisa — Segurança do paciente',url:'https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/seguranca-do-paciente',description:'Materiais oficiais e orientações sobre segurança na assistência.'},
 {title:'Ministério da Saúde — Saúde de A a Z',url:'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z',description:'Portal de consulta a informações públicas de saúde.'},

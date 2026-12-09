@@ -1,0 +1,268 @@
+.area3-dialysis {
+  --dialysis-ink: var(--neuro-ink, #30282b);
+  --dialysis-muted: var(--neuro-muted, #5e4a52);
+  --dialysis-accent: var(--neuro-accent, var(--brand-dark, #98253b));
+  --dialysis-border: var(--neuro-border, #e6d6da);
+  --dialysis-tint: var(--neuro-tint, #fdf4f6);
+  --dialysis-surface: var(--area3-surface, #fff);
+  --dialysis-fluid: #275481;
+  --dialysis-fluid-tint: #eaf4fc;
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  color: var(--dialysis-ink);
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-color-scheme: dark) {
+  .area3-dialysis {
+    --dialysis-fluid: #a7d5ff;
+    --dialysis-fluid-tint: #202d3f;
+  }
+}
+
+.area3-dialysis :where(h3, h4) {
+  line-height: 1.4;
+}
+
+.area3-dialysis
+  :where(.dialysis-section, .dialysis-figures, .dialysis-mechanisms) {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.area3-dialysis :where(.dialysis-reference-list, .dialysis-section) a {
+  color: var(--dialysis-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.dialysis-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
+}
+
+.dialysis-card {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--dialysis-border);
+  border-radius: 10px;
+  background: var(--dialysis-surface);
+  color: var(--dialysis-ink);
+}
+
+.dialysis-card:hover {
+  border-color: var(--dialysis-accent);
+}
+
+.dialysis-card strong {
+  color: var(--dialysis-accent);
+}
+
+.dialysis-card span {
+  color: var(--dialysis-muted);
+  font-size: 0.875rem;
+}
+
+.dialysis-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.area3-dialysis .dialysis-actions .secondary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  border: 1px solid var(--dialysis-border);
+  border-radius: 8px;
+  background: var(--dialysis-surface);
+  color: var(--dialysis-accent);
+  text-align: left;
+}
+
+.area3-dialysis .dialysis-actions .secondary:hover,
+.area3-dialysis .dialysis-actions button[aria-pressed="true"] {
+  border-color: var(--dialysis-accent);
+  background: var(--dialysis-tint);
+}
+
+.dialysis-figures {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+}
+
+.dialysis-figure {
+  min-width: 0;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--dialysis-border);
+  border-radius: 10px;
+  background: var(--dialysis-surface);
+}
+
+.dialysis-figure svg {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.dialysis-figure figcaption {
+  color: var(--dialysis-muted);
+  font-size: 0.8125rem;
+}
+
+.dialysis-svg-box rect,
+.dialysis-svg-box-fill {
+  fill: var(--dialysis-tint);
+  stroke: var(--dialysis-border);
+}
+
+.dialysis-svg-fluid-box rect {
+  fill: var(--dialysis-fluid-tint);
+  stroke: var(--dialysis-fluid);
+}
+
+.dialysis-svg-box text,
+.dialysis-svg-label {
+  fill: var(--dialysis-ink);
+  font-size: 12px;
+  font-weight: 600;
+  text-anchor: middle;
+}
+
+.dialysis-svg-label {
+  font-size: 14px;
+}
+
+.dialysis-device-outline {
+  fill: var(--dialysis-surface);
+  stroke: var(--dialysis-accent);
+  stroke-width: 2px;
+}
+
+.dialysis-connector,
+.dialysis-membrane {
+  fill: none;
+  stroke: var(--dialysis-muted);
+  stroke-width: 2px;
+}
+
+.dialysis-membrane,
+.dialysis-optional-path {
+  stroke-dasharray: 4 3;
+}
+
+.dialysis-blood-path,
+.dialysis-fluid-path {
+  fill: none;
+  stroke-width: 2.2px;
+}
+
+.dialysis-blood-path {
+  stroke: var(--dialysis-accent);
+}
+
+.dialysis-blood-fill {
+  fill: var(--dialysis-accent);
+}
+
+.dialysis-fluid-path {
+  stroke: var(--dialysis-fluid);
+}
+
+.dialysis-fluid-fill {
+  fill: var(--dialysis-fluid);
+}
+
+.dialysis-table-scroll {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--dialysis-border);
+  border-radius: 10px;
+  background: var(--dialysis-surface);
+}
+
+.area3-dialysis :focus-visible {
+  outline: 2px solid var(--dialysis-accent);
+  outline-offset: 3px;
+}
+
+.dialysis-table {
+  width: 100%;
+  min-width: 330px;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+}
+
+.dialysis-table caption {
+  padding: 10px;
+  text-align: left;
+  font-weight: 700;
+}
+
+.dialysis-table :where(th, td) {
+  padding: 8px;
+  border-top: 1px solid var(--dialysis-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.dialysis-table thead {
+  background: var(--dialysis-tint);
+}
+
+.dialysis-notice {
+  padding: 10px 12px;
+  border: 1px solid var(--dialysis-border);
+  border-left: 4px solid var(--dialysis-accent);
+  border-radius: 8px;
+  background: var(--dialysis-tint);
+}
+
+.dialysis-reference-list {
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+
+.dialysis-stage {
+  display: grid;
+  gap: 4px;
+  width: min(100%, 420px);
+}
+
+.dialysis-stage input {
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  accent-color: var(--dialysis-accent);
+}
+
+.dialysis-disclosure {
+  border: 1px solid var(--dialysis-border);
+  border-radius: 8px;
+  background: var(--dialysis-surface);
+}
+
+.dialysis-disclosure summary {
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--dialysis-accent);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.dialysis-disclosure > div {
+  display: grid;
+  gap: 6px;
+  padding: 0 12px 10px;
+}

@@ -1,0 +1,99 @@
+.area3-guide :where(.area3-nav, .area3-calculations, .area3-references) {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.area3-nav > a {
+  justify-self: start;
+  margin: 0;
+}
+
+.area3-nav [aria-current="location"] {
+  background: var(--neuro-tint);
+  border-radius: 8px;
+  padding-inline: 8px;
+}
+
+.area3-results p {
+  margin-block: 8px;
+}
+
+.area3-calculation {
+  display: grid;
+  justify-items: start;
+  padding: 14px;
+  gap: 8px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 9px;
+}
+
+.area3-calculation button,
+.area3-references a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-align: start;
+}
+
+.area3-references a {
+  color: var(--neuro-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.area3-reference-note {
+  color: var(--neuro-muted);
+}
+
+@media (prefers-color-scheme: dark) {
+  .area3-guide {
+    --neuro-ink: #f5e9ed;
+    --neuro-muted: #e3cbd3;
+    --neuro-border: #69505b;
+    --neuro-tint: #38272e;
+    --neuro-accent: #ffa8bb;
+    --area3-surface: #241b1f;
+    color-scheme: dark;
+    padding: clamp(10px, 2vw, 18px);
+    border-radius: 12px;
+    background: #20181c;
+  }
+
+  .area3-guide .specialty-dashboard {
+    --specialty-dashboard-ink: var(--neuro-ink);
+    --specialty-dashboard-muted: var(--neuro-muted);
+    --specialty-dashboard-border: var(--neuro-border);
+    --specialty-dashboard-tint: var(--neuro-tint);
+    --specialty-dashboard-accent: var(--neuro-accent);
+  }
+
+  .area3-guide
+    :where(
+      .neuro-section,
+      .neuro-index,
+      .specialty-dashboard-card,
+      .secondary,
+      input:not([type="checkbox"], [type="radio"]),
+      select
+    ) {
+    border-color: var(--neuro-border);
+    background: var(--area3-surface);
+    color: var(--neuro-ink);
+  }
+
+  .area3-guide .specialty-dashboard-card:hover {
+    background: var(--neuro-tint);
+  }
+
+  .area3-guide .neuro-alert {
+    border-color: var(--neuro-border);
+    border-left-color: var(--neuro-accent);
+    color: var(--neuro-ink);
+  }
+
+  .area3-guide .back {
+    color: var(--neuro-accent);
+  }
+}

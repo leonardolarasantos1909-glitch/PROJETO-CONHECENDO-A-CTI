@@ -1,0 +1,73 @@
+.area3-atlas,
+.area3-atlas-profile {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.area3-atlas :where(h2, h3, h4, p, dl, dd) {
+  margin: 0;
+}
+
+.area3-atlas .specialty-dashboard-filters {
+  --specialty-dashboard-muted: var(--neuro-muted);
+  --specialty-dashboard-border: var(--neuro-border);
+}
+
+.area3-atlas-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.area3-atlas-list li {
+  display: grid;
+  min-width: 0;
+}
+
+.area3-atlas-list .specialty-dashboard-card {
+  --specialty-dashboard-accent: var(--neuro-accent);
+  --specialty-dashboard-border: var(--neuro-border);
+  --specialty-dashboard-muted: var(--neuro-muted);
+  --specialty-dashboard-tint: var(--neuro-tint);
+  min-height: 0;
+  background: var(--area3-surface, #fff);
+}
+
+.area3-atlas-list .specialty-dashboard-card:is(:hover, :focus-visible) {
+  border-color: var(--neuro-accent);
+  background: var(--neuro-tint);
+}
+
+.area3-atlas .area3-atlas-kind {
+  display: block;
+  margin-block-end: 4px;
+  color: var(--neuro-accent);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.area3-atlas-profile h3 {
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.area3-atlas-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 10px;
+}
+
+.area3-atlas-facts > div {
+  padding: 10px 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 9px;
+  background: var(--neuro-tint);
+}
+
+.area3-atlas-facts dt {
+  font-weight: 700;
+}
+
+.area3-atlas-facts dd {
+  margin-block-start: 4px;
+}

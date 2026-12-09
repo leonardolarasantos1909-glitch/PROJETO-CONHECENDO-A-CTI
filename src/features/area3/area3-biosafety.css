@@ -1,0 +1,192 @@
+.area3-biosafety {
+  --bio-surface: var(--area3-surface, #fff);
+  --bio-tint: var(--neuro-tint, #fdf4f6);
+  --bio-border: var(--neuro-border, #e6d6da);
+  --bio-accent: var(--neuro-accent, #98253b);
+  --bio-ink: var(--neuro-ink, #30282b);
+  color: var(--bio-ink);
+}
+
+.area3-biosafety :where(h3, h4) {
+  line-height: 1.35;
+}
+
+.area3-biosafety h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.area3-biosafety :where(h4, dt) {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.area3-bio-card {
+  min-width: 0;
+  padding: clamp(12px, 3vw, 20px);
+  border: 1px solid var(--bio-border);
+  border-radius: 12px;
+  background: var(--bio-surface);
+}
+
+.area3-bio-card > * + * {
+  margin-top: 12px;
+}
+
+.area3-bio-card .area3-bio-steps,
+.area3-bio-moments {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.area3-bio-card .area3-bio-steps li,
+.area3-bio-card .area3-bio-moments li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+  margin: 0;
+}
+
+.area3-bio-step-icon,
+.area3-bio-moments span {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--bio-tint);
+  color: var(--bio-accent);
+}
+
+.area3-bio-step-icon {
+  padding: 6px;
+}
+
+.area3-bio-moments span {
+  width: 28px;
+  height: 28px;
+  font-weight: 700;
+}
+
+.area3-bio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 10px;
+}
+
+.area3-bio-panel,
+.area3-bio-diagram {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--bio-border);
+  border-radius: 8px;
+  background: var(--bio-tint);
+}
+
+.area3-bio-panel > * + * {
+  margin: 6px 0 0;
+}
+
+.area3-bio-options {
+  min-inline-size: 0;
+  margin: 8px 0;
+  padding: 0;
+  border: 0;
+}
+
+.area3-bio-options legend {
+  font-size: 0.8125rem;
+}
+
+.area3-bio-options > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.area3-bio-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 5px 8px;
+  border: 1px solid var(--bio-border);
+  border-radius: 8px;
+  background: var(--bio-surface);
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.area3-bio-options label:has(input:checked) {
+  border-color: var(--bio-accent);
+  color: var(--bio-accent);
+  font-weight: 700;
+}
+
+.area3-bio-options input {
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: var(--bio-accent);
+}
+
+.area3-bio-diagram figure {
+  margin: 0;
+}
+
+.area3-bio-diagram figure svg {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  margin-inline: auto;
+  border: 1px solid var(--bio-border);
+  border-radius: 7px;
+  background: var(--bio-surface);
+}
+
+.area3-bio-diagram figcaption {
+  margin-top: 6px;
+}
+
+.area3-bio-room-labels {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 440px;
+  margin-inline: auto;
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.area3-bio-outline {
+  fill: none;
+  stroke: var(--bio-ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.area3-bio-surface {
+  fill: var(--bio-tint);
+}
+
+.area3-bio-marker {
+  fill: var(--bio-accent);
+  stroke: none;
+}
+
+.area3-bio-flow-arrow {
+  fill: none;
+  stroke: var(--bio-accent);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.area3-bio-dashed {
+  stroke-dasharray: 5 6;
+}

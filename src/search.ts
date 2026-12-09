@@ -6,6 +6,7 @@ import { learningMaterials } from './materials';
 import { apostilas } from './apostilas';
 import { caseStudies } from './cases';
 import { pavTopic, pavSearchText } from './pav';
+import { area3SearchEntries } from './features/area3/area3-index';
 
 export type SearchResult = {
   id: string;
@@ -35,6 +36,7 @@ const moduleAliases: Record<string, string[]> = {
   biblioteca: ['biblioteca', 'materiais', 'apostilas', 'PDF'],
   neuro: ['neurointensivismo', 'DVE', 'derivação ventricular externa', 'DVP', 'PIC', 'pressão intracraniana', 'PPC', 'pressão de perfusão cerebral', 'EEG', 'NIHSS', 'FOUR', 'CAM-ICU', 'pupilas', 'AVC', 'TCE', 'HSA'],
   cardio: ['cardiologia', 'hemodinâmica', 'simulador de ECG', 'monitor cardíaco', 'arritmias', 'Swan-Ganz', 'Impella', 'balão intra-aórtico', 'marcapasso', 'ECMO VA', 'cirurgia cardíaca', 'Killip', 'NYHA', 'SCAI'],
+  'area-3': ['CTI Área 3', 'nefrologia e controle de infecções'],
 };
 
 const entries: SearchEntry[] = [
@@ -53,6 +55,15 @@ const entries: SearchEntry[] = [
     href: `#${module.id}`,
     aliases: moduleAliases[module.id] ?? [],
     body: module.label,
+  })),
+  ...area3SearchEntries.map(({ href, title, aliases, description }) => ({
+    id: href.slice(1).replaceAll('/', '.'),
+    title,
+    kind: 'Assunto' as const,
+    description,
+    href,
+    aliases,
+    body: '',
   })),
   ...modules.flatMap(module => module.topics.map(topic => {
     const href = topicHref(module.id, topic.title);

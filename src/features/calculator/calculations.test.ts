@@ -23,6 +23,22 @@ describe("Cálculos e validações", () => {
     expect(calculate("urine", ["140", "70", "2"]).value).toBe(1);
     expect(() => calculate("pam", ["60", "120"])).toThrow();
   });
+  it("distingue efluente normalizado de remoção líquida estimada", () => {
+    expect(calculate("crrt", ["1600", "80"])).toMatchObject({
+      value: 20,
+      unit: "mL/kg/h",
+    });
+    expect(calculate("fluid-removal", ["50", "4,5"])).toMatchObject({
+      value: 225,
+      unit: "mL",
+    });
+    expect(calculate("fluid-removal", ["0", "4"]).value).toBe(0);
+    for (const kind of ["crrt", "fluid-removal"]) {
+      expect(() => calculate(kind, ["100", "0"])).toThrow();
+      expect(() => calculate(kind, ["100"])).toThrow();
+      expect(() => calculate(kind, ["-5", "10"])).toThrow();
+    }
+  });
   it("converte somente unidades configuradas", () => {
     expect(calculate("convert", ["1,5"], "L → mL").value).toBe(1500);
     expect(calculate("convert", ["1000"], "µg → mg").value).toBe(1);

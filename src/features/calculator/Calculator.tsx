@@ -20,10 +20,26 @@ const modes: Record<string, { label: string; fields: string[] }> = {
     label: "Bomba de infusão (mL/h)",
     fields: ["Volume total (mL)", "Tempo"],
   },
+  crrt: {
+    label: "Dose educacional de CRRT",
+    fields: ["Vazão de efluente (mL/h)", "Peso do caso simulado (kg)"],
+  },
+  "fluid-removal": {
+    label: "Remoção líquida estimada",
+    fields: ["Taxa de remoção líquida (mL/h)", "Tempo efetivo (h)"],
+  },
 };
-export default function Calculator({ close }: { close: () => void }) {
+export default function Calculator({
+  close,
+  initialKind = "math",
+}: {
+  close: () => void;
+  initialKind?: string;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
-  const [kind, setKind] = useState("math"),
+  const [kind, setKind] = useState(
+      Object.hasOwn(modes, initialKind) ? initialKind : "math",
+    ),
     [values, setValues] = useState(["", "", ""]),
     [operation, setOperation] = useState("+"),
     [conversion, setConversion] = useState("L → mL"),
@@ -95,6 +111,12 @@ export default function Calculator({ close }: { close: () => void }) {
             ))}
           </select>
         </label>
+        {(kind === "crrt" || kind === "fluid-removal") && (
+          <p>
+            Use valores fictícios de treinamento. O resultado é uma estimativa
+            aritmética.
+          </p>
+        )}
         {modes[kind].fields.map((label, i) => (
           <label key={label}>
             {label}

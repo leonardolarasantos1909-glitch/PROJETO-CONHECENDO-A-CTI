@@ -1,0 +1,145 @@
+.area3-tools-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 10px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.area3-tools-index a {
+  display: flex;
+  gap: 10px;
+  height: 100%;
+  min-height: 44px;
+  padding: 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 9px;
+  color: var(--neuro-accent);
+}
+
+.area3-tools-index a:hover,
+.area3-tools-index a:focus-visible {
+  border-color: var(--neuro-accent);
+  background: var(--neuro-tint);
+}
+
+.area3-tools-index svg {
+  flex: 0 0 auto;
+}
+
+.area3-tools-index a span span {
+  display: block;
+  margin-top: 3px;
+  color: var(--neuro-muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.area3-tools .neuro-inline-links {
+  padding: 0;
+}
+
+.area3-tools-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 12px;
+}
+
+.area3-tools-panel {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 9px;
+}
+
+.area3-tools-panel > * + * {
+  margin-top: 10px;
+}
+
+.area3-tools-panel > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.area3-tools-field {
+  display: grid;
+  gap: 5px;
+  font-weight: 600;
+}
+
+.area3-tools-field select {
+  width: 100%;
+  min-height: 44px;
+  padding-inline: 10px;
+  border: 1px solid var(--neuro-border);
+  border-radius: 8px;
+  background: var(--neuro-tint);
+  color: var(--neuro-ink);
+  font: inherit;
+}
+
+.area3-tools-field select:focus-visible {
+  outline: 2px solid var(--neuro-accent);
+  outline-offset: 2px;
+}
+
+.area3-tools-facts {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 0;
+}
+
+.area3-tools-facts > div {
+  padding-block: 6px;
+  border-top: 1px solid var(--neuro-border);
+}
+
+.area3-tools-facts dt {
+  font-weight: 600;
+}
+
+.area3-tools-facts dd {
+  margin: 0;
+}
+
+.area3-tools-circuit {
+  display: block;
+  width: min(100%, 470px);
+  height: auto;
+}
+
+.area3-tools-circuit-lines {
+  fill: none;
+  stroke: var(--neuro-muted);
+  stroke-width: 2.5;
+}
+
+.area3-tools-circuit-nodes {
+  fill: var(--neuro-tint);
+  stroke: var(--neuro-muted);
+  stroke-width: 2;
+}
+
+.area3-tools-circuit [data-active="true"] {
+  stroke: var(--neuro-accent);
+  stroke-width: 4;
+  stroke-dasharray: 6 3;
+}
+
+.area3-tools-circuit-labels {
+  fill: var(--neuro-ink);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.area3-tools .secondary {
+  min-height: 44px;
+}
+
+.area3-tools-example {
+  padding: 10px 12px;
+  border-left: 3px solid var(--neuro-accent);
+  background-color: var(--neuro-tint);
+}
