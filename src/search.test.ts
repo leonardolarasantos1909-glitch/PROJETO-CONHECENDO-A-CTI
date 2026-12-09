@@ -7,6 +7,7 @@ import { learningMaterials } from './materials';
 import { apostilas } from './apostilas';
 import { caseStudies } from './cases';
 import { area3SearchEntries } from './features/area3/area3-index';
+import { cartItems, cartRoute } from './features/crash-cart/cart-data';
 
 describe('Busca por nome e assunto', () => {
   it('prioriza o conteúdo específico para nomes, siglas e aliases', () => {
@@ -69,13 +70,14 @@ describe('Busca por nome e assunto', () => {
       expect(item.title).toBeTruthy();
       expect(item.description).toBeTruthy();
       expect(item.external).not.toBe(true);
-      expect(item.href).toMatch(/^#[a-z0-9-]+(?:\/[a-z0-9-]+){0,2}$/);
+      expect(item.href).toMatch(/^#[a-z0-9-]+(?:\/[a-z0-9-]+){0,3}$/);
       const [route, target] = item.href.slice(1).split('/');
       if (route === 'glossario') { if (target) expect(glossaryTerms.some(term => term.id === target)).toBe(true); }
       else if (route === 'biblioteca') { if (target) expect(materialIds).toContain(target); }
       else if (route === 'quiz') { if (target) expect(caseStudies.some(studyCase => studyCase.id === target)).toBe(true); }
       else if (route === 'area-3' && target) expect(area3SearchEntries.some(entry => entry.href === item.href)).toBe(true);
-      else if (['caderno', 'primeiro-dia', 'favoritos', 'clinica', 'diluicao', 'integracao', 'rcp', 'cti-virtual'].includes(route)) expect(target).toBeUndefined();
+      else if (route === 'rcp' && target) expect(item.href === cartRoute || cartItems.some(entry => `${cartRoute}/atlas/${entry.id}` === item.href)).toBe(true);
+      else if (['caderno', 'primeiro-dia', 'favoritos', 'clinica', 'diluicao', 'integracao', 'rcp', 'cti-virtual', 'isolamento-contato'].includes(route)) expect(target).toBeUndefined();
       else {
         const module = modules.find(entry => entry.id === route);
         expect(module).toBeDefined();
@@ -91,6 +93,15 @@ describe('Busca por nome e assunto', () => {
     expect(searchContent('CÂNDIDA AURIS').map(item => item.href)).toContain('#area-3/atlas/candida-auris');
     expect(searchContent('pressao transmembrana').map(item => item.href)).toContain('#area-3/ferramentas/alarmes');
     expect(searchContent('precaucao para goticulas')[0]?.href).toBe('#area-3/precaucoes/goticulas');
+  });
+
+  it('localiza o carrinho e cada registro separado pelo código e nome originais', () => {
+    expect(searchContent('CARRO DE PARADA')[0]?.href).toBe(cartRoute);
+    expect(searchContent('4254').filter(item => item.id.startsWith('cart.')).map(item => item.href).sort()).toEqual([
+      `${cartRoute}/atlas/gaveta-3-kit-06`, `${cartRoute}/atlas/lateral-1-01`, `${cartRoute}/atlas/superior-18`,
+    ]);
+    expect(searchContent('lâmina p/ laringoscópio curva nº 5').map(item => item.href)).toContain(`${cartRoute}/atlas/superior-04`);
+    expect(searchIndex.filter(item => item.id.startsWith('cart.'))).toHaveLength(108);
   });
   it('encontra o Siglário pelo nome novo e pelo nome anterior', () => {
     for (const query of ['Siglário', 'siglario', 'glossario']) {

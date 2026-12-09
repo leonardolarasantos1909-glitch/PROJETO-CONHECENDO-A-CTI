@@ -1,11 +1,13 @@
 import { learningMaterials } from './materials';
 import { apostilas } from './apostilas';
+import { cart, cartSourceHref } from './features/crash-cart/cart-data';
 
 export type AppPdf = { id: string; title: string; href: string; pages: number; filename: string };
 
 export const appPdfs: AppPdf[] = [
   ...learningMaterials.map(item => ({ id: item.id, title: item.title, href: item.href, pages: item.pages, filename: item.originalFilename })),
   ...apostilas.map(item => ({ id: item.id, title: item.title, href: item.href, pages: item.pages, filename: item.downloadFilename })),
+  { id: 'planilha-carro-de-parada-adulto', title: 'Anexo 25 · Planilha Carro de Parada Adulto', href: cartSourceHref, pages: 4, filename: cart.fonte },
 ];
 
 export function findAppPdf(id: string | undefined): AppPdf | undefined {

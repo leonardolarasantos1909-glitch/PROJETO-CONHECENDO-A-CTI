@@ -1,5 +1,12 @@
 import { useEffect, useRef, useState } from "react";
-import { Activity, ArrowLeft, History, Plus } from "lucide-react";
+import {
+  Activity,
+  ArrowLeft,
+  ClipboardCheck,
+  History,
+  Plus,
+} from "lucide-react";
+import { cartRoute, cartTitle } from "../crash-cart/cart-data";
 import {
   ampouleLabel,
   currentSession,
@@ -546,6 +553,11 @@ export default function Resuscitation() {
             >
               <History aria-hidden="true" /> Histórico ({history.length})
             </button>
+          )}
+          {(!started || ended) && (
+            <a className="rcp-tab" href={cartRoute}>
+              <ClipboardCheck aria-hidden="true" /> {cartTitle}
+            </a>
           )}
         </div>
         {!traveling && (

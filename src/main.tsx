@@ -63,6 +63,7 @@ const PavGuide = lazy(() => import("./PavGuide"));
 import { pavTopic } from "./pav";
 import HomeSearch from "./HomeSearch";
 import { findAppPdf } from "./pdf-catalog";
+import { cartRoute, cartTitle } from "./features/crash-cart/cart-data";
 import "./style.css";
 import "./connect.css";
 const ProjectQr = lazy(() => import("./ProjectQr"));
@@ -91,6 +92,8 @@ const PdfReader = lazy(() => import("./PdfReader"));
 const NeuroGuide = lazy(() => import("./features/neuro/NeuroGuide"));
 const CardioGuide = lazy(() => import("./features/cardio/CardioGuide"));
 const Area3Guide = lazy(() => import("./features/area3/Area3Guide"));
+const CrashCart = lazy(() => import("./features/crash-cart/CrashCart"));
+const specialties = ["neuro", "cardio", "area-3"];
 const icons = [
   HeartPulse,
   ClipboardList,
@@ -129,7 +132,7 @@ function App() {
   const [, setRoutePath] = useState(routePath);
   const [calculator, setCalculator] = useState<string | null>(null);
   const [routeBase, routeQuery] = routePath.split("?");
-  const [route, target, item] = routeBase.split("/");
+  const [route, target, item, resource] = routeBase.split("/");
   const isRcpRoute = route === "rcp";
   const routeParams = new URLSearchParams(routeQuery);
   const initialQuery = routeParams.get("q") ?? undefined;
@@ -218,6 +221,7 @@ function App() {
       "primeiro-dia": "Checklist do primeiro dia",
       glossario: "Siglário",
       favoritos: "Meus favoritos",
+      "isolamento-contato": "Isolamento de Contato",
     },
   );
   const scaleFavorite = (id: string) => {
@@ -428,7 +432,10 @@ function App() {
                       colaboradores.
                     </span>
                   </section>
-                  <section className="connect-shortcuts">
+                  <section
+                    className="connect-shortcuts"
+                    aria-label="Consulta rápida"
+                  >
                     <a href="#clinica">
                       <strong>Enciclopédia clínica</strong>
                       <span>Pesquise os temas disponíveis</span>
@@ -445,6 +452,14 @@ function App() {
                       <strong>Diluição</strong>
                       <span>Consulta de medicamentos e apresentações</span>
                     </a>
+                    <a href={cartRoute}>
+                      <strong>{cartTitle}</strong>
+                      <span>Inventário, checklist e treinamento</span>
+                    </a>
+                    <a href="#isolamento-contato">
+                      <strong>Isolamento de Contato</strong>
+                      <span>EPIs, cuidados e cartaz</span>
+                    </a>
                   </section>
                   <LearningShortcuts />
                   <section className="module-section">
@@ -459,7 +474,17 @@ function App() {
                       </div>
                     </div>
                     <div className="module-grid">
-                      {modules.map((m) => {
+                      {(route === "inicio"
+                        ? [
+                            ...modules.filter(({ id }) =>
+                              specialties.includes(id),
+                            ),
+                            ...modules.filter(
+                              ({ id }) => !specialties.includes(id),
+                            ),
+                          ]
+                        : modules
+                      ).map((m) => {
                         const index = modules.indexOf(m),
                           Icon = icons[index];
                         return (
@@ -512,6 +537,7 @@ function App() {
               "diluicao",
               "integracao",
               "cti-virtual",
+              "isolamento-contato",
               "rcp",
             ].includes(route) ? (
             <Suspense fallback={<p role="status">Carregando ferramenta…</p>}>
@@ -523,6 +549,24 @@ function App() {
                 <Integration />
               ) : route === "cti-virtual" ? (
                 <VirtualCti />
+              ) : route === "isolamento-contato" ? (
+                <>
+                  <h1 ref={title} tabIndex={-1} className="page-title">
+                    Isolamento de Contato
+                  </h1>
+                  <Area3Guide
+                    section="precaucoes"
+                    item="contato"
+                    reference={null}
+                    openCalculator={setCalculator}
+                  />
+                </>
+              ) : target === "carrinho" ? (
+                <CrashCart
+                  section={item}
+                  item={resource}
+                  compartment={routeParams.get("compartimento") ?? undefined}
+                />
               ) : (
                 <Resuscitation />
               )}

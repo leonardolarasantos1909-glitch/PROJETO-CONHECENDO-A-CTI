@@ -1,0 +1,208 @@
+.crash-cart {
+  --cart-ink: #31262a;
+  --cart-muted: #66545a;
+  --cart-accent: #98253b;
+  --cart-border: #e6d5da;
+  --cart-surface: #fff;
+  --cart-tint: #fdf3f5;
+  display: grid;
+  gap: 16px;
+  width: min(100%, 1080px);
+  margin-inline: auto;
+  padding: clamp(16px, 3vw, 32px);
+  color: var(--cart-ink);
+  overflow-wrap: anywhere;
+}
+
+.crash-cart-header {
+  display: grid;
+  gap: 6px;
+}
+
+.crash-cart-header h1 {
+  color: var(--cart-accent);
+  font-size: clamp(1.65rem, 4vw, 2.45rem);
+  line-height: 1.16;
+}
+
+.crash-cart-header p,
+.crash-cart-panel > p,
+.crash-cart-content-list span,
+.crash-cart-sources figcaption {
+  color: var(--cart-muted);
+}
+
+.crash-cart-back,
+.crash-cart-inline {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 8px;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.crash-cart-back {
+  color: var(--cart-accent);
+}
+
+.crash-cart-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.crash-cart-tabs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 1px solid var(--cart-border);
+  border-radius: 9px;
+  color: var(--cart-accent);
+  background: var(--cart-surface);
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.crash-cart-tabs a:hover {
+  border-color: var(--cart-accent);
+}
+
+.crash-cart-tabs [aria-current="page"] {
+  border-color: var(--cart-accent);
+  background: var(--cart-accent);
+  color: var(--cart-surface);
+}
+
+.crash-cart-notice {
+  display: flex;
+  align-items: start;
+  gap: 9px;
+  padding: 10px 12px;
+  border: 1px solid var(--cart-border);
+  border-inline-start: 4px solid var(--cart-accent);
+  border-radius: 9px;
+  background: var(--cart-tint);
+  font-size: 0.875rem;
+}
+
+.crash-cart-notice svg {
+  flex: 0 0 auto;
+  color: var(--cart-accent);
+}
+
+.crash-cart-overview {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 14px;
+}
+
+.crash-cart-panel {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: clamp(12px, 2.4vw, 20px);
+  border: 1px solid var(--cart-border);
+  border-radius: 12px;
+  background: var(--cart-surface);
+}
+
+.crash-cart-panel > h2 {
+  font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+  line-height: 1.3;
+}
+
+.crash-cart-content-list {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.crash-cart-content-list a {
+  display: grid;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--cart-border);
+  border-radius: 9px;
+  line-height: 1.35;
+}
+
+.crash-cart-content-list a:hover {
+  background: var(--cart-tint);
+  color: var(--cart-accent);
+}
+
+.crash-cart-content-list span {
+  font-size: 0.8rem;
+}
+
+.crash-cart-source-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+}
+
+.crash-cart-source-links a,
+.crash-cart-sources summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--cart-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.crash-cart-sources details {
+  border-top: 1px solid var(--cart-border);
+}
+
+.crash-cart-sources summary {
+  display: list-item;
+  padding-block: 10px;
+  cursor: pointer;
+}
+
+.crash-cart-sources figure {
+  margin-inline: 0;
+}
+
+.crash-cart-sources img {
+  display: block;
+  width: min(100%, 420px);
+  height: auto;
+  border-radius: 9px;
+}
+
+@media (max-width: 950px) {
+  .crash-cart-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .crash-cart {
+    --cart-ink: #f4e7ec;
+    --cart-muted: #dec8d0;
+    --cart-accent: #ffa8bc;
+    --cart-border: #614955;
+    --cart-surface: #231a1e;
+    --cart-tint: #35252d;
+    color-scheme: dark;
+    background: #1c1418;
+  }
+
+  .crash-cart :is(.secondary, input, select) {
+    color: var(--cart-ink);
+    background: var(--cart-surface);
+    border-color: var(--cart-border);
+  }
+}

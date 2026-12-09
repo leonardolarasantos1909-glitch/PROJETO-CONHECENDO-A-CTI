@@ -7,6 +7,7 @@ import { apostilas } from './apostilas';
 import { caseStudies } from './cases';
 import { pavTopic, pavSearchText } from './pav';
 import { area3SearchEntries } from './features/area3/area3-index';
+import { cartItems, cartRoute, cartTitle } from './features/crash-cart/cart-data';
 
 export type SearchResult = {
   id: string;
@@ -45,8 +46,14 @@ const entries: SearchEntry[] = [
     ['diluicao','Diluição','Consulta de medicamentos e apresentações.','diluição medicamento apresentação'],
     ['integracao','Checklist de integração','Roteiro organizacional marcável.','integração colaborador'],
     ['rcp','Registro de RCP','Registro manual de eventos e tempos.','RCP parada registro'],
+    ['isolamento-contato','Isolamento de Contato','Precauções, EPIs e cartaz para impressão.','isolamento contato precaução'],
     ['cti-virtual','CTI virtual educativo','Explore os módulos de equipamentos, dispositivos e rotinas.','CTI virtual'],
   ].map(([id,title,description,alias])=>({id:`tool.${id}`,title,description,kind:'Ferramenta' as const,href:`#${id}`,aliases:[alias],body:''})),
+  {
+    id: 'tool.carrinho-parada', title: cartTitle, kind: 'Ferramenta',
+    description: 'Carrinho virtual, inventário, checklist e simuladores de PCR.',
+    href: cartRoute, aliases: ['carro de parada', 'carrinho de parada', 'carrinho de emergência'], body: '',
+  },
   ...modules.map(module => ({
     id: `module.${module.id}`,
     title: module.title,
@@ -152,6 +159,11 @@ const entries: SearchEntry[] = [
       studyCase.subject, studyCase.goal, studyCase.discussion,
       ...studyCase.steps.flatMap(step => [step.situation, step.question, ...step.options.flatMap(option => [option.text, option.feedback])]),
     ].join(' '),
+  })),
+  ...cartItems.map(({ id, item, codigo, compartmentName, quantidade_padrao }) => ({
+    id: `cart.${id}`, title: item, kind: 'Assunto' as const,
+    description: `${compartmentName} · Carrinho de Parada · Código ${codigo}`,
+    href: `${cartRoute}/atlas/${id}`, aliases: [codigo], body: quantidade_padrao,
   })),
 ];
 

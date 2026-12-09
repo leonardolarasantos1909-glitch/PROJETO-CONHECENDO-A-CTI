@@ -1,0 +1,1096 @@
+{
+  "titulo": "CARRO DE PARADA ADULTO",
+  "fonte": "#39457_anexo-25-planilha-carro-de-parada-adulto-planilha-de-conferencia-adulto (1).pdf",
+  "uso": "Educacional; confirmar versão vigente, unidade, aplicabilidade e autorização institucional. Não substitui a conferência oficial.",
+  "imagem": "carrinho-referencia.jpg",
+  "tipos_conferencia": [
+    "Mensal/Completa",
+    "Utilização"
+  ],
+  "campos_cabecalho": [
+    "numero_carro",
+    "unidade",
+    "data",
+    "hora",
+    "tipo_conferencia",
+    "lacres_iniciais_1_2_3"
+  ],
+  "campos_por_item": [
+    "quantidade_conferida",
+    "validade",
+    "quantidade_divergente",
+    "codigo_acao",
+    "quantidade_final",
+    "validade_item_reposto"
+  ],
+  "campos_finais": [
+    "tecnico_enfermagem_carimbo_rubrica",
+    "enfermeiro_farmaceutico_carimbo_rubrica",
+    "responsavel_reposicao_carimbo_rubrica",
+    "datas_horas",
+    "novos_lacres_1_2_3",
+    "lacre_reposicao_divergencia"
+  ],
+  "codigos_divergencia": {
+    "1": "Aguardando reposição da prescrição via Farmácia",
+    "2": "Aguardando reposição do item via CME",
+    "3": "Aguardando reposição item vencido via Farmácia/Almoxarifado",
+    "4": "Aguardando reposição item quebrado via Farmácia/Almoxarifado",
+    "5": "Aguardando reposição item à vencer em 90 dias via Farmácia/Almoxarifado",
+    "6": "Aguardando prescrição médica/enfermeiro"
+  },
+  "notas_itens_especificos": {
+    "*": "Chave Elevador: somente nos carros do CTIA, Maternidade 9º andar e Tomografia.",
+    "**": "Kit: laringoscópio + lâmina de laringo nº 5 somente no carro do CTIA.",
+    "***": "Material para gerador de marcapasso (cabo jacaré, introdutor valvulado, fio de marcapasso + bateria): somente nos carros do CTIA e Emergência. O gerador de MP somente nos carros do CTIA A1, A2 e carro nº 5 do BL16.",
+    "****": "TOT 6,5: somente nos carros CO (sala de recuperação obstétrica, Emergência Obstétrica e sala cirurgica obstétrica).",
+    "*****": "Kit Cricotomia: somente nos carros CTI Adulto área 2, C.C. 1º e 2º andar, Centro de Recuperação, Emergência e Unidades Externas.",
+    "******": "Videolaringo: Somente no carro do CTIA A2."
+  },
+  "observacoes": [
+    "O PDF não discrimina os medicamentos dentro dos kits.",
+    "Campos marcados com # nas colunas de conferência devem ser reproduzidos como não preenchíveis conforme documento; não confundir com # da coluna código.",
+    "A identificação CTIA A1/A2 nas notas não corresponde necessariamente à nomenclatura atual; validar com a instituição.",
+    "Quantidades são mantidas como texto para preservar caixa, par e >100L."
+  ],
+  "compartimentos": [
+    {
+      "id": "externa",
+      "nome": "Parte externa",
+      "itens": [
+        {
+          "id": "externa-01",
+          "codigo": "CME",
+          "item": "Ambú c/ máscara (ver validade)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-02",
+          "codigo": "#",
+          "item": "Estetoscópio",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-03",
+          "codigo": "#",
+          "item": "Cardioversor",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-04",
+          "codigo": "162033",
+          "item": "Gel para eletrodo ECG 100ML",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-05",
+          "codigo": "#",
+          "item": "Protetor facial",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-06",
+          "codigo": "4551",
+          "item": "Caixa para perfuro cortante",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-07",
+          "codigo": "#",
+          "item": "Relógio pequeno",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-08",
+          "codigo": "249650",
+          "item": "Célula de capnografia",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-09",
+          "codigo": "4002",
+          "item": "Eletrodo desc. Monitorização card.",
+          "quantidade_padrao": "5",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "externa-10",
+          "codigo": "#",
+          "item": "Chave do elevador *",
+          "quantidade_padrao": "1",
+          "nota_especifica": "*",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        }
+      ]
+    },
+    {
+      "id": "superior",
+      "nome": "Parte superior (lacrada)",
+      "itens": [
+        {
+          "id": "superior-01",
+          "codigo": "CME",
+          "item": "Cabo p/ laringoscópio",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-02",
+          "codigo": "CME",
+          "item": "Lâmina p/ laringoscópio curva nº 3",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-03",
+          "codigo": "CME",
+          "item": "Lâmina p/ laringoscópio curva nº 4",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-04",
+          "codigo": "CME",
+          "item": "Lâmina p/ laringoscópio curva nº 5**",
+          "quantidade_padrao": "1",
+          "nota_especifica": "**",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-05",
+          "codigo": "CME",
+          "item": "Cabo p/ laringoscópio - para lâmina 5**",
+          "quantidade_padrao": "1",
+          "nota_especifica": "**",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-06",
+          "codigo": "CME",
+          "item": "Lâmina p/ laringoscópio reta nº 3",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-07",
+          "codigo": "CME",
+          "item": "Lâmina p/ laringoscópio reta nº 4",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-08",
+          "codigo": "#",
+          "item": "Cadarço para fixação TOT (pedaços de 1m)",
+          "quantidade_padrao": "4",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-09",
+          "codigo": "CME",
+          "item": "Pinça Maguil",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-10",
+          "codigo": "213762",
+          "item": "Guia de entubação adulto descartável",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-11",
+          "codigo": "2646",
+          "item": "Xilocaína 2% 10G geléia seringa (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-12",
+          "codigo": "226773",
+          "item": "Caixa de luva proced. latex n/ est. P",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-13",
+          "codigo": "226774",
+          "item": "Caixa de luva proced. latex n/ est. M",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-14",
+          "codigo": "226775",
+          "item": "Caixa de luva proced. latex n/ est. G",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-15",
+          "codigo": "CME",
+          "item": "T de Ayre",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-16",
+          "codigo": "CME",
+          "item": "Cânula de Guedel Nº 4",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-17",
+          "codigo": "116770",
+          "item": "Pilha média (reserva)",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-18",
+          "codigo": "4254",
+          "item": "Seringa s/ agulha de 20 ML",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-19",
+          "codigo": "116770",
+          "item": "Pilha média (2 em cada cabo de laringoscópio)",
+          "quantidade_padrao": "4",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        },
+        {
+          "id": "superior-20",
+          "codigo": "#",
+          "item": "Videolaringo + Lâmina 4 descartável******",
+          "quantidade_padrao": "1",
+          "nota_especifica": "******",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        }
+      ]
+    },
+    {
+      "id": "gaveta-1",
+      "nome": "1ª gaveta",
+      "itens": [
+        {
+          "id": "gaveta-1-01",
+          "codigo": "#",
+          "item": "KIT MEDICAMENTOS",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 1
+        }
+      ]
+    },
+    {
+      "id": "gaveta-2",
+      "nome": "2ª gaveta",
+      "itens": [
+        {
+          "id": "gaveta-2-01",
+          "codigo": "#",
+          "item": "Medicamentos sujeitos a controle especial (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-02",
+          "codigo": "#",
+          "item": "Tesoura",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-03",
+          "codigo": "75097",
+          "item": "Cateter Insyte c/disp. segur. 14G",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-04",
+          "codigo": "3868",
+          "item": "Cateter Insyte s/disp. segur. 14G",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-05",
+          "codigo": "75670",
+          "item": "Cateter Insyte c/disp. segur. 18G",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-06",
+          "codigo": "75099",
+          "item": "Cateter Insyte c/disp. segur. 20G",
+          "quantidade_padrao": "5",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-07",
+          "codigo": "75100",
+          "item": "Cateter Insyte c/disp. segur. 22G",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-08",
+          "codigo": "162351",
+          "item": "Álcool 70° sachê",
+          "quantidade_padrao": "1 caixa",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-09",
+          "codigo": "16205",
+          "item": "Protetor de conexão (em copo 200ML)",
+          "quantidade_padrao": "10",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-10",
+          "codigo": "4064",
+          "item": "Fita Micropore Hipoal 10MX12,5MM (P)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-11",
+          "codigo": "4065",
+          "item": "Fita Micropore Hipoal 10MX25MM (M)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-12",
+          "codigo": "4444",
+          "item": "Distribuidor 3 vias uma torneira (Dânula)",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-13",
+          "codigo": "2767",
+          "item": "Cloreto de sódio 0,9% 250ML (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-14",
+          "codigo": "113632",
+          "item": "Equipo intrafix",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-15",
+          "codigo": "3170",
+          "item": "Gaze hidrófila estéril 7,5CMx7,5CM",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-16",
+          "codigo": "208256",
+          "item": "Seringa solução salina 10mL (KIT MED)",
+          "quantidade_padrao": "5",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-17",
+          "codigo": "220938",
+          "item": "Clorexidina Alcoólica 2% 100ML",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-2-18",
+          "codigo": "#",
+          "item": "Garrote",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        }
+      ]
+    },
+    {
+      "id": "gaveta-3",
+      "nome": "3ª gaveta",
+      "itens": [
+        {
+          "id": "gaveta-3-01",
+          "codigo": "#",
+          "item": "Cabo jacaré ***",
+          "quantidade_padrao": "1",
+          "nota_especifica": "***",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-02",
+          "codigo": "227412",
+          "item": "Equipo com bureta Microfix",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-03",
+          "codigo": "113632",
+          "item": "Equipo intrafix",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-04",
+          "codigo": "227409",
+          "item": "Equipo macrog. BI Colleague",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-05",
+          "codigo": "186133",
+          "item": "Equipo fotosenssivel bomba de infusão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-06",
+          "codigo": "4280",
+          "item": "Extensor Extensorfix 60cm",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-07",
+          "codigo": "45316",
+          "item": "Kit Introdutor Valvulado 6FRX11CM ***",
+          "quantidade_padrao": "1",
+          "nota_especifica": "***",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-08",
+          "codigo": "#",
+          "item": "Fio de marcapasso nº 5 ***",
+          "quantidade_padrao": "1",
+          "nota_especifica": "***",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-09",
+          "codigo": "#",
+          "item": "Gerador de marcapasso ***",
+          "quantidade_padrao": "1",
+          "nota_especifica": "***",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-10",
+          "codigo": "#",
+          "item": "Bateria para gerador de marcapasso ***",
+          "quantidade_padrao": "1",
+          "nota_especifica": "***",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        }
+      ]
+    },
+    {
+      "id": "gaveta-3-kit",
+      "nome": "3ª gaveta — KIT Punção Subclávia",
+      "itens": [
+        {
+          "id": "gaveta-3-kit-01",
+          "codigo": "4030",
+          "item": "Lâmina p/ bisturi nº11",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-02",
+          "codigo": "4419",
+          "item": "Cateter venoso central duplo lúmen",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-03",
+          "codigo": "1756",
+          "item": "Cloreto de sódio 0,9% 100ML (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-04",
+          "codigo": "4146",
+          "item": "Fio seda 2.0 com agulha",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-05",
+          "codigo": "4262",
+          "item": "Seringa s/ agulha 10ML",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-06",
+          "codigo": "4254",
+          "item": "Seringa s/ agulha 20ML",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-07",
+          "codigo": "162704",
+          "item": "Agulha c/ disp. Segurança 13x0,45MM",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-08",
+          "codigo": "1158",
+          "item": "Lidocaína 1% sem vaso 20ML INJ (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-09",
+          "codigo": "242086",
+          "item": "Sist. Transfer. Transofix",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        },
+        {
+          "id": "gaveta-3-kit-10",
+          "codigo": "4333",
+          "item": "Capa Protetora Estéril para Transdutor",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 2
+        }
+      ]
+    },
+    {
+      "id": "gaveta-4",
+      "nome": "4ª gaveta",
+      "itens": [
+        {
+          "id": "gaveta-4-01",
+          "codigo": "4192",
+          "item": "Sonda gástrica nº 18",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-02",
+          "codigo": "3671",
+          "item": "Frasco coletor sist. aberto Urofix",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-03",
+          "codigo": "#",
+          "item": "Touca descartável",
+          "quantidade_padrao": "8",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-04",
+          "codigo": "#",
+          "item": "Máscara descartável",
+          "quantidade_padrao": "8",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-05",
+          "codigo": "86970",
+          "item": "Luva cirurgica estéril 7",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-06",
+          "codigo": "87070",
+          "item": "Luva cirurgica estéril 7,5",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-07",
+          "codigo": "87090",
+          "item": "Luva cirurgica estéril 8,0",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-08",
+          "codigo": "3604",
+          "item": "Cateter venoso central mono lúmen",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-09",
+          "codigo": "231576",
+          "item": "Tubo Endotraqueal 6,0 c/ balão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-10",
+          "codigo": "231579",
+          "item": "Tubo Endotraqueal 6,5 c/ balão ****",
+          "quantidade_padrao": "1",
+          "nota_especifica": "****",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-11",
+          "codigo": "4249",
+          "item": "Tubo Endotraqueal 7,0 c/ balão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-12",
+          "codigo": "4247",
+          "item": "Tubo Endotraqueal 7,5 c/ balão",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-13",
+          "codigo": "4243",
+          "item": "Tubo Endotraqueal 8,0 c/ balão",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-14",
+          "codigo": "4239",
+          "item": "Tubo Endotraqueal 8,5 c/ balão",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-15",
+          "codigo": "4240",
+          "item": "Tubo Endotraqueal 9,0 c/ balão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-16",
+          "codigo": "4238",
+          "item": "Tubo Endotraqueal 9,5 c/ balão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-17",
+          "codigo": "3936",
+          "item": "Cânula endotraqueal 7,0 c/ balão",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-18",
+          "codigo": "3673",
+          "item": "Kit Cricotirotomia C/ Cuff 5mm *****",
+          "quantidade_padrao": "1",
+          "nota_especifica": "*****",
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-19",
+          "codigo": "2767",
+          "item": "Cloreto de sódio 0,9% 250ML (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-20",
+          "codigo": "2760",
+          "item": "Cloreto de sódio 0,9% 500ML (KIT MED)",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-21",
+          "codigo": "2761",
+          "item": "Cloreto de sódio 0,9% 1000ML (KIT MED)",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-22",
+          "codigo": "1760",
+          "item": "Soro Glicosado 5% 100mL (KIT MED)",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-23",
+          "codigo": "2762",
+          "item": "Soro Glicosado 5% 250ML (KIT MED)",
+          "quantidade_padrao": "2",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": true,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-24",
+          "codigo": "#",
+          "item": "Eletrodo de Marcapasso Externo - Pás adesivas (conforme modelo de desfibrilador)",
+          "quantidade_padrao": "1 par",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-25",
+          "codigo": "197498",
+          "item": "Máscara de Laringe nª 04",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "gaveta-4-26",
+          "codigo": "197499",
+          "item": "Máscara de Laringe nª 05",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        }
+      ]
+    },
+    {
+      "id": "lateral-1",
+      "nome": "1ª gaveta lateral esquerda — seringas",
+      "itens": [
+        {
+          "id": "lateral-1-01",
+          "codigo": "4254",
+          "item": "Seringa s/ agulha 20ML",
+          "quantidade_padrao": "15",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-1-02",
+          "codigo": "4262",
+          "item": "Seringa s/ agulha 10ML",
+          "quantidade_padrao": "20",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-1-03",
+          "codigo": "4261",
+          "item": "Seringa s/ agulha 5ML",
+          "quantidade_padrao": "20",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        }
+      ]
+    },
+    {
+      "id": "lateral-2",
+      "nome": "2ª gaveta lateral esquerda — seringas e agulhas",
+      "itens": [
+        {
+          "id": "lateral-2-01",
+          "codigo": "257846",
+          "item": "Agulha 1,2MM X 25MM (em copo 200ML)",
+          "quantidade_padrao": "25",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-2-02",
+          "codigo": "3890",
+          "item": "Agulha 7MM X 25MM (em copo 200ML)",
+          "quantidade_padrao": "4",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-2-03",
+          "codigo": "4444",
+          "item": "Distribuidor 3 vias 1 torneira (Dânula)",
+          "quantidade_padrao": "5",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        }
+      ]
+    },
+    {
+      "id": "lateral-3",
+      "nome": "3ª gaveta lateral esquerda",
+      "itens": [
+        {
+          "id": "lateral-3-01",
+          "codigo": "4165",
+          "item": "Sondas p/ aspiração traqueal n.10",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-3-02",
+          "codigo": "4166",
+          "item": "Sondas p/ aspiração traqueal n.12",
+          "quantidade_padrao": "3",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-3-03",
+          "codigo": "4359",
+          "item": "Extensor Aspir. Dren. Transparente 2M",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-3-04",
+          "codigo": "#",
+          "item": "Luvas de aspiração",
+          "quantidade_padrao": "5",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        },
+        {
+          "id": "lateral-3-05",
+          "codigo": "4244",
+          "item": "Extensão Oxigênio Verde 2M",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 3
+        }
+      ]
+    },
+    {
+      "id": "frente",
+      "nome": "Frente",
+      "itens": [
+        {
+          "id": "frente-01",
+          "codigo": "#",
+          "item": "Torpedo de Oxig.",
+          "quantidade_padrao": ">100L",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 4
+        },
+        {
+          "id": "frente-02",
+          "codigo": "#",
+          "item": "Tábua de parada",
+          "quantidade_padrao": "1",
+          "nota_especifica": null,
+          "campos_marcados_com_hash": false,
+          "pagina_fonte": 4
+        }
+      ]
+    }
+  ]
+}
