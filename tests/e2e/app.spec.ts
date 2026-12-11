@@ -29,7 +29,7 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
   await expect(page.getByLabel("Volume (mL)", { exact: true })).toHaveValue("");
   await page.keyboard.press("Escape");
   for (const [route, title] of [
-    ["clinica", "Enciclopédia clínica"],
+    ["clinica", "Dicionário de Patologias"],
     ["diluicao", "Tabela institucional de diluição"],
     ["integracao", "Checklist de integração"],
     ["cti-virtual", "CTI virtual educativo"],
@@ -47,6 +47,39 @@ test("início, identidade, menu e rotas diretas", async ({ page }) => {
     await expect(
       page.getByRole("heading", { name: title, exact: true }),
     ).toBeVisible();
+  }
+});
+test("Dicionário de Patologias preserva busca, categorias e rotas", async ({
+  page,
+}) => {
+  const title = "Dicionário de Patologias";
+  await page.goto("/");
+  const shortcut = page
+    .getByRole("region", { name: "Consulta rápida" })
+    .getByRole("link", { name: new RegExp(title) });
+  await expect(shortcut).toHaveAttribute("href", "#clinica");
+  await page
+    .getByRole("searchbox", { name: "Pesquisar pelo nome ou assunto" })
+    .fill("doencas");
+  const main = page.getByRole("main");
+  await main.getByRole("link", { name: new RegExp(title) }).click();
+  await expect(page).toHaveURL(/#clinica$/);
+  const heading = page.getByRole("heading", { name: title, exact: true });
+  await expect(heading).toBeVisible();
+  await main.getByRole("combobox").selectOption("Equipamentos hospitalares");
+  await page
+    .getByRole("searchbox", { name: "Nome, sigla ou sinônimo" })
+    .fill("canula nasal");
+  await expect(page.locator(".topic-grid article")).toHaveCount(1);
+  await expect(
+    page.getByRole("heading", { name: "Cânula nasal de alto fluxo" }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("link", { name: "Abrir conteúdo disponível" }),
+  ).toHaveAttribute("href", "#equipamentos/canula-nasal-de-alto-fluxo");
+  for (const route of ["dicionario-de-doencas", "dicionario-de-patologias"]) {
+    await page.goto(`/#${route}`);
+    await expect(heading).toBeVisible();
   }
 });
 test("CTI Cardio navega pelas 18 categorias e integra o catálogo existente", async ({

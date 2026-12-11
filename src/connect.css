@@ -395,3 +395,13 @@ textarea {
   font-size: 14px;
   color: #666;
 }
+
+.module-tile .module-assessment-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 6px;
+  text-align: center;
+}

@@ -8,6 +8,9 @@ import { caseStudies } from './cases';
 import { pavTopic, pavSearchText } from './pav';
 import { area3SearchEntries } from './features/area3/area3-index';
 import { cartItems, cartRoute, cartTitle } from './features/crash-cart/cart-data';
+import { supplementalScaleEntries } from './features/scale-assessment/assessment-index';
+import { completeAssessmentRoute } from './features/scale-assessment/assessment-route';
+import { pathologyDictionaryHref, pathologyDictionaryTitle } from './features/knowledge/pathology-dictionary';
 
 export type SearchResult = {
   id: string;
@@ -41,8 +44,14 @@ const moduleAliases: Record<string, string[]> = {
 };
 
 const entries: SearchEntry[] = [
+  {
+    id: 'tool.clinica', title: pathologyDictionaryTitle, kind: 'Ferramenta',
+    description: 'Consulte os temas e as categorias disponíveis, com revisão clínica pendente.',
+    href: pathologyDictionaryHref,
+    aliases: ['doenças', 'doença', 'patologias', 'patologia', 'Dicionário de Doenças', 'Enciclopédia clínica', 'consulta clínica', 'clínica'],
+    body: '',
+  },
   ...[
-    ['clinica','Enciclopédia clínica','Temas e categorias com revisão pendente.','enciclopédia clínica consulta'],
     ['diluicao','Diluição','Consulta de medicamentos e apresentações.','diluição medicamento apresentação'],
     ['integracao','Checklist de integração','Roteiro organizacional marcável.','integração colaborador'],
     ['rcp','Registro de RCP','Registro manual de eventos e tempos.','RCP parada registro'],
@@ -165,6 +174,15 @@ const entries: SearchEntry[] = [
     description: `${compartmentName} · Carrinho de Parada · Código ${codigo}`,
     href: `${cartRoute}/atlas/${id}`, aliases: [codigo], body: quantidade_padrao,
   })),
+  ...supplementalScaleEntries.map(({ id, title, aliases, href }) => ({
+    id: `scale.${id}`, title, kind: 'Escala' as const,
+    description: 'Consulte os critérios e abra a avaliação interativa.', href, aliases, body: '',
+  })),
+  {
+    id: 'tool.avaliacao-completa', title: 'Avaliação completa', kind: 'Ferramenta',
+    description: 'Reúna resultados e anotações de várias escalas em uma sessão.',
+    href: completeAssessmentRoute, aliases: ['avaliação multiescalas', 'avaliar paciente'], body: '',
+  },
 ];
 
 /** Static catalog only: queries and locally saved progress never enter this index. */

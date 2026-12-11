@@ -8,6 +8,7 @@ import { apostilas } from './apostilas';
 import { caseStudies } from './cases';
 import { area3SearchEntries } from './features/area3/area3-index';
 import { cartItems, cartRoute } from './features/crash-cart/cart-data';
+import { supplementalScaleEntries } from './features/scale-assessment/assessment-index';
 
 describe('Busca por nome e assunto', () => {
   it('prioriza o conteúdo específico para nomes, siglas e aliases', () => {
@@ -39,6 +40,14 @@ describe('Busca por nome e assunto', () => {
     expect(searchContent('meus favoritos')[0].href).toBe('#favoritos');
     expect(searchContent('checklist')[0].href).toBe('#primeiro-dia');
     expect(searchContent('A sonda está liberada para uso?')[0].href).toBe('#quiz/duvida-sobre-sonda');
+  });
+
+  it('localiza o Dicionário de Patologias pelo nome e pelos termos anteriores', () => {
+    for (const query of ['Dicionário de Patologias', 'DOENCAS', 'Dicionário de Doenças', 'Enciclopédia clínica']) {
+      expect(searchContent(query)[0]).toMatchObject({
+        id: 'tool.clinica', title: 'Dicionário de Patologias', href: '#clinica',
+      });
+    }
   });
 
   it('prioriza palavras inteiras e mantém a busca por parte do nome', () => {
@@ -81,7 +90,7 @@ describe('Busca por nome e assunto', () => {
       else {
         const module = modules.find(entry => entry.id === route);
         expect(module).toBeDefined();
-        if (target && route === 'escalas' && ['eva', 'bps', 'painad', 'rass'].includes(target)) continue;
+        if (target && route === 'escalas' && (['eva', 'bps', 'painad', 'rass', 'avaliacao-completa'].includes(target) || supplementalScaleEntries.some(({ id }) => id === target))) continue;
         if (target) expect(module!.topics.some(topic => topicSlug(topic.title) === target)).toBe(true);
       }
     }
@@ -93,6 +102,12 @@ describe('Busca por nome e assunto', () => {
     expect(searchContent('CÂNDIDA AURIS').map(item => item.href)).toContain('#area-3/atlas/candida-auris');
     expect(searchContent('pressao transmembrana').map(item => item.href)).toContain('#area-3/ferramentas/alarmes');
     expect(searchContent('precaucao para goticulas')[0]?.href).toBe('#area-3/precaucoes/goticulas');
+  });
+
+  it('encontra escalas complementares e a avaliação completa', () => {
+    expect(searchContent('EVN')[0]?.href).toBe('#escalas/evn');
+    expect(searchContent('GCS-P').map(item => item.href)).toContain('#escalas/glasgow-pupilar');
+    expect(searchContent('avaliacao multiescalas')[0]?.href).toBe('#escalas/avaliacao-completa');
   });
 
   it('localiza o carrinho e cada registro separado pelo código e nome originais', () => {

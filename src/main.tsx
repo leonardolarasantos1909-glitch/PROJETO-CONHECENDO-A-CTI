@@ -45,7 +45,8 @@ import { PdfMaterials, MaterialsShortcut } from "./PdfMaterials";
 import { visitorFolder } from "./materials";
 import { InstallInstructions } from "./MobileInstructions";
 import { ApostilaMaterials, RelatedApostilas } from "./ApostilaMaterials";
-const ScalesGuide = lazy(() => import("./ScalesGuide"));
+const ScalesHub = lazy(() => import("./features/scale-assessment/ScalesHub"));
+import { assessmentRoute } from "./features/scale-assessment/assessment-route";
 import { FirstDayChecklist, Glossary } from "./StarterTools";
 import {
   FavoriteButton,
@@ -64,6 +65,11 @@ import { pavTopic } from "./pav";
 import HomeSearch from "./HomeSearch";
 import { findAppPdf } from "./pdf-catalog";
 import { cartRoute, cartTitle } from "./features/crash-cart/cart-data";
+import {
+  pathologyDictionaryHref,
+  pathologyDictionaryRoute,
+  pathologyDictionaryTitle,
+} from "./features/knowledge/pathology-dictionary";
 import "./style.css";
 import "./connect.css";
 const ProjectQr = lazy(() => import("./ProjectQr"));
@@ -132,7 +138,12 @@ function App() {
   const [, setRoutePath] = useState(routePath);
   const [calculator, setCalculator] = useState<string | null>(null);
   const [routeBase, routeQuery] = routePath.split("?");
-  const [route, target, item, resource] = routeBase.split("/");
+  const [requestedRoute, target, item, resource] = routeBase.split("/");
+  const route = ["dicionario-de-patologias", "dicionario-de-doencas"].includes(
+    requestedRoute,
+  )
+    ? pathologyDictionaryRoute
+    : requestedRoute;
   const isRcpRoute = route === "rcp";
   const routeParams = new URLSearchParams(routeQuery);
   const initialQuery = routeParams.get("q") ?? undefined;
@@ -185,9 +196,9 @@ function App() {
   useEffect(() => {
     const current = modules.find((m) => m.id === route);
     setDetail(
-      (route === "escalas" ? current?.topics.slice(4) : current?.topics)?.find(
-        (t) => topicSlug(t.title) === target,
-      ) ?? null,
+      route === "escalas"
+        ? null
+        : (current?.topics.find((t) => topicSlug(t.title) === target) ?? null),
     );
   }, [routePath]);
   useEffect(() => {
@@ -218,6 +229,7 @@ function App() {
   const toolLabels: Record<string, string> = Object.assign(
     Object.create(null),
     {
+      [pathologyDictionaryRoute]: pathologyDictionaryTitle,
       "primeiro-dia": "Checklist do primeiro dia",
       glossario: "Siglário",
       favoritos: "Meus favoritos",
@@ -225,7 +237,7 @@ function App() {
     },
   );
   const scaleFavorite = (id: string) => {
-    const i = ["eva", "bps", "painad", "rass"].indexOf(id);
+    const i = ["eva", "bps", "painad", "rass", "glasgow"].indexOf(id);
     const t = modules.find((m) => m.id === "escalas")?.topics[i];
     return t ? (
       <FavoriteButton id={topicFavoriteId("escalas", t.title)} />
@@ -292,9 +304,12 @@ function App() {
             <Info size={19} />
             Sobre o projeto
           </a>
-          <a href="#clinica">
+          <a
+            className={route === pathologyDictionaryRoute ? "active" : ""}
+            href={pathologyDictionaryHref}
+          >
             <Stethoscope size={19} />
-            Enciclopédia clínica
+            {pathologyDictionaryTitle}
           </a>
           <a href="#diluicao">
             <Syringe size={19} />
@@ -355,6 +370,7 @@ function App() {
               <summary>Menu</summary>
               <nav>
                 <a href="#modulos">Módulos</a>
+                <a href={pathologyDictionaryHref}>{pathologyDictionaryTitle}</a>
                 <a href="#biblioteca">Biblioteca</a>
                 <a href="#glossario">Siglário</a>
                 <a href="#primeiro-dia">Primeiro dia</a>
@@ -436,9 +452,9 @@ function App() {
                     className="connect-shortcuts"
                     aria-label="Consulta rápida"
                   >
-                    <a href="#clinica">
-                      <strong>Enciclopédia clínica</strong>
-                      <span>Pesquise os temas disponíveis</span>
+                    <a href={pathologyDictionaryHref}>
+                      <strong>{pathologyDictionaryTitle}</strong>
+                      <span>Consulte os temas e as categorias disponíveis</span>
                     </a>
                     <a href="#integracao">
                       <strong>Integração</strong>
@@ -509,6 +525,15 @@ function App() {
                                 <ArrowUpRight size={18} />
                               </div>
                             </a>
+                            {m.id === "escalas" && (
+                              <a
+                                className="button module-assessment-link"
+                                href={assessmentRoute}
+                              >
+                                Avaliar paciente{" "}
+                                <ArrowRight size={16} aria-hidden="true" />
+                              </a>
+                            )}
                             <FavoriteButton id={`module.${m.id}`} />
                           </article>
                         );
@@ -533,7 +558,7 @@ function App() {
               )}
             </>
           ) : [
-              "clinica",
+              pathologyDictionaryRoute,
               "diluicao",
               "integracao",
               "cti-virtual",
@@ -541,7 +566,7 @@ function App() {
               "rcp",
             ].includes(route) ? (
             <Suspense fallback={<p role="status">Carregando ferramenta…</p>}>
-              {route === "clinica" ? (
+              {route === pathologyDictionaryRoute ? (
                 <Clinical />
               ) : route === "diluicao" ? (
                 <Dilution key={initialQuery} initialQuery={initialQuery} />
@@ -625,6 +650,26 @@ function App() {
                     openCalculator={setCalculator}
                   />
                 </Suspense>
+              ) : route === "escalas" ? (
+                <>
+                  <Suspense
+                    fallback={<p role="status">Carregando escalas clínicas…</p>}
+                  >
+                    <ScalesHub
+                      target={target}
+                      item={item}
+                      renderFavorite={scaleFavorite}
+                    />
+                  </Suspense>
+                  {target !== "avaliar" && target !== "avaliacao-completa" && (
+                    <>
+                      <RelatedApostilas moduleId={route} />
+                      <a className="button" href="#quiz">
+                        Praticar com casos simulados <ArrowRight size={16} />
+                      </a>
+                    </>
+                  )}
+                </>
               ) : route === "quiz" ? (
                 <>
                   <CaseStudies initialCase={target} />
@@ -675,22 +720,8 @@ function App() {
                 </>
               ) : (
                 <>
-                  {route === "escalas" && (
-                    <>
-                      <ScalesGuide
-                        initialScale={target}
-                        renderFavorite={scaleFavorite}
-                      />
-                      <h2 className="scales-extra-heading">
-                        Outras escalas clínicas
-                      </h2>
-                    </>
-                  )}
                   <div className="topic-grid">
-                    {(route === "escalas"
-                      ? module.topics.slice(4)
-                      : module.topics
-                    ).map((t, i) => (
+                    {module.topics.map((t, i) => (
                       <article className="topic-tile" key={t.title}>
                         <button
                           className="topic-card"
@@ -722,11 +753,6 @@ function App() {
                     ))}
                   </div>
                   <RelatedApostilas moduleId={route} />
-                  {route === "escalas" && (
-                    <a className="button" href="#quiz">
-                      Praticar com casos simulados <ArrowRight size={16} />
-                    </a>
-                  )}
                   <div className="panel">
                     <strong>Revisão clínica: pendente</strong>
                     <p>
@@ -940,9 +966,13 @@ function App() {
           <House />
           Início
         </a>
-        <a href="#clinica">
+        <a
+          className={route === pathologyDictionaryRoute ? "active" : ""}
+          href={pathologyDictionaryHref}
+          aria-label={pathologyDictionaryTitle}
+        >
           {isRcpRoute ? <Search /> : <Stethoscope />}
-          Clínica
+          Patologias
         </a>
         <a className={route === "escalas" ? "active" : ""} href="#escalas">
           <Activity />

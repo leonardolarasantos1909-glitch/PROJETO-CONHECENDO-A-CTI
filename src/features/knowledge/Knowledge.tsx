@@ -4,6 +4,7 @@ import { normalizeSearch } from "../../search";
 import { topicHref, topicFavoriteId } from "../../favorites";
 import { FavoriteButton } from "../../Favorites";
 import { readSavedIds, writeSavedIds } from "../../learning-storage";
+import { pathologyDictionaryTitle } from "./pathology-dictionary";
 export function Clinical() {
   const [query, setQuery] = useState(""),
     [category, setCategory] = useState("Todas");
@@ -13,7 +14,7 @@ export function Clinical() {
   const terms = query.trim().split(/\s+/).map(normalizeSearch);
   return (
     <section>
-      <h1 className="page-title">Enciclopédia clínica</h1>
+      <h1 className="page-title">{pathologyDictionaryTitle}</h1>
       <p>
         Índice pesquisável dos conteúdos disponíveis. Introduções educativas,
         com revisão clínica pendente; não são fichas clínicas validadas.

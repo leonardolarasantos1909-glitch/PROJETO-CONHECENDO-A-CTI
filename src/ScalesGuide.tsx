@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent, type ReactNode 
 import { Activity, ArrowRight, ArrowUpRight, BookOpen, Brain, ChevronDown, Eye, MessageCircle } from 'lucide-react';
 import { scales, scaleComparison } from './scales';
 import { pdfReaderLink } from './pdf-catalog';
+import { assessmentRoute } from './features/scale-assessment/assessment-route';
 import './scales-guide.css';
 
 const scaleIcons = { eva: MessageCircle, bps: Activity, painad: Eye, rass: Brain };
@@ -85,6 +86,7 @@ export default function ScalesGuide({ initialScale, renderFavorite }: { initialS
         </div>
         <p>{scale.purpose}</p>
         {renderFavorite?.(scale.id)}
+        <a className="button assessment-guide-action" href={`${assessmentRoute}/${scale.id}`}>Avaliar paciente <ArrowRight size={16} aria-hidden="true"/></a>
         {scale.id.toLowerCase() === 'eva' && <figure className="scales-eva-example">
           <div role="img" aria-label="Linha ilustrativa da EVA: de sem dor a pior dor imaginável, sem medida real na tela.">
             <div className="scales-eva-line" aria-hidden="true"/>
