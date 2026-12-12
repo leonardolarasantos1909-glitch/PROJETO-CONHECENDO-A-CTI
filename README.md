@@ -2,7 +2,7 @@
 
 Conectando conhecimento ao cuidado intensivo. **Aprender, acolher e cuidar.**
 
-A versão atual usa React, TypeScript, Vite, React Router e Cloudflare Workers. Consulte o [guia de desenvolvimento, funcionalidades e pendências](docs/CTI-CONECTA.md) e as [instruções de publicação automática com Workers Builds](docs/DEPLOY-CLOUDFLARE.md).
+O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-v2` contém a versão de homologação. A versão anterior continua na `main` até a aprovação da publicação. Consulte a [auditoria e o guia da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
 
 ```sh
 npm ci
@@ -10,10 +10,10 @@ npm run dev
 npm test
 npm run typecheck
 npm run build
-npm run deploy:check
+npx wrangler deploy --dry-run --config wrangler.homologacao.jsonc
 ```
 
-A tabela institucional de diluição e conteúdos da versão `d7a60e6` não acessível precisam ser fornecidos. O acervo disponível foi preservado e continua com revisão clínica pendente. Nenhuma publicação na nova conta está confirmada apenas pelo envio deste código.
+O modo visitante funciona sem configuração externa. Login, sincronização e arquivos pessoais dependem do projeto Supabase configurado com as variáveis de `.env.example`. O acervo educacional continua sujeito a revisão clínica e institucional.
 
 ---
 
