@@ -2,6 +2,7 @@ import { modules } from './content';
 import { scales } from './scales';
 import { glossaryTerms } from './starter-data';
 import { legacyGlossaryFavorites } from './hospital-glossary';
+import { studySectionEntries } from './features/v2/study-catalog-index';
 
 export type FavoriteEntry = { id: string; title: string; href: string; kind: string };
 
@@ -21,6 +22,7 @@ export function topicFavoriteId(moduleId: string, title: string): string {
 export const favoriteCatalog: FavoriteEntry[] = [
   ...modules.map(module => ({ id: `module.${module.id}`, title: module.title, href: `#${module.id}`, kind: 'Módulo' })),
   ...modules.flatMap(module => module.topics.map(topic => ({ id: topicFavoriteId(module.id, topic.title), title: topic.title, href: topicHref(module.id, topic.title), kind: module.title }))),
+  ...studySectionEntries.map(({ id, title, href, kind }) => ({ id, title, href, kind })),
   ...glossaryTerms.map(term => ({ id: `term.${term.id}`, title: `${term.term} — ${term.definition}`, href: `#glossario/${term.id}`, kind: 'Siglário' })),
   { id: 'tool.glossario', title: 'Siglário', href: '#glossario', kind: 'Siglário' },
   { id: 'tool.primeiro-dia', title: 'Checklist do primeiro dia', href: '#primeiro-dia', kind: 'Roteiro' },

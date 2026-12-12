@@ -9,13 +9,15 @@ import { pavTopic, pavSearchText } from './pav';
 import { area3SearchEntries } from './features/area3/area3-index';
 import { cartItems, cartRoute, cartTitle } from './features/crash-cart/cart-data';
 import { supplementalScaleEntries } from './features/scale-assessment/assessment-index';
+import { vascularSearchEntries } from './features/vascular/vascular-search';
+import { studySectionEntries } from './features/v2/study-catalog-index';
 import { completeAssessmentRoute } from './features/scale-assessment/assessment-route';
 import { pathologyDictionaryHref, pathologyDictionaryTitle } from './features/knowledge/pathology-dictionary';
 
 export type SearchResult = {
   id: string;
   title: string;
-  kind: 'Módulo' | 'Assunto' | 'Escala' | 'Siglário' | 'Ferramenta' | 'PDF' | 'Caso simulado';
+  kind: 'Módulo' | 'Assunto' | 'Escala' | 'Siglário' | 'Ferramenta' | 'PDF' | 'Caso simulado' | 'Medicamento' | 'Arquivo pessoal';
   description: string;
   href: string;
   external?: boolean;
@@ -183,6 +185,19 @@ const entries: SearchEntry[] = [
     description: 'Reúna resultados e anotações de várias escalas em uma sessão.',
     href: completeAssessmentRoute, aliases: ['avaliação multiescalas', 'avaliar paciente'], body: '',
   },
+  ...vascularSearchEntries.map(({ href, title, description, aliases }) => ({
+    id: href.slice(1).replaceAll('/', '.'), kind: 'Assunto' as const, href, title, description, aliases, body: '',
+  })),
+  ...studySectionEntries.map(entry => ({ ...entry, aliases: [], body: '' })),
+  ...[
+    ['pam', 'Pressão arterial média', 'PAM'], ['balance', 'Balanço hídrico', 'entradas saídas'],
+    ['urine', 'Débito urinário e diurese', 'volume peso tempo'], ['drip', 'Gotejamento', 'gotas equipo'],
+    ['microdrops', 'Microgotas', 'microgotejamento'], ['convert', 'Conversão de unidades', 'unidades mL L mg'],
+    ['infusion', 'Bomba de infusão em mL/h', 'velocidade de infusão cálculos de medicamentos'],
+    ['math', 'Calculadora de enfermagem', 'matemática porcentagem'],
+  ].map(([id, title, alias]) => ({ id: `tool.calc.${id}`, title, kind: 'Ferramenta' as const,
+    description: 'Abra esta operação na calculadora do CTI Conecta.', href: `#calculadora/${id}`, aliases: [alias], body: '',
+  })),
 ];
 
 /** Static catalog only: queries and locally saved progress never enter this index. */
@@ -197,7 +212,7 @@ const normalizedIndex = entries.map((entry, index) => {
 });
 
 const kindOrder: Record<SearchResult['kind'], number> = {
-  Escala: 0, Assunto: 1, Siglário: 2, Ferramenta: 3, PDF: 4, 'Caso simulado': 5, Módulo: 6,
+  Escala: 0, Assunto: 1, Siglário: 2, Ferramenta: 3, PDF: 4, 'Caso simulado': 5, Módulo: 6, Medicamento: 7, 'Arquivo pessoal': 8,
 };
 
 /** All query words must match one entry; return every match in a stable order. */

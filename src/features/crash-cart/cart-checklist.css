@@ -291,8 +291,8 @@
   background: var(--report-tint);
 }
 
-@media (prefers-color-scheme: dark) {
-  .cart-checklist-report {
+@media screen {
+  :root[data-theme="dark"] .cart-checklist-report {
     --report-ink: #f4e7ec;
     --report-surface: #231a1e;
     --report-border: #906c7e;

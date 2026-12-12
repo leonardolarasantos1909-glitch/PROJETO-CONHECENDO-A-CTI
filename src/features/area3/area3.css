@@ -47,8 +47,8 @@
   color: var(--neuro-muted);
 }
 
-@media (prefers-color-scheme: dark) {
-  .area3-guide {
+@media screen {
+  :root[data-theme="dark"] .area3-guide {
     --neuro-ink: #f5e9ed;
     --neuro-muted: #e3cbd3;
     --neuro-border: #69505b;
@@ -61,7 +61,7 @@
     background: #20181c;
   }
 
-  .area3-guide .specialty-dashboard {
+  :root[data-theme="dark"] .area3-guide .specialty-dashboard {
     --specialty-dashboard-ink: var(--neuro-ink);
     --specialty-dashboard-muted: var(--neuro-muted);
     --specialty-dashboard-border: var(--neuro-border);
@@ -69,7 +69,7 @@
     --specialty-dashboard-accent: var(--neuro-accent);
   }
 
-  .area3-guide
+  :root[data-theme="dark"] .area3-guide
     :where(
       .neuro-section,
       .neuro-index,
@@ -83,17 +83,17 @@
     color: var(--neuro-ink);
   }
 
-  .area3-guide .specialty-dashboard-card:hover {
+  :root[data-theme="dark"] .area3-guide .specialty-dashboard-card:hover {
     background: var(--neuro-tint);
   }
 
-  .area3-guide .neuro-alert {
+  :root[data-theme="dark"] .area3-guide .neuro-alert {
     border-color: var(--neuro-border);
     border-left-color: var(--neuro-accent);
     color: var(--neuro-ink);
   }
 
-  .area3-guide .back {
+  :root[data-theme="dark"] .area3-guide .back {
     color: var(--neuro-accent);
   }
 }

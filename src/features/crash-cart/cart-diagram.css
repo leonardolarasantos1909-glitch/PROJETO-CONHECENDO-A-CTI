@@ -186,8 +186,8 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  .cart-diagram {
+@media screen {
+  :root[data-theme="dark"] .cart-diagram {
     --cart-ink: #f3ebee;
     --cart-muted: #ddcbd2;
     --cart-accent: #ffaabc;

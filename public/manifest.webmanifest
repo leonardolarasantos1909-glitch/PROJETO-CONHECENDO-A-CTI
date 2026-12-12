@@ -1,1 +1,21 @@
-{"id":"/","name":"CTI Conecta","short_name":"CTI Conecta","description":"Guia interativo para estagiários de enfermagem — protótipo educativo","lang":"pt-BR","start_url":"/","scope":"/","display":"standalone","background_color":"#f9faf9","theme_color":"#b63346","icons":[{"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
+{
+  "id": "/",
+  "name": "CTI Conecta",
+  "short_name": "CTI Conecta",
+  "description": "Consulta, estudos e desenvolvimento educacional em terapia intensiva.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#b51635",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "PCR", "url": "/#rcp", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Escalas clínicas", "url": "/#escalas" },
+    { "name": "Estudos", "url": "/#estudos" }
+  ]
+}

@@ -473,7 +473,9 @@ test("Diluição preserva apresentações e filtra nomes, vias e riscos", async 
   await notices.click();
   await expect(source).toBeHidden();
   await expect(
-    page.getByRole("link", { name: "Abrir registro de RCP" }),
+    page
+      .getByRole("navigation", { name: "Navegação principal" })
+      .getByRole("link", { name: "PCR", exact: true }),
   ).toBeVisible();
   await expect(catalog.getByRole("status")).toContainText(
     "193 medicamentos cadastrados",

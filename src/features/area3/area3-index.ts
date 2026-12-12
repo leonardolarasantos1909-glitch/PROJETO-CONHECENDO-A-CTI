@@ -89,7 +89,7 @@ const dialysis: Item[] = [
   [
     "acessos",
     "Acessos vasculares para diálise",
-    "CDL cateter duplo lúmen Shaldon Permcath fístula arteriovenosa FAV enxerto",
+    "CDL cateter duplo lúmen Shilley Shaldon Permcath fístula arteriovenosa FAV enxerto",
   ],
   [
     "anticoagulacao",

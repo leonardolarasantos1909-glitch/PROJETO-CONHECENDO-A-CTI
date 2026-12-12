@@ -1,0 +1,146 @@
+.vascular-quiz,
+.vascular-quiz-card,
+.vascular-quiz-feedback,
+.vascular-quiz-mistakes li {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.vascular-quiz-card {
+  padding: clamp(14px, 3vw, 24px);
+  color: var(--vascular-ink, #30292b);
+  background: var(--vascular-surface, #fff);
+  border: 1px solid var(--vascular-border, #e6d9dd);
+  border-radius: 12px;
+}
+
+.vascular-quiz-card h3 {
+  line-height: 1.35;
+  scroll-margin-block: 16px;
+}
+
+.vascular-quiz .vascular-quiz-count {
+  color: var(--vascular-muted, #634b54);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.vascular-quiz-art {
+  width: min(100%, 360px);
+  margin-inline: auto;
+}
+
+.vascular-quiz-form {
+  display: grid;
+  gap: 12px;
+}
+
+.vascular-quiz-form fieldset {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+.vascular-quiz-form legend {
+  margin-block-end: 8px;
+  font-weight: 650;
+}
+
+.vascular-quiz-form label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--vascular-ink, #30292b);
+  border: 1px solid var(--vascular-border, #e6d9dd);
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.vascular-quiz-form label:has(input:checked),
+.vascular-quiz-feedback {
+  background: var(--vascular-tint, #fdf4f6);
+  border-color: var(--vascular-accent, #98253b);
+}
+
+.vascular-quiz-form input[type="radio"] {
+  margin-block-start: 0.28em;
+  accent-color: var(--vascular-accent, #98253b);
+}
+
+.vascular-quiz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vascular-quiz-actions button {
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.vascular-quiz-actions .secondary {
+  background: var(--vascular-surface, #fff);
+  color: var(--vascular-accent, #98253b);
+  border-color: var(--vascular-border, #e6d9dd);
+}
+
+.vascular-quiz-actions .secondary[aria-pressed="true"] {
+  background: var(--vascular-tint, #fdf4f6);
+  border-color: var(--vascular-accent, #98253b);
+  font-weight: 700;
+}
+
+.vascular-quiz-actions button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.vascular-quiz-progress progress {
+  display: block;
+  width: min(360px, 100%);
+  height: 12px;
+  accent-color: var(--vascular-accent, #98253b);
+}
+
+.vascular-quiz-progress p {
+  margin-block-start: 5px;
+  color: var(--vascular-muted, #634b54);
+  font-size: 0.875rem;
+}
+
+.vascular-quiz-feedback {
+  margin-block-start: 4px;
+  padding: 12px;
+  border-inline-start: 3px solid var(--vascular-accent, #98253b);
+  border-radius: 6px;
+}
+
+.vascular-quiz-mistakes {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-inline-start: 1.25em;
+}
+
+.vascular-quiz-mistakes li {
+  padding: 12px;
+  border: 1px solid var(--vascular-border, #e6d9dd);
+  border-radius: 8px;
+}
+
+.vascular-quiz :is(.vascular-quiz-feedback, .vascular-quiz-mistakes) a {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+  color: var(--vascular-accent, #98253b);
+  text-decoration: underline;
+}

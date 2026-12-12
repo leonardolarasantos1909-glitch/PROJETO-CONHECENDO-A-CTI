@@ -559,6 +559,11 @@ export default function Resuscitation() {
               <ClipboardCheck aria-hidden="true" /> {cartTitle}
             </a>
           )}
+          {(!started || ended) && (
+            <a className="rcp-tab" href="#rcp/estudos">
+              <Activity aria-hidden="true" /> Estudar PCR e emergências
+            </a>
+          )}
         </div>
         {!traveling && (
           <div id="rcp-history" className="rcp-content" hidden={!showHistory}>

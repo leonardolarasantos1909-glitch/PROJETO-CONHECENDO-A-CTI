@@ -1,0 +1,229 @@
+.v2files {
+  --files-ink: var(--v2-ink, #242027);
+  --files-card: var(--v2-surface, #fff);
+  --files-muted: var(--v2-muted, #645d67);
+  --files-border: var(--v2-border, #e9dbe0);
+  --files-accent: var(--v2-accent, #b51635);
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  color: var(--files-ink);
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="dark"] .v2files {
+  --files-ink: var(--v2-ink, #f2f4f8);
+  --files-card: var(--v2-surface, #1c2127);
+  --files-muted: var(--v2-muted, #c1b9c2);
+  --files-border: var(--v2-border, #3c3941);
+  --files-accent: var(--v2-accent, #ff8297);
+}
+
+.v2files-header,
+.v2files-actions,
+.v2files-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.v2files-header > svg,
+.v2files-row > svg {
+  color: var(--files-accent);
+  flex-shrink: 0;
+}
+
+.v2files-header .page-title {
+  margin: 0;
+}
+
+.v2files-header p,
+.v2files-muted,
+.v2files-row small {
+  color: var(--files-muted);
+}
+
+.v2files-private,
+.v2files-card,
+.v2files-form {
+  min-width: 0;
+  display: grid;
+  align-items: start;
+  gap: 12px;
+}
+
+.v2files-card {
+  padding: clamp(12px, 2.6vw, 20px);
+  border: 1px solid var(--files-border);
+  border-radius: 14px;
+  background: var(--files-card);
+}
+
+.v2files-card h2,
+.v2files-card h3 {
+  margin: 0;
+  line-height: 1.25;
+}
+
+.v2files-notice {
+  border-inline-start: 4px solid var(--files-accent);
+}
+
+.v2files :is(.button, .secondary) {
+  display: inline-flex;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  align-items: center;
+  gap: 7px;
+  text-align: start;
+  white-space: normal;
+}
+
+.v2files .secondary {
+  border-color: var(--files-border);
+  color: var(--files-ink);
+  background: var(--files-card);
+}
+
+.v2files .secondary[aria-current="page"],
+.v2files .secondary[aria-pressed="true"],
+.v2files-row[aria-pressed="true"] {
+  border-color: var(--files-accent);
+  color: var(--files-accent);
+}
+
+.v2files :is(button, input, select, textarea):disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.v2files :is(button, input, select, textarea, a, summary):focus-visible {
+  outline: 2px solid var(--files-accent);
+  outline-offset: 3px;
+}
+
+.v2files-filters {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  align-items: end;
+}
+
+.v2files label {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-weight: 650;
+}
+
+.v2files label > svg {
+  margin-bottom: -3px;
+}
+
+.v2files :is(input:not([type="checkbox"]), textarea, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--files-border);
+  border-radius: 8px;
+  background: var(--files-card);
+  color: var(--files-ink);
+  font: inherit;
+}
+
+.v2files textarea {
+  resize: vertical;
+}
+
+.v2files .v2files-checkbox {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 8px;
+}
+
+.v2files-storage progress {
+  width: 100%;
+  accent-color: var(--files-accent);
+}
+
+.v2files-actions > svg,
+.v2files-actions button > svg {
+  flex-shrink: 0;
+}
+
+.v2files-list {
+  display: grid;
+  gap: 7px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.v2files-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 48px;
+  min-width: 0;
+  padding: 10px 12px;
+  text-align: start;
+  color: var(--files-ink);
+  border: 1px solid var(--files-border);
+  border-radius: 10px;
+  background: var(--files-card);
+}
+
+.v2files-row span {
+  flex: 1;
+  min-width: 0;
+}
+
+.v2files-row small {
+  display: block;
+  margin-block-start: 2px;
+}
+
+.v2files-row:hover {
+  border-color: var(--files-accent);
+}
+
+.v2files-note {
+  white-space: pre-wrap;
+}
+
+.v2files-preview {
+  display: grid;
+  gap: 10px;
+  padding-block-start: 10px;
+}
+
+.v2files-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 52vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.v2files-muted,
+.v2files-error {
+  font-size: 0.9rem;
+}
+
+.v2files-error {
+  border-inline-start: 3px solid var(--files-accent);
+  padding: 8px 10px;
+}
+
+.v2files details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  min-height: 44px;
+}
+
+.v2files details .v2files-actions {
+  margin-top: 9px;
+}

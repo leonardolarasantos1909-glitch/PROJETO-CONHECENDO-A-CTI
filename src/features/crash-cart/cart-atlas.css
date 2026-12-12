@@ -137,12 +137,12 @@
   color: var(--cart-accent);
 }
 
-@media (prefers-color-scheme: dark) {
-  .cart-material-art {
+@media screen {
+  :root[data-theme="dark"] .cart-material-art {
     stroke: #a7d8ff;
   }
 
-  .cart-material-art .cart-art-fill {
+  :root[data-theme="dark"] .cart-material-art .cart-art-fill {
     fill: #254761;
   }
 }

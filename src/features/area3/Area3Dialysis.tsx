@@ -257,6 +257,7 @@ function SupportPage({ item }: { item: string }) {
       {item === "acessos" ? (
         <>
           <h3>Acessos vasculares</h3>
+          <a className="secondary" href="#acessos-vasculares/atlas">Consultar atlas de acessos</a>
           {dialysisAccesses.map(({ title, summary, care }) => (
             <details className="dialysis-disclosure" key={title}>
               <summary>{title}</summary>

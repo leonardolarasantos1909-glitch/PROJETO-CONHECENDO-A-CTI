@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { useV2Study } from "../v2/study";
 import { CartDiagram } from "./CartDiagram";
 import { CartMaterialArt } from "./CartMaterialArt";
 import {
@@ -61,8 +62,10 @@ function percentage(count: number, total: number) {
 }
 
 function FindMaterial() {
+  const { recordQuiz } = useV2Study();
   const settingsId = useId();
   const questionTitle = useRef<HTMLHeadingElement>(null);
+  const reportedAnswers = useRef(0);
   const [mode, setMode] = useState<LocationMode>("treino");
   const [difficulty, setDifficulty] = useState<Difficulty>("inicial");
   const [unit, setUnit] = useState("");
@@ -71,6 +74,17 @@ function FindMaterial() {
   const [secondsLeft, setSecondsLeft] = useState(0);
   const deadline = game?.deadline;
   const seconds = difficulties[difficulty].seconds;
+
+  useEffect(() => {
+    if (!game || reportedAnswers.current >= game.answers.length) return;
+    const previousCount = reportedAnswers.current;
+    reportedAnswers.current = game.answers.length;
+    for (const [offset, response] of game.answers.slice(previousCount).entries()) {
+      if (response === null) continue;
+      const { item } = game.questions[previousCount + offset];
+      recordQuiz(response === item.compartmentId);
+    }
+  }, [game, recordQuiz]);
 
   useEffect(() => {
     if (deadline == null) return;
@@ -97,6 +111,7 @@ function FindMaterial() {
     event.preventDefault();
     const questions = materialQuestions(difficulty, unit, cartNumber);
     if (!questions.length) return;
+    reportedAnswers.current = 0;
     setSecondsLeft(seconds);
     setGame({
       questions,
@@ -374,6 +389,7 @@ function FindMaterial() {
 }
 
 function ConferenceSimulator() {
+  const { recordQuiz } = useV2Study();
   const caseTitle = useRef<HTMLHeadingElement>(null);
   const [index, setIndex] = useState(0);
   const [divergence, setDivergence] = useState("");
@@ -386,10 +402,9 @@ function ConferenceSimulator() {
   function check(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!current || corrected || !divergence || !code) return;
-    setResults((previous) => [
-      ...previous,
-      divergence === current.divergence && code === current.code,
-    ]);
+    const isCorrect = divergence === current.divergence && code === current.code;
+    recordQuiz(isCorrect);
+    setResults((previous) => [...previous, isCorrect]);
   }
 
   function proceed(nextIndex: number) {

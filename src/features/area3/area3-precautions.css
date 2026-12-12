@@ -305,9 +305,9 @@
   }
 }
 
-@media screen and (prefers-color-scheme: dark) {
-  .area3-precautions,
-  .area3-precaution-dialog {
+@media screen {
+  :root[data-theme="dark"] .area3-precautions,
+  :root[data-theme="dark"] .area3-precaution-dialog {
     --precaution-panel: #221b1e;
     --precaution-soft: #2e2428;
     --precaution-ink: #f4e9ec;
@@ -317,31 +317,31 @@
     --neuro-accent: var(--precaution-brand);
   }
 
-  .neuro-guide .area3-precautions.neuro-section {
+  :root[data-theme="dark"] .neuro-guide .area3-precautions.neuro-section {
     border-color: var(--precaution-border);
     background: var(--precaution-panel);
     color: var(--precaution-ink);
   }
 
-  .area3-precautions .neuro-section-note,
-  .area3-precautions .neuro-alert {
+  :root[data-theme="dark"] .area3-precautions .neuro-section-note,
+  :root[data-theme="dark"] .area3-precautions .neuro-alert {
     color: var(--precaution-muted);
   }
 
-  .area3-precautions .neuro-alert {
+  :root[data-theme="dark"] .area3-precautions .neuro-alert {
     border-color: var(--precaution-border);
     border-left-color: var(--precaution-brand);
     background: var(--precaution-soft);
   }
 
-  [data-precaution-color="rose"] { --precaution-accent: #ffabc0; }
-  [data-precaution-color="blue"] { --precaution-accent: #a5caff; }
-  [data-precaution-color="violet"] { --precaution-accent: #d3b0ff; }
-  [data-precaution-color="teal"] { --precaution-accent: #94e7df; }
-  [data-precaution-color="amber"] { --precaution-accent: #ffd185; }
-  [data-precaution-color="green"] { --precaution-accent: #bbe89c; }
-  [data-precaution-color="indigo"] { --precaution-accent: #babaff; }
-  [data-precaution-color="plum"] { --precaution-accent: #f4b6df; }
+  :root[data-theme="dark"] [data-precaution-color="rose"] { --precaution-accent: #ffabc0; }
+  :root[data-theme="dark"] [data-precaution-color="blue"] { --precaution-accent: #a5caff; }
+  :root[data-theme="dark"] [data-precaution-color="violet"] { --precaution-accent: #d3b0ff; }
+  :root[data-theme="dark"] [data-precaution-color="teal"] { --precaution-accent: #94e7df; }
+  :root[data-theme="dark"] [data-precaution-color="amber"] { --precaution-accent: #ffd185; }
+  :root[data-theme="dark"] [data-precaution-color="green"] { --precaution-accent: #bbe89c; }
+  :root[data-theme="dark"] [data-precaution-color="indigo"] { --precaution-accent: #babaff; }
+  :root[data-theme="dark"] [data-precaution-color="plum"] { --precaution-accent: #f4b6df; }
 }
 
 @page area3-precaution-poster {

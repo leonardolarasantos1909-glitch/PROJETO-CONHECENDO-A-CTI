@@ -1,25 +1,31 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { ArrowRight, ChevronDown, Search, X } from 'lucide-react';
-import { searchContent } from './search';
+import { searchContent, type SearchResult } from './search';
 import './home-search.css';
 
 type HomeSearchProps = {
   query: string;
   onQueryChange: (value: string) => void;
+  supplementalResults?: SearchResult[];
+  filterByType?: boolean;
 };
 
 const RESULTS_PER_PAGE = 8;
 const QUICK_SEARCHES = ['PAV', 'RASS', 'Curativos'];
 
-export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
+export default function HomeSearch({ query, onQueryChange, supplementalResults = [], filterByType = false }: HomeSearchProps) {
   const id = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsHeadingRef = useRef<HTMLHeadingElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
   const firstNewResultRef = useRef<number | null>(null);
   const [pagination, setPagination] = useState({ query, limit: RESULTS_PER_PAGE });
+  const [kind, setKind] = useState('');
   const hasQuery = query.trim().length > 0;
-  const results = hasQuery ? searchContent(query) : [];
+  const matches = hasQuery ? [...searchContent(query), ...supplementalResults] : [];
+  const kinds = [...new Set(matches.map(result => result.kind))].sort((a,b) => a.localeCompare(b, 'pt-BR'));
+  const currentKind = filterByType && kinds.some(value => value === kind) ? kind : '';
+  const results = currentKind ? matches.filter(item => item.kind === currentKind) : matches;
   const limit = pagination.query === query ? pagination.limit : RESULTS_PER_PAGE;
   const visibleResults = results.slice(0, limit);
   useEffect(() => {
@@ -103,6 +109,14 @@ export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
           </button>
         </div>
       </form>
+
+      {filterByType && kinds.length > 0 && <label className="v2-search-filter">
+        Categoria dos resultados
+        <select value={currentKind} onChange={event => { setKind(event.target.value); setPagination({ query, limit: RESULTS_PER_PAGE }); }}>
+          <option value="">Todas as categorias</option>
+          {kinds.map(value => <option key={value}>{value}</option>)}
+        </select>
+      </label>}
 
       <div className="home-search-shortcuts" aria-label="Atalhos de pesquisa">
         <span>Busca rápida:</span>

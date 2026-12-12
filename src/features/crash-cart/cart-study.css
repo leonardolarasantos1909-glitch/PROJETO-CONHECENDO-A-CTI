@@ -69,8 +69,8 @@
   text-underline-offset: 2px;
 }
 
-@media (prefers-color-scheme: dark) {
-  .cart-study {
+@media screen {
+  :root[data-theme="dark"] .cart-study {
     --study-surface: #241b1f;
     --study-tint: #38272e;
     --study-border: #69505b;

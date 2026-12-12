@@ -68,6 +68,10 @@ self.addEventListener('activate', event => {
   )).then(() => self.clients.claim()));
 });
 
+self.addEventListener('message', event => {
+  if (event.data?.type === 'ACTIVATE_CTI_UPDATE') event.waitUntil(self.skipWaiting());
+});
+
 function completePdf(response) {
   return response && response.status === 200 && !response.headers.has('content-range')
     && response.headers.get('content-type')?.split(';')[0].trim().toLowerCase() === 'application/pdf';
@@ -139,6 +143,8 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  if (request.headers.has('authorization') || url.searchParams.has('cti-auth')
+    || /^\\/(?:api|auth|rest|storage|functions)(?:\\/|$)/i.test(url.pathname)) return;
   if (APOSTILAS.has(url.pathname)) {
     const background = [];
     const response = apostilaResponse(request, url.pathname, background).catch(() => new Response(
@@ -163,9 +169,10 @@ self.addEventListener('fetch', event => {
 export async function buildServiceWorker() {
   const assets = [...await listFiles('/assets/'), ...await listFiles('/pdfjs/')];
   const materials = (await readdir('dist/materiais')).filter(name => name.endsWith('.pdf')).sort().map(name => `/materiais/${name}`);
+  const cartMaterials = await listFiles('/materiais/carrinho/');
   const book = (await readdir('dist/caderno')).filter(name => name.endsWith('.webp') || name === 'paginas.json').sort().map(name => `/caderno/${name}`);
   const apostilas = await readApostilas();
-  const files = ['/', '/index.html', '/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.webmanifest', ...assets, ...materials, ...book, ...apostilas.manifest];
+  const files = ['/', '/index.html', '/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.webmanifest', ...assets, ...materials, ...cartMaterials, ...book, ...apostilas.manifest];
   const hash = createHash('sha256');
   // Changes to a PDF also invalidate its on-demand cache, without precaching it.
   for (const file of [...files.filter(href => href !== '/'), ...apostilas.hrefs].sort()) {

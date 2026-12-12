@@ -381,8 +381,8 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  .assessment-hub {
+@media screen {
+  :root[data-theme="dark"] .assessment-hub {
     --assessment-ink: #f2e7ec;
     --assessment-surface: #241c20;
     --assessment-tint: #35232c;
@@ -395,12 +395,12 @@
     border-radius: 12px;
     background: #1c1519;
   }
-  .assessment-hub .scales-guide {
+  :root[data-theme="dark"] .assessment-hub .scales-guide {
     --scale-paper: var(--assessment-surface);
     --scale-accent: var(--assessment-accent);
     color: var(--assessment-ink);
   }
-  .assessment-hub
+  :root[data-theme="dark"] .assessment-hub
     .scales-guide
     :is(
       .scales-card,
@@ -417,7 +417,7 @@
     background: var(--assessment-surface);
     color: var(--assessment-ink);
   }
-  .assessment-hub
+  :root[data-theme="dark"] .assessment-hub
     .scales-guide
     :is(
       .scales-criteria-method,
@@ -430,7 +430,7 @@
     background: var(--assessment-tint);
     color: var(--assessment-accent);
   }
-  .assessment-hub
+  :root[data-theme="dark"] .assessment-hub
     .scales-guide
     :is(
       h2,
