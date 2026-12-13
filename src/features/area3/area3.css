@@ -19,6 +19,84 @@
   margin-block: 8px;
 }
 
+.area3-guide .specialty-dashboard-card {
+  padding: 14px;
+  border-color: var(--v2-border);
+  border-radius: var(--v2-radius-sm);
+  background: var(--v2-surface);
+  box-shadow: var(--v2-shadow);
+}
+
+.area3-guide .specialty-dashboard-card > svg {
+  background: var(--v2-accent-soft);
+  color: var(--v2-accent);
+}
+
+.area3-guide .specialty-dashboard-card > strong {
+  color: var(--v2-ink);
+}
+
+.area3-guide .specialty-dashboard-card > span {
+  color: var(--v2-muted);
+}
+
+.area3-guide .specialty-dashboard-card:hover {
+  border-color: var(--v2-focus);
+}
+
+.area3-related {
+  display: grid;
+  gap: 10px;
+}
+
+.area3-related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 10px;
+}
+
+.area3-related-card {
+  min-width: 0;
+  padding: 12px 14px 7px;
+  border: 1px solid var(--v2-border);
+  border-radius: var(--v2-radius-sm);
+  background: var(--v2-surface);
+  color: var(--v2-ink);
+}
+
+.area3-related-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-block: 3px 10px;
+}
+
+.area3-related-card ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.area3-related-card li {
+  border-top: 1px solid var(--v2-border);
+}
+
+.area3-related-card a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  min-height: 44px;
+  padding-block: 6px;
+  color: var(--v2-ink);
+  font-size: .875rem;
+}
+
+.area3-related-card svg {
+  flex-shrink: 0;
+  color: var(--v2-accent);
+}
+
 .area3-calculation {
   display: grid;
   justify-items: start;

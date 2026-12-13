@@ -4,7 +4,6 @@ import InstallHint from "./InstallHint";
 import { createRoot } from "react-dom/client";
 import {
   HeartPulse,
-  HeartHandshake,
   Brain,
   House,
   BookOpen,
@@ -71,7 +70,11 @@ import {
 import "./style.css";
 import "./connect.css";
 import { V2Home } from "./features/v2/V2Home";
-import { V2Navigation } from "./features/v2/V2Navigation";
+import {
+  FloatingCalculator,
+  V2Navigation,
+} from "./features/v2/V2Navigation";
+import { AppHeader, LoadingSkeleton } from "./features/v2/AppHeader";
 import { V2ThemeProvider, useV2Theme } from "./features/v2/theme";
 import { V2AccountProvider } from "./features/v2/account";
 import {
@@ -81,6 +84,11 @@ import {
 } from "./features/v2/study";
 import { PwaStatus } from "./features/v2/PwaStatus";
 import "./features/v2/app-shell.css";
+const V2ClinicalLibrary = lazy(() =>
+  import("./features/v2/V2ClinicalLibrary").then((m) => ({
+    default: m.V2ClinicalLibrary,
+  })),
+);
 const V2Studies = lazy(() =>
   import("./features/v2/V2Studies").then((m) => ({ default: m.V2Studies })),
 );
@@ -155,6 +163,11 @@ function readVisited(): string[] {
     return [];
   }
 }
+function ClinicalSearch({ initialQuery = "" }: { initialQuery?: string }) {
+  const [query, setQuery] = useState(initialQuery);
+  return <V2Search query={query} onQueryChange={setQuery} />;
+}
+
 function App() {
   const study = useV2Study();
   const { theme, setTheme } = useV2Theme();
@@ -229,16 +242,6 @@ function App() {
     );
   }, [routePath]);
   useEffect(() => {
-    if (route !== "biblioteca" || !target) return;
-    const card = document.getElementById(`material-${target}`);
-    if (!card) return;
-    const frame = requestAnimationFrame(() => {
-      card.scrollIntoView({ block: "start", behavior: "auto" });
-      card.focus({ preventScroll: true });
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [routePath]);
-  useEffect(() => {
     document
       .querySelector<HTMLDetailsElement>(".top-menu")
       ?.removeAttribute("open");
@@ -268,6 +271,7 @@ function App() {
       perfil: "Perfil",
       pesquisa: "Pesquisa global",
       calculadora: "Calculadora de enfermagem",
+      biblioteca: "Biblioteca clínica",
     },
   );
   const scaleFavorite = (id: string) => {
@@ -307,151 +311,10 @@ function App() {
       >
         Pular para o conteúdo
       </a>
-      <aside className="sidebar">
-        <a className="brand" href="#inicio">
-          <span className="brand-symbol">
-            <img src="/icon.svg" alt="" width="43" height="43" />
-          </span>
-          <span>
-            CTI
-            <span className="brand-line">
-              Conecta<span className="brand-dot">.</span>
-            </span>
-          </span>
-        </a>
-        <div className="sidebar-caption">APRENDER, ACOLHER E CUIDAR</div>
-        <nav aria-label="Navegação de módulos">
-          <a className={route === "inicio" ? "active" : ""} href="#inicio">
-            <House size={19} />
-            Visão geral
-          </a>
-          <a
-            className={
-              module && route !== "biblioteca" && route !== "escalas"
-                ? "active"
-                : ""
-            }
-            href="#modulos"
-          >
-            <BookOpen size={19} />
-            Módulos de aprendizado
-            <span className="nav-count">{modules.length}</span>
-          </a>
-          <a href="#estudos">
-            <BookOpen size={19} /> Central de estudos
-          </a>
-          <a className={route === "escalas" ? "active" : ""} href="#escalas">
-            <Activity size={19} />
-            Escalas clínicas
-          </a>
-          <a
-            className={
-              route === "biblioteca" || route === "caderno" || route === "pdf"
-                ? "active"
-                : ""
-            }
-            href="#biblioteca"
-          >
-            <Library size={19} />
-            Biblioteca científica
-          </a>
-          <a className={route === "projeto" ? "active" : ""} href="#projeto">
-            <Info size={19} />
-            Sobre o projeto
-          </a>
-          <a
-            className={route === pathologyDictionaryRoute ? "active" : ""}
-            href={pathologyDictionaryHref}
-          >
-            <Stethoscope size={19} />
-            {pathologyDictionaryTitle}
-          </a>
-          <a href="#diluicao">
-            <Syringe size={19} />
-            Diluição
-          </a>
-          <a href="#integracao">
-            <ClipboardCheck size={19} />
-            Integração
-          </a>
-          <a href="#cti-virtual">
-            <Monitor size={19} />
-            CTI virtual
-          </a>
-          <a className={isRcpRoute ? "active" : ""} href="#rcp">
-            <HeartPulse size={19} />
-            Registro de RCP
-          </a>
-          <div className="tools-caption">FERRAMENTAS DE ESTUDO</div>
-          <a
-            className={route === "primeiro-dia" ? "active" : ""}
-            href="#primeiro-dia"
-          >
-            <ClipboardCheck size={19} />
-            Meu primeiro dia
-          </a>
-          <a
-            className={route === "glossario" ? "active" : ""}
-            href="#glossario"
-          >
-            <Languages size={19} />
-            Siglário
-          </a>
-          <a
-            className={route === "favoritos" ? "active" : ""}
-            href="#favoritos"
-          >
-            <Bookmark size={19} />
-            Meus favoritos
-          </a>
-        </nav>
-        <div className="sidebar-bottom">
-          <div className="student-icon">
-            <GraduationCap />
-          </div>
-          <strong>Aprender para cuidar melhor.</strong>
-          <p>Um passo de cada vez, com conhecimento e segurança.</p>
-          <span className="pilot-dot" /> Projeto-piloto educativo
-        </div>
-        <div className="sidebar-footer">PBL · ENFERMAGEM INTENSIVA</div>
-      </aside>
       <div
         className={`page v2-page${isLiveRcp ? " rcp-shell" : ""}${route === "inicio" ? " v2-home-page" : ""}`}
       >
-        <header className="topbar">
-          <a href="#inicio" className="compact-brand">
-            CTI Conecta
-          </a>
-          <div>
-            <details className="top-menu">
-              <summary>Menu</summary>
-              <nav>
-                <a href="#modulos">Módulos</a>
-                <a href="#estudos">Estudos</a>
-                <a href="#escalas">Escalas clínicas</a>
-                <a href="#diluicao">Diluição</a>
-                <a href="#projeto">Sobre o projeto</a>
-                <a href={pathologyDictionaryHref}>{pathologyDictionaryTitle}</a>
-                <a href="#biblioteca">Biblioteca</a>
-                <a href="#glossario">Siglário</a>
-                <a href="#primeiro-dia">Primeiro dia</a>
-                <a href="#integracao">Integração</a>
-                <a href="#cti-virtual">CTI virtual</a>
-                <a href="#favoritos">Favoritos</a>
-                <a href="#rcp">Registro de RCP</a>
-              </nav>
-            </details>
-            <button className="secondary" onClick={() => setCalculator("math")}>
-              Calculadora
-            </button>
-            <span className="badge">
-              <span /> Protótipo educativo
-            </span>
-            <span className="avatar">
-              <Stethoscope size={19} />
-            </span>
-          </div>
-        </header>
+        {route !== "inicio" && !isLiveRcp && <AppHeader />}
         <main
           id="conteudo-principal"
           tabIndex={-1}
@@ -485,50 +348,18 @@ function App() {
             </div>
           )}
           <PwaStatus available={!isLiveRcp} />
-          <Suspense
-            fallback={
-              <div className="v2-loading" role="status">
-                Carregando conteúdo…
-              </div>
-            }
-          >
-            {route === "inicio" || route === "modulos" ? (
+          <Suspense fallback={<LoadingSkeleton />}>
+            {route === "inicio" ? (
+              <V2Home onCalculator={setCalculator} />
+            ) : route === "modulos" ? (
               <>
-                {route === "inicio" && !query.trim() && (
-                  <V2Home onCalculator={setCalculator} />
-                )}
                 <HomeSearch query={query} onQueryChange={setQuery} />
                 {!query.trim() && (
                   <>
-                    {route === "inicio" && (
-                      <a
-                        className="materials-shortcut home-visitor-folder"
-                        href={`#pdf/${visitorFolder.id}`}
-                      >
-                        <span className="pdf-icon" aria-hidden="true">
-                          <HeartHandshake size={23} />
-                        </span>
-                        <span>
-                          <strong>{visitorFolder.title}</strong>
-                          <span>
-                            Folder para familiares e visitantes do CTI
-                          </span>
-                        </span>
-                        <ArrowRight size={20} aria-hidden="true" />
-                      </a>
-                    )}
-                    {route === "modulos" && (
-                      <section className="connect-intro">
-                        <h1 ref={title} tabIndex={-1}>
-                          CTI Conecta
-                        </h1>
-                        <p>Conectando conhecimento ao cuidado intensivo.</p>
-                        <span>
-                          Aprender, acolher e cuidar. Para estagiários e novos
-                          colaboradores.
-                        </span>
-                      </section>
-                    )}
+                    <section className="connect-intro">
+                      <h1 ref={title} tabIndex={-1}>CTI Conecta</h1>
+                      <p>Conectando conhecimento ao cuidado intensivo.</p>
+                    </section>
                     <section
                       className="connect-shortcuts"
                       aria-label="Consulta rápida"
@@ -573,17 +404,11 @@ function App() {
                         </div>
                       </div>
                       <div className="module-grid">
-                        {(route === "inicio"
-                          ? [
-                              ...modules.filter(({ id }) =>
-                                specialties.includes(id),
-                              ),
-                              ...modules.filter(
-                                ({ id }) => !specialties.includes(id),
-                              ),
-                            ]
-                          : modules
-                        ).map((m) => {
+                        {[...modules]
+                          .sort((a, b) =>
+                            Number(specialties.includes(b.id)) -
+                            Number(specialties.includes(a.id)),
+                          ).map((m) => {
                           const index = modules.indexOf(m),
                             Icon = icons[index];
                           return (
@@ -660,7 +485,7 @@ function App() {
                 onClearLocal={resetLearning}
               />
             ) : route === "pesquisa" ? (
-              <V2Search query={query} onQueryChange={setQuery} />
+              <ClinicalSearch key={routePath} initialQuery={initialQuery} />
             ) : route === "calculadora" ? (
               <section className="panel v2-tool-launch">
                 <h1 className="page-title" ref={title} tabIndex={-1}>
@@ -719,6 +544,49 @@ function App() {
                   <Resuscitation />
                 )}
               </Suspense>
+            ) : route === "biblioteca" ? (
+              <V2ClinicalLibrary materialId={target}>
+                <PdfMaterials />
+                <ApostilaMaterials />
+                <h2 className="sources-heading">Fontes de consulta</h2>
+                <p className="library-intro">
+                  Portais de consulta para aprofundamento. Os links não
+                  significam validação deste protótipo. Cada conteúdo
+                  precisa de revisão técnica e bibliográfica antes do uso no
+                  estágio.
+                </p>
+                <div className="topic-grid">
+                  {sources.map((s) => (
+                    <a
+                      key={s.url}
+                      className="topic-card source"
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <Library />
+                      <h2>{s.title}</h2>
+                      <p>{s.description}</p>
+                      <span>
+                        Consultar fonte oficial <ArrowUpRight size={16} />
+                      </span>
+                    </a>
+                  ))}
+                </div>
+                <div className="panel">
+                  <h2>Controle de revisão</h2>
+                  <p>
+                    Todos os módulos: revisão técnica e validação de
+                    referências pendentes. Data da revisão clínica: não
+                    realizada. Responsável técnico: a definir.
+                  </p>
+                  <p>
+                    Os módulos trazem introduções educativas. A calculadora
+                    auxilia operações e não valida condutas. Os cadernos
+                    anexados incluem quadros de escalas e suas referências.
+                  </p>
+                </div>
+              </V2ClinicalLibrary>
             ) : module ? (
               <>
                 <a className="back" href="#modulos">
@@ -818,49 +686,6 @@ function App() {
                     <CaseStudies initialCase={target} />
                     <h2 className="scales-extra-heading">Quiz de revisão</h2>
                     <Quiz />
-                  </>
-                ) : route === "biblioteca" ? (
-                  <>
-                    <PdfMaterials />
-                    <ApostilaMaterials />
-                    <h2 className="sources-heading">Fontes de consulta</h2>
-                    <p className="library-intro">
-                      Portais de consulta para aprofundamento. Os links não
-                      significam validação deste protótipo. Cada conteúdo
-                      precisa de revisão técnica e bibliográfica antes do uso no
-                      estágio.
-                    </p>
-                    <div className="topic-grid">
-                      {sources.map((s) => (
-                        <a
-                          key={s.url}
-                          className="topic-card source"
-                          href={s.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <Library />
-                          <h2>{s.title}</h2>
-                          <p>{s.description}</p>
-                          <span>
-                            Consultar fonte oficial <ArrowUpRight size={16} />
-                          </span>
-                        </a>
-                      ))}
-                    </div>
-                    <div className="panel">
-                      <h2>Controle de revisão</h2>
-                      <p>
-                        Todos os módulos: revisão técnica e validação de
-                        referências pendentes. Data da revisão clínica: não
-                        realizada. Responsável técnico: a definir.
-                      </p>
-                      <p>
-                        Os módulos trazem introduções educativas. A calculadora
-                        auxilia operações e não valida condutas. Os cadernos
-                        anexados incluem quadros de escalas e suas referências.
-                      </p>
-                    </div>
                   </>
                 ) : (
                   <>
@@ -1108,6 +933,9 @@ function App() {
         </main>
       </div>
       <V2Navigation route={route} />
+      {!isLiveRcp && !calculator && !detail && route !== "pdf" && route !== "caderno" && (
+        <FloatingCalculator onOpen={() => setCalculator("math")} />
+      )}
       <InstallHint />
       {calculator && (
         <Suspense fallback={<p role="status">Abrindo calculadora…</p>}>
@@ -1321,13 +1149,7 @@ createRoot(document.getElementById("root")!).render(
         <V2StudyProvider>
           <V2ThemeProvider>
             <FavoritesProvider>
-              <Suspense
-                fallback={
-                  <div className="v2-loading" role="status">
-                    Carregando CTI Conecta…
-                  </div>
-                }
-              >
+              <Suspense fallback={<LoadingSkeleton label="Carregando CTI Conecta…" />}>
                 <App />
               </Suspense>
             </FavoritesProvider>

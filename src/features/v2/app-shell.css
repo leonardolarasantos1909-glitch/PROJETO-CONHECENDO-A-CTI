@@ -27,41 +27,66 @@ body {
 
 .v2-page {
   min-height: 100dvh;
+  margin-inline-start: 0;
   color: var(--v2-ink, #17191d);
   background: var(--v2-bg, #f5f6f8);
 }
 
 .v2-page > main {
+  width: 100%;
   padding-bottom: max(8rem, var(--v2-dock-space, 8rem));
 }
 
-.v2-home-page {
-  margin-inline-start: 0;
-}
 .v2-home-page > main {
-  max-width: 1120px;
+  max-width: 1190px;
   padding-top: 0;
 }
-.v2-home-page > .topbar,
-.v2-home-page .breadcrumb,
-body:has(.v2-home-page) .sidebar {
+
+.v2-home-page .breadcrumb {
   display: none;
 }
 
-.v2-page .topbar,
-body .sidebar {
-  background: var(--v2-surface, white);
-  border-color: var(--v2-border, #eadce0);
+.v2-page .cti-app-topbar {
+  position: relative;
+  display: block;
+  height: auto;
+  min-height: 0;
+  padding: env(safe-area-inset-top, 0px) max(14px, env(safe-area-inset-right, 0px)) 0 max(14px, env(safe-area-inset-left, 0px));
+  background: var(--v2-surface);
+  border: 0;
+  border-bottom: 1px solid var(--v2-border);
 }
 
-.v2-page .topbar {
-  min-height: 58px;
-  border-top: 3px solid #b63346;
+.cti-app-header {
+  max-width: 1094px;
+  min-height: 62px;
+  margin: 0 auto;
 }
-.v2-page .topbar nav {
+
+.cti-app-header .cti-home-brand img { width: 36px; height: 36px; border-radius: 10px; }
+.cti-app-menu summary {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  list-style: none;
+  color: var(--v2-ink);
+  border-radius: 50%;
+}
+.cti-app-menu summary::-webkit-details-marker { display: none; }
+.cti-app-menu[open] summary, .cti-app-menu summary:hover { background: var(--v2-elevated); }
+.cti-app-menu nav {
+  top: 48px;
+  width: min(79vw, 265px);
+  padding: 6px;
   border-radius: 16px;
-  box-shadow: var(--v2-shadow, 0 6px 20px #2b142216);
+  color: var(--v2-ink);
+  background: var(--v2-surface);
+  border-color: var(--v2-border);
+  box-shadow: var(--v2-shadow);
 }
+.cti-app-menu nav a { min-height: 44px; padding: 10px; border-radius: 8px; font-size: .87rem; }
+.cti-app-menu nav a:hover { background: var(--v2-elevated); color: var(--v2-accent); }
 
 .v2-page
   :is(
@@ -120,6 +145,13 @@ body dialog:not([class*="poster"]):not(.cart-checklist-report) {
   padding-block-end: 16px;
 }
 
+body .install-hint {
+  bottom: max(150px, var(--v2-dock-space));
+  max-width: min(330px, calc(100% - 30px));
+  color: var(--v2-ink);
+  background: var(--v2-surface);
+}
+
 .v2-update {
   display: flex;
   flex-wrap: wrap;
@@ -176,30 +208,6 @@ body dialog:not([class*="poster"]):not(.cart-checklist-report) {
   display: grid;
   justify-items: start;
   gap: 14px;
-}
-
-.v2-emergency-heading {
-  display: grid;
-  padding: clamp(17px, 5vw, 32px);
-  gap: 7px;
-  border-radius: 18px;
-  color: #fff;
-  background: linear-gradient(135deg, #b63346, #680c23);
-}
-.v2-emergency-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
-  gap: 10px;
-  margin-top: 12px;
-}
-.v2-emergency-grid a.panel {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin: 0;
-  padding: 15px;
-  min-height: 56px;
 }
 
 :root[data-theme="dark"] .v2-page,
@@ -362,9 +370,6 @@ body dialog:not([class*="poster"]):not(.cart-checklist-report) {
   .v2-page > .rcp-main {
     padding-inline: 0;
   }
-  .v2-page > .topbar {
-    padding-block-start: env(safe-area-inset-top, 0px);
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .v2-loading::after {
@@ -372,7 +377,6 @@ body dialog:not([class*="poster"]):not(.cart-checklist-report) {
   }
 }
 @media print {
-  [data-v2-navigation],
   .v2-skip {
     display: none !important;
   }

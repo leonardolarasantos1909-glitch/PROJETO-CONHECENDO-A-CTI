@@ -3,6 +3,7 @@ import { favoriteCatalog, findFavorites, topicFavoriteId, topicHref, topicSlug, 
 import { modules } from './content';
 import { glossaryTerms } from './starter-data';
 import { studySectionEntries } from './features/v2/study-catalog-index';
+import { searchIndex } from './search';
 
 describe('Favoritos e atalhos de conteúdo', () => {
   it('abre a aba exata de uma escala e o tópico exato de um módulo', () => {
@@ -17,6 +18,10 @@ describe('Favoritos e atalhos de conteúdo', () => {
       expect(item.title).toBeTruthy();
       if (item.id.startsWith('section.')) {
         expect(studySectionEntries.find(section => section.id === item.id)?.href).toBe(item.href);
+        continue;
+      }
+      if (/^(material\.|acessos-vasculares\.|area-3\.|tool\.(clinica|diluicao|isolamento-contato)$)/.test(item.id)) {
+        expect(searchIndex.find(entry => entry.id === item.id)?.href).toBe(item.href);
         continue;
       }
       const [route, target] = item.href.slice(1).split('/');

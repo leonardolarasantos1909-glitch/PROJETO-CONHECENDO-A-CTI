@@ -17,9 +17,8 @@
   --v2-radius-sm: .875rem;
   --v2-shadow: 0 10px 26px #17191d0a;
   --v2-dock-shadow: 0 9px 26px #17191d1f, 0 2px 8px #17191d0f;
-  --v2-hero-gradient: radial-gradient(ellipse at 95% 5%, #f341665e, transparent 58%), linear-gradient(138deg, #b51635 0%, #850d25 61%, #630d20 100%);
   --v2-pcr-gradient: linear-gradient(146deg, #e51d40 6%, #b51635 63%, #850d25 100%);
-  --v2-dock-space: calc(7.5rem + env(safe-area-inset-bottom, 0px));
+  --v2-dock-space: calc(8.75rem + env(safe-area-inset-bottom, 0px));
   color-scheme: light;
   scroll-padding-bottom: var(--v2-dock-space);
 }

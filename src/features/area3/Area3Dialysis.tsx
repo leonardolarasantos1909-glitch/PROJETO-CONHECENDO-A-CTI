@@ -9,6 +9,7 @@ import {
   DialysisEquipment,
   DialysisMechanisms,
 } from "./DialysisFigures";
+import { associatedAccesses } from "./area3-index";
 import "./area3-dialysis.css";
 
 const route = "#area-3/terapias";
@@ -257,7 +258,12 @@ function SupportPage({ item }: { item: string }) {
       {item === "acessos" ? (
         <>
           <h3>Acessos vasculares</h3>
-          <a className="secondary" href="#acessos-vasculares/atlas">Consultar atlas de acessos</a>
+          <nav className="dialysis-actions" aria-label="Fichas do atlas de acessos">
+            <a className="secondary" href="#acessos-vasculares/atlas">Consultar atlas de acessos</a>
+            {associatedAccesses.map(([title, href]) => (
+              <a className="secondary" href={href} key={href}>{title}</a>
+            ))}
+          </nav>
           {dialysisAccesses.map(({ title, summary, care }) => (
             <details className="dialysis-disclosure" key={title}>
               <summary>{title}</summary>

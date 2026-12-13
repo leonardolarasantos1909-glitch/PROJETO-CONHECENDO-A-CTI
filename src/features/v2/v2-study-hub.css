@@ -1,0 +1,117 @@
+.v2-study-hub .v2-study-hero {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 10px 14px;
+  padding: clamp(14px, 3vw, 24px);
+  border-radius: var(--v2-radius);
+  background: var(--v2-surface);
+  border: 1px solid var(--v2-border);
+  box-shadow: var(--v2-shadow);
+}
+
+.v2-study-hero > a {
+  grid-column: 1 / -1;
+}
+
+.v2-study-hub-icon,
+.v2-study-module > span {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  background: var(--v2-accent-soft);
+  border-radius: 12px;
+  color: var(--v2-accent);
+}
+
+.v2-study-hub-icon {
+  width: 48px;
+  height: 48px;
+}
+
+.v2-study-activity,
+.v2-study-module-grid {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.v2-study-module-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.v2-study-activity .v2-study-overview {
+  border-color: transparent;
+  background: var(--v2-brand-deep);
+  color: var(--v2-on-brand);
+}
+
+.v2-study-activity .v2-study-overview h2,
+.v2-study-overview a {
+  color: var(--v2-on-brand);
+}
+
+.v2-study .v2-study-overview progress {
+  accent-color: white;
+}
+
+.v2-study-activity a {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  min-height: 34px;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.v2-study-continue a {
+  color: var(--v2-accent);
+}
+
+.v2-study-module {
+  grid-template-columns: 32px minmax(0, 1fr) 16px;
+  gap: 7px;
+  align-items: center;
+  color: var(--v2-ink);
+  text-decoration: none;
+}
+
+.v2-study-module:hover {
+  border-color: var(--v2-accent);
+}
+
+.v2-study-module > span {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+}
+
+.v2-study-module > svg {
+  color: var(--v2-accent);
+}
+
+.v2-study-module :is(progress, small) {
+  grid-column: 1 / -1;
+}
+
+.v2-study-module strong {
+  font-size: .89rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 650px) {
+  .v2-study-hub .v2-study-hero {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+  }
+
+  .v2-study-hero > a {
+    grid-column: auto;
+  }
+
+  .v2-study-activity {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v2-study-module-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
