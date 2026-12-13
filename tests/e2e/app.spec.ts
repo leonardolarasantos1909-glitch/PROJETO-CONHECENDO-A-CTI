@@ -55,12 +55,12 @@ test("Dicionário de Patologias preserva busca, categorias e rotas", async ({
   const title = "Dicionário de Patologias";
   await page.goto("/");
   const shortcut = page
-    .getByRole("region", { name: "Consulta rápida" })
-    .getByRole("link", { name: new RegExp(title) });
+    .getByRole("region", { name: "Acessos rápidos" })
+    .getByRole("link", { name: new RegExp(title, "i") });
   await expect(shortcut).toHaveAttribute("href", "#clinica");
-  await page
-    .getByRole("searchbox", { name: "Pesquisar pelo nome ou assunto" })
-    .fill("doencas");
+  const search = page.getByRole("searchbox", { name: "Pesquisar no app" });
+  await search.fill("doencas");
+  await search.press("Enter");
   const main = page.getByRole("main");
   await main.getByRole("link", { name: new RegExp(title) }).click();
   await expect(page).toHaveURL(/#clinica$/);
@@ -87,8 +87,9 @@ test("CTI Cardio navega pelas 18 categorias e integra o catálogo existente", as
 }) => {
   await page.goto("/");
   await page
+    .getByRole("region", { name: "Conteúdos em destaque" })
     .getByRole("link", {
-      name: /CTI Cardio.*Assistência de Enfermagem Cardiovascular/,
+      name: /CTI Cardio/,
     })
     .click();
   await expect(
@@ -290,8 +291,9 @@ test("CTI Neuro navega pelas 12 categorias e integra fontes e Diluição", async
 }) => {
   await page.goto("/");
   await page
+    .getByRole("region", { name: "Conteúdos em destaque" })
     .getByRole("link", {
-      name: /CTI Neuro.*Assistência de Enfermagem Neurointensiva/,
+      name: /CTI Neuro/,
     })
     .click();
   await expect(
@@ -557,7 +559,7 @@ test("favoritos, checklists, busca e armazenamento bloqueado", async ({
   await first.check();
   await page.reload();
   await expect(first).toBeChecked();
-  await page.goto("/");
+  await page.goto("/#modulos");
   await page
     .getByRole("button", { name: /Adicionar aos favoritos:/ })
     .first()
@@ -574,7 +576,9 @@ test("favoritos, checklists, busca e armazenamento bloqueado", async ({
     page.getByRole("heading", { name: "Meus favoritos", exact: true }),
   ).toBeVisible();
   await page.goto("/");
-  await page.getByRole("searchbox").first().fill("RASS");
+  const search = page.getByRole("searchbox", { name: "Pesquisar no app" });
+  await search.fill("RASS");
+  await search.press("Enter");
   await expect(page.getByText(/resultado.*encontrado/).first()).toBeVisible();
   await page.addInitScript(() => {
     Object.defineProperty(window, "localStorage", {
@@ -664,7 +668,7 @@ test("folder para visitantes no Início, na Biblioteca e em Acolhimento", async 
   await page.goto("/");
   await page
     .getByRole("link", {
-      name: /Acolher também é cuidar.*Folder para familiares/,
+      name: /Acolher também é cuidar.*Folder para visitantes/,
     })
     .click();
   await expect(
@@ -705,7 +709,7 @@ test("folder para visitantes no Início, na Biblioteca e em Acolhimento", async 
 });
 test("PDF real, navegação, zoom e download", async ({ page }) => {
   await page.goto("/#biblioteca");
-  const link = page.locator('a[href^="#pdf/"]').first();
+  const link = page.getByRole("link", { name: "Ler PDF do caderno", exact: true });
   const href = await link.getAttribute("href");
   expect(href).toBeTruthy();
   await link.click();

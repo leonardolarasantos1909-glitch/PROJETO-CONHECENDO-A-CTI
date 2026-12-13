@@ -2,7 +2,7 @@
 
 Conectando conhecimento ao cuidado intensivo. **Aprender, acolher e cuidar.**
 
-O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-v2` contém a versão de homologação. A versão anterior continua na `main` até a aprovação da publicação. Consulte a [auditoria e o guia da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
+O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-interface` contém a reformulação visual para homologação. A versão anterior continua na `main` até a aprovação da publicação. Consulte o [guia da reformulação](docs/CTI-CONECTA-INTERFACE.md), a [auditoria da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
 
 ```sh
 npm ci
