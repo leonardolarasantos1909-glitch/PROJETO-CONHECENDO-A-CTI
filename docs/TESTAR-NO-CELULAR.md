@@ -4,7 +4,7 @@ O aplicativo abre pelo navegador, sem login. Não é necessário instalar Node.j
 
 ## 1. Abrir pelo link ou QR Code
 
-Abra https://proud-math-302f.conhecendoacti.workers.dev/ no **Safari do iPhone** ou no **Chrome do Android**. Também é possível apontar a câmera para o QR Code do projeto e tocar no endereço exibido.
+Abra o endereço oficial no **Safari do iPhone** ou no **Chrome do Android**. O QR Code mostrado no próprio aplicativo aponta para a página inicial do endereço aberto. [CTI Conecta](https://app.cticonecta.workers.dev/)
 
 Se o link recebido pelo WhatsApp abrir dentro dele, use o menu e escolha **Abrir no navegador**. Se essa opção não aparecer, copie o link e cole na barra de endereço do Safari ou Chrome. Isso ajuda a encontrar os controles de download e de adicionar à tela inicial.
 
