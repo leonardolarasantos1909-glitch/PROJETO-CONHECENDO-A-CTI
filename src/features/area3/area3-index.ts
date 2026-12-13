@@ -1,5 +1,12 @@
 import { area3AtlasEntries } from "./area3-atlas-index";
 
+export const associatedAccesses = [
+  ["Cateter Shilley", "#acessos-vasculares/atlas/shilley"],
+  ["PowerPICC®", "#acessos-vasculares/atlas/powerpicc"],
+  ["CVC de duplo lúmen", "#acessos-vasculares/atlas/cvc-duplo"],
+  ["PAI radial", "#acessos-vasculares/atlas/pai-radial"],
+] as const;
+
 export const area3Sections = [
   {
     id: "nefrologia",
@@ -89,7 +96,7 @@ const dialysis: Item[] = [
   [
     "acessos",
     "Acessos vasculares para diálise",
-    "CDL cateter duplo lúmen Shaldon Permcath fístula arteriovenosa FAV enxerto",
+    "CDL cateter duplo lúmen Shilley Shaldon Permcath fístula arteriovenosa FAV enxerto",
   ],
   [
     "anticoagulacao",

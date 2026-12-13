@@ -349,3 +349,9 @@
     padding: 16px;
   }
 }
+.home-search-category {
+  padding: 7px 1px 1px;
+  color: var(--v2-accent, #a51332);
+  font-weight: 700;
+  font-size: .9rem;
+}

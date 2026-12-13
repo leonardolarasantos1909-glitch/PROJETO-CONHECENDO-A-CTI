@@ -2,8 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import {
   Activity,
   ArrowLeft,
+  ArrowUpRight,
+  BookOpen,
   ClipboardCheck,
   History,
+  Pill,
   Plus,
 } from "lucide-react";
 import { cartRoute, cartTitle } from "../crash-cart/cart-data";
@@ -24,6 +27,13 @@ import {
 import "./resuscitation.css";
 
 const historyKey = "cti-rcp-history-v1";
+const consultLinks = [
+  { title: "Estudar PCR e emergências", href: "#rcp/estudos", Icon: BookOpen },
+  { title: "Ritmos cardíacos e monitor simulado", href: "#cardio/arritmias", Icon: Activity },
+  { title: "Medicamentos para estudo de PCR", href: `${cartRoute}/medicamentos`, Icon: Pill },
+  { title: cartTitle, href: cartRoute, Icon: ClipboardCheck },
+  { title: "Checklist do carrinho", href: `${cartRoute}/checklist`, Icon: ClipboardCheck },
+];
 const medicines = [
   "Adrenalina",
   "Amiodarona",
@@ -515,6 +525,23 @@ export default function Resuscitation() {
         </section>
       )}
 
+      {(!started || ended) && (
+        <nav className="rcp-consult" aria-labelledby="rcp-consult-title">
+          <h2 id="rcp-consult-title">Consulta de PCR</h2>
+          <ul>
+            {consultLinks.map(({ title, href, Icon }) => (
+              <li key={href}>
+                <a href={href}>
+                  <span className="rcp-consult-icon"><Icon size={18} aria-hidden="true" /></span>
+                  <span>{title}</span>
+                  <ArrowUpRight size={14} aria-hidden="true" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+
       <section className="rcp-options">
         <h2 ref={information} tabIndex={-1}>
           Informações e opções
@@ -553,11 +580,6 @@ export default function Resuscitation() {
             >
               <History aria-hidden="true" /> Histórico ({history.length})
             </button>
-          )}
-          {(!started || ended) && (
-            <a className="rcp-tab" href={cartRoute}>
-              <ClipboardCheck aria-hidden="true" /> {cartTitle}
-            </a>
           )}
         </div>
         {!traveling && (

@@ -187,8 +187,8 @@
   padding-inline-start: 22px;
 }
 
-@media (prefers-color-scheme: dark) {
-  .cart-training {
+@media screen {
+  :root[data-theme="dark"] .cart-training {
     --cart-train-surface: #211b1d;
     --cart-train-soft: #302329;
     --cart-train-text: #f3e8eb;

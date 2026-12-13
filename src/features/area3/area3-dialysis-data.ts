@@ -197,7 +197,7 @@ export const dialysisAccesses = [
     care: "Observe integridade, curativo, fixação, sangramento e sinais de infecção. Evite uso ou manipulação para fins não autorizados.",
   },
   {
-    title: "Shaldon",
+    title: "Cateter Shilley",
     summary:
       "Nome utilizado para cateter de diálise temporário, em geral não tunelizado. Os modelos e as condições de uso variam e devem ser identificados pela documentação.",
     care: "Comunique dor, sangramento, saída do cateter, febre, secreção ou dificuldade de fluxo. Não manipule o dispositivo por iniciativa própria.",

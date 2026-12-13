@@ -5,6 +5,7 @@ public/pdfjs/
 __pycache__/
 *.pyc
 .env*
+!.env.example
 playwright-report/
 test-results/
 

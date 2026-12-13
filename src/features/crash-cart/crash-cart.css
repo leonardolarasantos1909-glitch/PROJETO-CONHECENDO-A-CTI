@@ -188,8 +188,8 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  .crash-cart {
+@media screen {
+  :root[data-theme="dark"] .crash-cart {
     --cart-ink: #f4e7ec;
     --cart-muted: #dec8d0;
     --cart-accent: #ffa8bc;
@@ -200,7 +200,7 @@
     background: #1c1418;
   }
 
-  .crash-cart :is(.secondary, input, select) {
+  :root[data-theme="dark"] .crash-cart :is(.secondary, input, select) {
     color: var(--cart-ink);
     background: var(--cart-surface);
     border-color: var(--cart-border);

@@ -9,6 +9,8 @@ import { caseStudies } from './cases';
 import { area3SearchEntries } from './features/area3/area3-index';
 import { cartItems, cartRoute } from './features/crash-cart/cart-data';
 import { supplementalScaleEntries } from './features/scale-assessment/assessment-index';
+import { vascularSearchEntries } from './features/vascular/vascular-search';
+import { studySectionEntries } from './features/v2/study-catalog-index';
 
 describe('Busca por nome e assunto', () => {
   it('prioriza o conteúdo específico para nomes, siglas e aliases', () => {
@@ -85,6 +87,9 @@ describe('Busca por nome e assunto', () => {
       else if (route === 'biblioteca') { if (target) expect(materialIds).toContain(target); }
       else if (route === 'quiz') { if (target) expect(caseStudies.some(studyCase => studyCase.id === target)).toBe(true); }
       else if (route === 'area-3' && target) expect(area3SearchEntries.some(entry => entry.href === item.href)).toBe(true);
+      else if (route === 'acessos-vasculares' && target) expect(vascularSearchEntries.some(entry => entry.href === item.href)).toBe(true);
+      else if (studySectionEntries.some(entry => entry.id === item.id)) expect(studySectionEntries.some(entry => entry.id === item.id && entry.href === item.href)).toBe(true);
+      else if (route === 'calculadora') expect(['pam','balance','urine','drip','microdrops','convert','infusion','math']).toContain(target);
       else if (route === 'rcp' && target) expect(item.href === cartRoute || cartItems.some(entry => `${cartRoute}/atlas/${entry.id}` === item.href)).toBe(true);
       else if (['caderno', 'primeiro-dia', 'favoritos', 'clinica', 'diluicao', 'integracao', 'rcp', 'cti-virtual', 'isolamento-contato'].includes(route)) expect(target).toBeUndefined();
       else {

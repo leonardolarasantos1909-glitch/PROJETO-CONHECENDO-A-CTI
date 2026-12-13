@@ -2,7 +2,7 @@
 
 Conectando conhecimento ao cuidado intensivo. **Aprender, acolher e cuidar.**
 
-A versão atual usa React, TypeScript, Vite, React Router e Cloudflare Workers. Consulte o [guia de desenvolvimento, funcionalidades e pendências](docs/CTI-CONECTA.md) e as [instruções de publicação automática com Workers Builds](docs/DEPLOY-CLOUDFLARE.md).
+O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-interface-revisao` reúne a reformulação visual, o ícone oficial e a configuração do Worker `app` para homologação. A produção depende da aprovação da versão. Consulte o [guia da reformulação](docs/CTI-CONECTA-INTERFACE.md), a [auditoria da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
 
 ```sh
 npm ci
@@ -10,10 +10,10 @@ npm run dev
 npm test
 npm run typecheck
 npm run build
-npm run deploy:check
+npm run deploy:preview -- --dry-run
 ```
 
-A tabela institucional de diluição e conteúdos da versão `d7a60e6` não acessível precisam ser fornecidos. O acervo disponível foi preservado e continua com revisão clínica pendente. Nenhuma publicação na nova conta está confirmada apenas pelo envio deste código.
+O modo visitante funciona sem configuração externa. Login, sincronização e arquivos pessoais dependem do projeto Supabase configurado com as variáveis de `.env.example`. O acervo educacional continua sujeito a revisão clínica e institucional.
 
 ---
 
@@ -25,7 +25,7 @@ Protótipo PWA educativo, em português, para acolhimento de estagiários de Té
 
 ## Acesso ao protótipo e QR Code
 
-O QR Code usa a página inicial do endereço em que o app está aberto. [Produção do CTI Conecta](https://projeto-cit-conecta.leonardolara-santos1909.workers.dev/)
+O QR Code usa a página inicial do endereço em que o app está aberto. [Produção do CTI Conecta](https://app.cticonecta.workers.dev/)
 
 - [QR Code em PNG](downloads/qr-conhecendo-a-cti.png).
 - [Cartaz A4 em PDF](downloads/cartaz-conhecendo-a-cti.pdf).
@@ -71,9 +71,9 @@ O servidor de desenvolvimento não registra service worker. Para testar a experi
 
 ## Atualização manual da publicação
 
-Para publicar pelo Cloudflare Workers Builds com `npx wrangler deploy`, use a configuração estática em `wrangler.jsonc` e siga [Deploy no Cloudflare Workers](docs/DEPLOY-CLOUDFLARE.md). Esse fluxo publica `dist/` e pode ser conectado à branch `main`; o fluxo manual por ZIP abaixo continua disponível.
+Para publicar pelo Cloudflare Workers Builds com `npm run deploy`, use a configuração estática em `wrangler.jsonc`. A integração publica `dist/` no Worker existente `app` a partir da branch de produção `main`, conforme a configuração do painel. [Deploy no Cloudflare Workers](docs/DEPLOY-CLOUDFLARE.md)
 
-Não há publicação automática configurada. O autor informou o endereço de teste na Cloudflare registrado acima. O responsável pode atualizar o mesmo projeto com o ZIP pronto; para gerar um pacote a partir do código, execute `npm ci` e `npm run build` e publique **somente os arquivos de `dist/`**, com `index.html` na raiz. Use HTTPS e cabeçalho `Cache-Control: no-cache` para `index.html`, `sw.js` e manifesto; os arquivos em `assets/` possuem hash e podem ter cache longo. Este protótipo usa caminhos absolutos e não está configurado para subdiretórios como GitHub Pages de projeto. Para isso, adapte conscientemente o `base`, manifesto e caminhos do service worker em uma tarefa de código.
+Para atualizar manualmente o mesmo Worker, gere o pacote com `npm ci` e `npm run build` e publique **somente os arquivos de `dist/`**, com `index.html` na raiz. Use HTTPS e cabeçalho `Cache-Control: no-cache` para `index.html`, `sw.js` e manifesto. Os arquivos em `assets/` possuem hash e podem ter cache longo. O aplicativo usa caminhos absolutos e é servido na raiz do domínio.
 
 Nenhuma credencial é necessária para rodar localmente. A atualização da hospedagem é feita na conta Cloudflare do responsável. O QR Code incluído aponta para o endereço de teste informado pelo autor e permanece válido enquanto esse endereço for mantido. Teste sua abertura em Android e iPhone; se trocar o domínio ou endereço, gere e confira outro QR.
 

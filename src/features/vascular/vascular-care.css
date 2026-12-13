@@ -1,0 +1,346 @@
+.vascular-care-panel {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  color: var(--vascular-ink, #302125);
+  overflow-wrap: anywhere;
+}
+
+.vascular-care-panel h2,
+.vascular-care-panel h3 {
+  line-height: 1.3;
+}
+
+.vascular-care-panel > p {
+  max-width: 75ch;
+  color: var(--vascular-muted, #63545a);
+}
+
+.vascular-care-return,
+.vascular-care-references a {
+  color: var(--vascular-accent, #9c2b43);
+  text-decoration: underline;
+  text-underline-offset: 0.17em;
+}
+
+.vascular-care-return {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+}
+
+.vascular-care-references,
+.vascular-complication-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vascular-care-references {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 16px;
+}
+
+.vascular-care-references a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.vascular-complication-filters,
+.vascular-complication-content,
+.vascular-complication-list,
+.vascular-care-topics {
+  display: grid;
+  gap: 10px;
+}
+
+.vascular-complication-filters {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+}
+
+.vascular-complication-filters label {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  min-width: 0;
+  font-weight: 600;
+}
+
+.vascular-complication-filters :is(input, select) {
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px;
+  border: 1px solid var(--vascular-border, #e1d3d8);
+  border-radius: 8px;
+  background: var(--vascular-surface, #fff);
+  color: var(--vascular-ink, #302125);
+}
+
+.vascular-complication-list,
+.vascular-care-topics {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  align-items: start;
+}
+
+.vascular-complication-list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: center;
+  gap: 4px 10px;
+  min-height: 74px;
+  padding: 10px 12px;
+  border: 1px solid var(--vascular-border, #e1d3d8);
+  border-radius: 9px;
+  background: var(--vascular-surface, #fff);
+}
+
+.vascular-complication-list strong {
+  color: var(--vascular-accent, #9c2b43);
+}
+
+.vascular-complication-list span {
+  grid-column: 1;
+  color: var(--vascular-muted, #63545a);
+  font-size: 0.875rem;
+}
+
+.vascular-complication-list svg {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: center;
+  color: var(--vascular-accent, #9c2b43);
+}
+
+.vascular-complication-list a:hover,
+.vascular-care-button:hover {
+  border-color: var(--vascular-accent, #9c2b43);
+}
+
+.vascular-complication-content {
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: 18px;
+}
+
+.vascular-complication-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.vascular-complication-figure figcaption {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  padding-block: 6px;
+  font-size: 0.9rem;
+  color: var(--vascular-muted, #63545a);
+}
+
+.vascular-complication-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 48vh;
+  --vc-bg: #fcf5f6;
+  --vc-tissue: #f7e3df;
+  --vc-skin: #986579;
+  --vc-vessel: #4a91b0;
+  --vc-flow: #315b6e;
+  --vc-vessel-fill: #c5e0ec;
+  --vc-catheter: #523663;
+  --vc-lesion: #be5675;
+  --vc-artery: #f4b5bd;
+  --vc-alert: #9f2848;
+}
+
+.vc-background {
+  fill: var(--vc-bg);
+}
+.vc-tissue {
+  fill: var(--vc-tissue);
+}
+.vc-skin-border {
+  fill: none;
+  stroke: var(--vc-skin);
+  stroke-width: 2;
+}
+.vc-vein-fill,
+.vc-arterial-fill {
+  stroke: var(--vc-vessel);
+  stroke-width: 3;
+}
+.vc-vein-fill,
+.vc-fluid {
+  fill: var(--vc-vessel-fill);
+}
+.vc-arterial-fill {
+  fill: var(--vc-artery);
+  stroke: var(--vc-alert);
+}
+.vc-vessel,
+.vc-vessel-other,
+.vc-vessel-flow {
+  fill: none;
+  stroke: var(--vc-vessel);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+.vc-vessel-other {
+  stroke: var(--vc-alert);
+}
+.vc-vessel-flow {
+  stroke: var(--vc-flow);
+  stroke-width: 2;
+}
+.vc-join {
+  stroke-width: 13;
+}
+.vc-device,
+.vc-device-faded {
+  fill: none;
+  stroke: var(--vc-catheter);
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+.vc-device-faded {
+  opacity: 0.48;
+  stroke-dasharray: 4 9;
+}
+.vc-warning-line {
+  fill: none;
+  stroke: var(--vc-alert);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.vc-fine {
+  stroke-width: 2.5;
+}
+.vc-warning-fill {
+  fill: var(--vc-alert);
+}
+.vc-lesion {
+  fill: var(--vc-lesion);
+  opacity: 0.67;
+}
+.vc-bubble {
+  fill: var(--vc-bg);
+  stroke: var(--vc-alert);
+  stroke-width: 2;
+}
+
+.vascular-care-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--vascular-border, #e1d3d8);
+  border-radius: 8px;
+  padding: 7px 10px;
+  color: var(--vascular-accent, #9c2b43);
+  background: var(--vascular-surface, #fff);
+}
+
+.vascular-complication-dialog {
+  color: var(--vascular-ink, #302125);
+  background: var(--vascular-surface, #fff);
+  border-color: var(--vascular-border, #e1d3d8);
+}
+
+.vascular-complication-dialog p {
+  color: var(--vascular-muted, #63545a);
+}
+
+.vascular-complication-dialog form {
+  display: flex;
+  justify-content: end;
+}
+
+.vascular-complication-facts {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.vascular-complication-facts > div,
+.vascular-care-topic {
+  min-width: 0;
+  border: 1px solid var(--vascular-border, #e1d3d8);
+  border-radius: 9px;
+  background: var(--vascular-surface, #fff);
+}
+
+.vascular-complication-facts > div {
+  padding: 10px 12px;
+}
+
+.vascular-complication-facts dt,
+.vascular-care-topic summary {
+  font-weight: 650;
+  color: var(--vascular-accent, #9c2b43);
+}
+
+.vascular-complication-facts dd {
+  margin: 3px 0 0;
+  font-size: 0.95rem;
+}
+
+.vascular-care-topic summary {
+  min-height: 44px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.vascular-care-topic-detail {
+  display: grid;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--vascular-border, #e1d3d8);
+}
+
+.vascular-care-scope {
+  background: var(--vascular-tint, #fff3f6);
+  border-radius: 9px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+@media (max-width: 690px) {
+  .vascular-complication-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+:root[data-theme="dark"] :is(.vascular-complication-svg) {
+  --vc-bg: #302026;
+  --vc-tissue: #51323a;
+  --vc-skin: #d097a5;
+  --vc-vessel: #86c5de;
+  --vc-flow: #a3d5ea;
+  --vc-vessel-fill: #263d53;
+  --vc-catheter: #d5a8ef;
+  --vc-lesion: #db688a;
+  --vc-artery: #6b3342;
+  --vc-alert: #ff9db3;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) :is(.vascular-complication-svg) {
+    --vc-bg: #302026;
+    --vc-tissue: #51323a;
+    --vc-skin: #d097a5;
+    --vc-vessel: #86c5de;
+    --vc-flow: #a3d5ea;
+    --vc-vessel-fill: #263d53;
+    --vc-catheter: #d5a8ef;
+    --vc-lesion: #db688a;
+    --vc-artery: #6b3342;
+    --vc-alert: #ff9db3;
+  }
+}

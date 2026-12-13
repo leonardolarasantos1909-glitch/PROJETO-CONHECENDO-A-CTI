@@ -28,6 +28,8 @@ export const cardioGlossarySource = {
   href: '#cardio/glossario',
 };
 
+export const vascularGlossarySource = { label: 'CTI Conecta · Acessos Vasculares', href: '#acessos-vasculares/atlas/powerpicc' };
+
 // Only acronym matches with the same meaning in the original transcription.
 const sharedCardioTerms = new Set([
   'SCA', 'IAM', 'IAMCSST', 'IAMSSST', 'IC', 'EAP', 'PCR', 'FV', 'TV', 'TSV',
@@ -148,6 +150,11 @@ export const glossaryTerms: GlossaryTerm[] = [
     sourceLabel: cardioGlossarySource.label,
     specialty: 'cardio',
   })),
+  {
+    id: 'powerpicc', term: 'PowerPICC®', aliases: ['Power PICC', 'PowerPICC SOLO 2', 'PowerPICC Provena', 'PowerPICC SV'],
+    definition: 'Família BD de cateteres centrais de inserção periférica com apresentações compatíveis com injeção sob pressão. Confirme o modelo, a referência e o lúmen autorizado na documentação do fabricante.',
+    href: vascularGlossarySource.href, sourceLabel: vascularGlossarySource.label, group: 'P',
+  },
 ];
 
 const normalize = (value: string) => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase()

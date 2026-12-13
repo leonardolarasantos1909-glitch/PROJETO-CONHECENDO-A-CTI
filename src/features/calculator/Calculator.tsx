@@ -38,13 +38,17 @@ export default function Calculator({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [kind, setKind] = useState(
-      Object.hasOwn(modes, initialKind) ? initialKind : "math",
+      initialKind === "microdrops"
+        ? "drip"
+        : Object.hasOwn(modes, initialKind)
+          ? initialKind
+          : "math",
     ),
     [values, setValues] = useState(["", "", ""]),
     [operation, setOperation] = useState("+"),
     [conversion, setConversion] = useState("L → mL"),
     [time, setTime] = useState("h"),
-    [factor, setFactor] = useState("20"),
+    [factor, setFactor] = useState(initialKind === "microdrops" ? "60" : "20"),
     [result, setResult] = useState(""),
     [error, setError] = useState("");
   useEffect(() => {

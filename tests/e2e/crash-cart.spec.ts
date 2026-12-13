@@ -20,16 +20,14 @@ test.beforeEach(async ({ page }) => {
   });
 });
 
-test("abre o carrinho pela consulta rápida e pelas opções de RCP", async ({
+test("abre o carrinho e seu checklist pela central de PCR", async ({
   page,
 }) => {
   await page.goto("/#inicio");
-  const featured = page.locator(".module-card h3");
-  await expect(featured.nth(0)).toHaveText("CTI Neuro");
-  await expect(featured.nth(1)).toHaveText("CTI Cardio");
-  await expect(featured.nth(2)).toHaveText("CTI Área 3");
-  const shortcuts = page.getByRole("region", { name: "Consulta rápida" });
-  await shortcuts.getByRole("link", { name: /Carrinho de Parada/ }).click();
+  await page.getByRole("navigation", { name: "Navegação principal" })
+    .getByRole("link", { name: "PCR", exact: true }).click();
+  const consultation = page.getByRole("navigation", { name: "Consulta de PCR" });
+  await consultation.getByRole("link", { name: cartTitle, exact: true }).click();
   await expect(
     page.getByRole("heading", { name: cartTitle, exact: true }),
   ).toBeVisible();
@@ -39,9 +37,9 @@ test("abre o carrinho pela consulta rápida e pelas opções de RCP", async ({
       .getByRole("link"),
   ).toHaveCount(7);
   await page.getByRole("link", { name: "Voltar à RCP" }).click();
-  await page.getByRole("button", { name: "Informações", exact: true }).click();
-  await page.getByRole("link", { name: cartTitle, exact: true }).click();
-  await expect(page).toHaveURL(/#rcp\/carrinho$/);
+  await consultation.getByRole("link", { name: "Checklist do carrinho", exact: true }).click();
+  await expect(page).toHaveURL(/#rcp\/carrinho\/checklist$/);
+  await expect(page.getByRole("heading", { name: cartTitle, exact: true })).toBeVisible();
 
   await page.goto("/#isolamento-contato");
   await expect(

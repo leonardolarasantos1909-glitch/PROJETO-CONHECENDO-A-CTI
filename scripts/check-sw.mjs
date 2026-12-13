@@ -51,6 +51,7 @@ function worker({ network = async () => pdfResponse(), failPut = false, failOpen
         waitUntil: promise => pending.push(promise),
       });
       const result = await response;
+      if (!result) return undefined;
       const bytes = new Uint8Array(await result.arrayBuffer());
       await Promise.all(pending);
       return { response: result, bytes };
@@ -68,6 +69,10 @@ function worker({ network = async () => pdfResponse(), failPut = false, failOpen
 const sample = worker();
 await sample.install();
 assert.deepEqual(Array.from(sample.calls[0].precache), ['/index.html'], 'A instalação não deve baixar apostilas.');
+for (const path of ['/api/private', '/auth/v1/user', '/storage/v1/object/sign/private', '/?cti-auth=recover']) {
+  assert.equal(await sample.get({ path }), undefined, `Pedido privado deve passar fora do service worker: ${path}`);
+}
+assert.equal(await sample.get({ headers: { Authorization: 'Bearer test' } }), undefined, 'Pedidos autenticados não passam pelo cache.');
 const rangeCases = [
   ['bytes=0-4', 206, 0, 4],
   ['bytes=6-', 206, 6, PDF_BYTES.length - 1],

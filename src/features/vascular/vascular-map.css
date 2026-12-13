@@ -1,0 +1,340 @@
+.vascular-map {
+  --map-surface: var(--vascular-surface, #fff);
+  --map-ink: var(--vascular-ink, #31262a);
+  --map-muted: var(--vascular-muted, #655059);
+  --map-accent: var(--vascular-accent, #98253b);
+  --map-border: var(--vascular-border, #e6d5da);
+  --map-tint: var(--vascular-tint, #fdf3f5);
+  --map-vein: #266595;
+  --map-artery: #ac364c;
+  --map-bone: #735048;
+  --map-outline: #b48f9a;
+  --map-body: #f4e5ea;
+  --map-heart: #edd1dc;
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+  color: var(--map-ink);
+}
+
+.vascular-map [data-kind="veia"] {
+  --map-kind: var(--map-vein);
+}
+
+.vascular-map [data-kind="arteria"] {
+  --map-kind: var(--map-artery);
+}
+
+.vascular-map [data-kind="osso"] {
+  --map-kind: var(--map-bone);
+}
+
+.vascular-map-intro {
+  display: grid;
+  gap: 6px;
+}
+
+.vascular-map-intro > p,
+.vascular-map-figure figcaption,
+.vascular-map-detail dt {
+  color: var(--map-muted);
+}
+
+.vascular-map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+}
+
+.vascular-map-figure,
+.vascular-map-detail,
+.vascular-map-picker {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(12px, 2vw, 18px);
+  border: 1px solid var(--map-border);
+  border-radius: 12px;
+  background: var(--map-surface);
+}
+
+.vascular-map-views {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vascular-map-views button,
+.vascular-map-picker button {
+  min-height: 44px;
+  color: var(--map-ink);
+  background: var(--map-surface);
+  border: 1px solid var(--map-border);
+  border-radius: 8px;
+  padding: 6px 9px;
+  cursor: pointer;
+  line-height: 1.3;
+  font-size: 0.875rem;
+}
+
+.vascular-map
+  :is(.vascular-map-views, .vascular-map-picker)
+  button[aria-pressed="true"] {
+  border-color: var(--map-accent);
+  color: var(--map-accent);
+  background: var(--map-tint);
+  font-weight: 650;
+}
+
+.vascular-map-views button:hover,
+.vascular-map-picker button:hover {
+  border-color: var(--map-accent);
+}
+
+.vascular-map-figure > svg {
+  display: block;
+  margin: 8px auto;
+  width: 100%;
+  max-height: 580px;
+  height: auto;
+}
+
+.vascular-map-outline {
+  fill: var(--map-body);
+  stroke: var(--map-outline);
+  stroke-width: 1.4;
+}
+
+.vascular-map-landmarks {
+  stroke: var(--map-outline);
+  stroke-width: 1.2;
+}
+
+.vascular-map-heart {
+  fill: var(--map-heart);
+}
+
+.vascular-map-vessel {
+  fill: none;
+  stroke: var(--map-kind);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.5;
+  opacity: 0.64;
+}
+
+.vascular-map-vessel[data-kind="osso"] {
+  stroke-width: 7;
+}
+
+.vascular-map-vessel[data-selected="true"] {
+  opacity: 1;
+  stroke-width: 5;
+}
+
+.vascular-map-vessel[data-selected="true"][data-kind="osso"] {
+  stroke-width: 10;
+}
+
+.vascular-map-posterior .vascular-map-vessel {
+  stroke-dasharray: 4 4;
+}
+
+.vascular-map-marker {
+  cursor: pointer;
+}
+
+.vascular-map-hit {
+  fill: transparent;
+}
+
+.vascular-map-pin {
+  fill: var(--map-surface);
+  stroke: var(--map-kind);
+  stroke-width: 1.5;
+}
+
+.vascular-map-leader {
+  fill: none;
+  stroke: var(--map-kind);
+  stroke-width: 1.1;
+  opacity: 0.54;
+  pointer-events: none;
+}
+
+.vascular-map-marker text {
+  fill: var(--map-kind);
+  font-family: system-ui, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.vascular-map-marker[aria-pressed="true"] .vascular-map-pin,
+.vascular-map-marker:focus-visible .vascular-map-pin,
+.vascular-map-marker:hover .vascular-map-pin {
+  fill: var(--map-tint);
+  stroke-width: 3;
+}
+
+.vascular-map-leader[data-selected="true"] {
+  opacity: 1;
+  stroke-width: 2;
+}
+
+.vascular-map-marker:focus-visible {
+  outline: none;
+}
+
+.vascular-map-figure figcaption {
+  display: grid;
+  gap: 7px;
+  font-size: 0.8rem;
+}
+
+.vascular-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.vascular-map-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.vascular-map-legend li::before {
+  content: "";
+  width: 12px;
+  height: 4px;
+  display: inline-block;
+  border-radius: 8px;
+  background-color: var(--map-kind);
+}
+
+.vascular-map-info {
+  display: grid;
+  gap: 12px;
+}
+
+.vascular-map-detail,
+.vascular-map-picker {
+  display: grid;
+  gap: 8px;
+}
+
+.vascular-map-detail {
+  border-inline-start: 4px solid var(--map-kind);
+}
+
+.vascular-map-kind {
+  color: var(--map-kind);
+  font-weight: 650;
+  font-size: 0.82rem;
+}
+
+.vascular-map-detail h3,
+.vascular-map-picker h3 {
+  line-height: 1.25;
+  font-size: 1.1rem;
+}
+
+.vascular-map-detail dl {
+  display: grid;
+  gap: 8px;
+  margin: 3px 0;
+}
+
+.vascular-map-detail dl > div {
+  background: var(--map-tint);
+  padding: 8px 10px;
+  border-radius: 7px;
+}
+
+.vascular-map-detail dt {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.vascular-map-detail dd {
+  margin: 3px 0 0;
+}
+
+.vascular-map-detail h4 {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.vascular-map-links,
+.vascular-map-picker ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vascular-map-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 44px;
+  color: var(--map-accent);
+  font-size: 0.86rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.vascular-map-picker button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  width: 100%;
+  text-align: start;
+}
+
+.vascular-map-number {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+  border: 1px solid var(--map-kind);
+  border-radius: 50%;
+  color: var(--map-kind);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+@media (min-width: 900px) {
+  .vascular-map-layout {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+}
+
+:root[data-theme="dark"] :is(.vascular-map) {
+  --map-vein: #a6d7ff;
+  --map-artery: #ff9eb0;
+  --map-bone: #efc6ae;
+  --map-outline: #a58292;
+  --map-body: #493440;
+  --map-heart: #633b52;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) :is(.vascular-map) {
+    --map-vein: #a6d7ff;
+    --map-artery: #ff9eb0;
+    --map-bone: #efc6ae;
+    --map-outline: #a58292;
+    --map-body: #493440;
+    --map-heart: #633b52;
+  }
+}

@@ -1,32 +1,46 @@
-import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
+import { Fragment, useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { ArrowRight, ChevronDown, Search, X } from 'lucide-react';
-import { searchContent } from './search';
+import { searchContent, type SearchResult } from './search';
 import './home-search.css';
 
 type HomeSearchProps = {
   query: string;
   onQueryChange: (value: string) => void;
+  supplementalResults?: SearchResult[];
+  filterByType?: boolean;
 };
 
 const RESULTS_PER_PAGE = 8;
 const QUICK_SEARCHES = ['PAV', 'RASS', 'Curativos'];
 
-export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
+export default function HomeSearch({ query, onQueryChange, supplementalResults = [], filterByType = false }: HomeSearchProps) {
   const id = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const resultsHeadingRef = useRef<HTMLHeadingElement>(null);
   const listRef = useRef<HTMLUListElement>(null);
-  const firstNewResultRef = useRef<number | null>(null);
+  const firstNewResultRef = useRef<string | null>(null);
   const [pagination, setPagination] = useState({ query, limit: RESULTS_PER_PAGE });
+  const [kind, setKind] = useState('');
   const hasQuery = query.trim().length > 0;
-  const results = hasQuery ? searchContent(query) : [];
+  const matches = hasQuery ? [...searchContent(query), ...supplementalResults] : [];
+  const kinds = [...new Set(matches.map(result => result.kind))].sort((a,b) => a.localeCompare(b, 'pt-BR'));
+  const currentKind = filterByType && kinds.some(value => value === kind) ? kind : '';
+  const results = currentKind ? matches.filter(item => item.kind === currentKind) : matches;
   const limit = pagination.query === query ? pagination.limit : RESULTS_PER_PAGE;
   const visibleResults = results.slice(0, limit);
+  const groups = new Map<string, SearchResult[]>();
+  for (const result of visibleResults) {
+    const group = filterByType && !currentKind ? result.kind : '';
+    const entries = groups.get(group);
+    if (entries) entries.push(result);
+    else groups.set(group, [result]);
+  }
   useEffect(() => {
-    const index = firstNewResultRef.current;
-    if (index === null) return;
+    const resultId = firstNewResultRef.current;
+    if (resultId === null) return;
     firstNewResultRef.current = null;
-    listRef.current?.querySelectorAll<HTMLAnchorElement>('a')[index]?.focus();
+    [...(listRef.current?.querySelectorAll<HTMLAnchorElement>('a[data-result-id]') ?? [])]
+      .find(link => link.dataset.resultId === resultId)?.focus();
   }, [limit, query]);
   const status = hasQuery
     ? results.length === 0
@@ -104,6 +118,14 @@ export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
         </div>
       </form>
 
+      {filterByType && kinds.length > 0 && <label className="v2-search-filter">
+        Categoria dos resultados
+        <select value={currentKind} onChange={event => { setKind(event.target.value); setPagination({ query, limit: RESULTS_PER_PAGE }); }}>
+          <option value="">Todas as categorias</option>
+          {kinds.map(value => <option key={value}>{value}</option>)}
+        </select>
+      </label>}
+
       <div className="home-search-shortcuts" aria-label="Atalhos de pesquisa">
         <span>Busca rápida:</span>
         {QUICK_SEARCHES.map((value) => (
@@ -138,25 +160,31 @@ export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
           ) : (
             <>
               <ul ref={listRef} id={`${id}-results`} className="home-search-list">
-                {visibleResults.map((result) => (
-                  <li key={result.id}>
-                    <a
-                      href={result.href}
-                      {...(result.external
-                        ? { target: '_blank', rel: 'noopener noreferrer' }
-                        : {})}
-                    >
-                      <div className="home-search-result-copy">
-                        <span className="home-search-kind">{result.kind}</span>
-                        <h4>{result.title}</h4>
-                        <p>{result.description}</p>
-                        {result.external && (
-                          <span className="home-search-sr-only">Abre em nova aba.</span>
-                        )}
-                      </div>
-                      <ArrowRight size={21} aria-hidden="true" />
-                    </a>
-                  </li>
+                {[...groups].map(([category, resultsInCategory]) => (
+                  <Fragment key={category}>
+                    {category && <li className="home-search-category" role="presentation">{category}</li>}
+                    {resultsInCategory.map((result) => (
+                      <li key={result.id}>
+                        <a
+                          data-result-id={result.id}
+                          href={result.href}
+                          {...(result.external
+                            ? { target: '_blank', rel: 'noopener noreferrer' }
+                            : {})}
+                        >
+                          <div className="home-search-result-copy">
+                            <span className="home-search-kind">{result.kind}</span>
+                            <h4>{result.title}</h4>
+                            <p>{result.description}</p>
+                            {result.external && (
+                              <span className="home-search-sr-only">Abre em nova aba.</span>
+                            )}
+                          </div>
+                          <ArrowRight size={21} aria-hidden="true" />
+                        </a>
+                      </li>
+                    ))}
+                  </Fragment>
                 ))}
               </ul>
               {visibleResults.length < results.length && (
@@ -165,7 +193,7 @@ export default function HomeSearch({ query, onQueryChange }: HomeSearchProps) {
                   type="button"
                   aria-controls={`${id}-results`}
                   onClick={() => {
-                    firstNewResultRef.current = visibleResults.length;
+                    firstNewResultRef.current = results[limit]?.id ?? null;
                     setPagination({ query, limit: limit + RESULTS_PER_PAGE });
                   }}
                 >

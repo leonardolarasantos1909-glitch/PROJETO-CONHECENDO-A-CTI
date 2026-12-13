@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { filterGlossary, firstDayItems, glossaryTerms } from './starter-data';
 import caderno from '../public/caderno/paginas.json';
+import { vascularSearchEntries } from './features/vascular/vascular-search';
 
 describe('Roteiro e glossário', () => {
   it('localiza definições por sigla, alias, acento e mais de uma palavra', () => {
@@ -14,7 +15,7 @@ describe('Roteiro e glossário', () => {
   });
 
   it('mantém identificadores únicos e referências locais existentes nas duas ferramentas', () => {
-    const routes = new Set(['#acolhimento', '#rotinas', '#equipamentos', '#dispositivos', '#escalas', '#registros']);
+    const routes = new Set(['#acolhimento', '#rotinas', '#equipamentos', '#dispositivos', '#escalas', '#registros', ...vascularSearchEntries.map(({ href }) => href)]);
     for (const items of [firstDayItems, glossaryTerms]) {
       expect(new Set(items.map(item => item.id)).size).toBe(items.length);
       for (const item of items) {

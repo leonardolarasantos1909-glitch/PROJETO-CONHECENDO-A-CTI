@@ -1,0 +1,9 @@
+project_id = "cti-conecta-v2"
+
+# Authorization is performed inside both functions using GoTrue.
+# This supports projects with asymmetric JWT signing keys as well as older ones.
+[functions.upload-file]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false

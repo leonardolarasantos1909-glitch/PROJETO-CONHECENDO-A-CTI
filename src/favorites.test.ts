@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { favoriteCatalog, findFavorites, topicFavoriteId, topicHref, topicSlug, normalizeFavoriteIds } from './favorites';
 import { modules } from './content';
 import { glossaryTerms } from './starter-data';
+import { studySectionEntries } from './features/v2/study-catalog-index';
+import { searchIndex } from './search';
 
 describe('Favoritos e atalhos de conteúdo', () => {
   it('abre a aba exata de uma escala e o tópico exato de um módulo', () => {
@@ -14,6 +16,14 @@ describe('Favoritos e atalhos de conteúdo', () => {
     expect(new Set(favoriteCatalog.map(item => item.id)).size).toBe(favoriteCatalog.length);
     for (const item of favoriteCatalog) {
       expect(item.title).toBeTruthy();
+      if (item.id.startsWith('section.')) {
+        expect(studySectionEntries.find(section => section.id === item.id)?.href).toBe(item.href);
+        continue;
+      }
+      if (/^(material\.|acessos-vasculares\.|area-3\.|tool\.(clinica|diluicao|isolamento-contato)$)/.test(item.id)) {
+        expect(searchIndex.find(entry => entry.id === item.id)?.href).toBe(item.href);
+        continue;
+      }
       const [route, target] = item.href.slice(1).split('/');
       if (route === 'glossario') { if (target) expect(glossaryTerms.some(term => term.id === target)).toBe(true); }
       else if (route === 'caderno' || route === 'primeiro-dia') expect(target).toBeUndefined();

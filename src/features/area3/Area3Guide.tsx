@@ -2,8 +2,10 @@ import { useEffect, useState } from "react";
 import {
   Activity,
   ArrowLeft,
+  ArrowRight,
   ArrowUpRight,
   BookOpen,
+  ClipboardList,
   Droplets,
   FlaskConical,
   Microscope,
@@ -11,6 +13,7 @@ import {
   Stethoscope,
 } from "lucide-react";
 import { normalizeSearch } from "../../search";
+import { cartRoute, cartTitle } from "../crash-cart/cart-data";
 import { SpecialtyDashboard } from "../specialties/SpecialtyDashboard";
 import type { Area3Calculation } from "./Area3Calculators";
 import { Area3Renal } from "./Area3Renal";
@@ -19,7 +22,7 @@ import { Area3Precautions } from "./Area3Precautions";
 import { Area3Atlas } from "./Area3Atlas";
 import { Area3Biosafety } from "./Area3Biosafety";
 import { Area3Tools } from "./Area3Tools";
-import { area3SearchEntries, area3Sections } from "./area3-index";
+import { area3SearchEntries, area3Sections, associatedAccesses } from "./area3-index";
 import { area3References } from "./area3-references";
 import "../neuro/neuro.css";
 import "./area3.css";
@@ -50,6 +53,54 @@ const searchable = area3SearchEntries.map((entry) => ({
     [entry.title, entry.description, ...entry.aliases].join(" "),
   ),
 }));
+
+const relatedResources = [
+  {
+    title: "Terapias e equipamentos",
+    Icon: Droplets,
+    links: [
+      ["Hemodiálise convencional", "#area-3/terapias/hemodialise"],
+      ["Modalidades de terapia contínua", "#area-3/ferramentas/modalidades"],
+      ["Prismaflex e PrisMax", "#area-3/ferramentas/equipamentos"],
+      ["Equipamentos da CTI", "#equipamentos"],
+    ],
+  },
+  {
+    title: "Fichas de acessos",
+    Icon: Activity,
+    links: associatedAccesses,
+  },
+  {
+    title: "Rotinas e conferência",
+    Icon: ClipboardList,
+    links: [
+      ["Isolamento de Contato", "#isolamento-contato"],
+      ["Rotinas assistenciais", "#rotinas"],
+      [cartTitle, cartRoute],
+      ["Checklist do carrinho", `${cartRoute}/checklist`],
+    ],
+  },
+] as const;
+
+function RelatedResources() {
+  return (
+    <section className="area3-related" aria-labelledby="area3-related-title">
+      <h2 id="area3-related-title">Acesso direto</h2>
+      <div className="area3-related-grid">
+        {relatedResources.map(({ title, links, Icon }) => (
+          <section className="area3-related-card" key={title}>
+            <h3><Icon size={19} aria-hidden="true" /> {title}</h3>
+            <ul>
+              {links.map(([label, href]) => (
+                <li key={href}><a href={href}>{label}<ArrowRight size={14} aria-hidden="true" /></a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </section>
+  );
+}
 
 function Dashboard({ initialQuery }: { initialQuery?: string }) {
   const [query, setQuery] = useState(initialQuery ?? "");
@@ -88,6 +139,7 @@ function Dashboard({ initialQuery }: { initialQuery?: string }) {
         onQuery={setQuery}
         onCategory={setCategory}
       />
+      {terms.length === 0 && !category && <RelatedResources />}
       {terms.length > 0 && (
         <section
           className="neuro-section area3-results"

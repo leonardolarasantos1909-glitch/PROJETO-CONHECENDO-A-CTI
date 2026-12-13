@@ -1,4 +1,5 @@
 import { useRef, useState, type FormEvent } from "react";
+import { useV2Study } from "../v2/study";
 
 export type ChecklistGroup = {
   title: string;
@@ -79,6 +80,7 @@ export function SpecialtyChecklist({ groups }: { groups: ChecklistGroup[] }) {
 type Attempt = { option: string; checked: boolean };
 
 export function SpecialtyCases({ cases }: { cases: TrainingCase[] }) {
+  const { recordQuiz } = useV2Study();
   const [current, setCurrent] = useState(0);
   const [attempts, setAttempts] = useState<Record<number, Attempt>>({});
   const question = useRef<HTMLFieldSetElement>(null);
@@ -97,7 +99,8 @@ export function SpecialtyCases({ cases }: { cases: TrainingCase[] }) {
 
   function check(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!attempt) return;
+    if (!attempt || attempt.checked) return;
+    recordQuiz(attempt.option === answer);
     setAttempts((previous) => ({
       ...previous,
       [current]: { ...attempt, checked: true },

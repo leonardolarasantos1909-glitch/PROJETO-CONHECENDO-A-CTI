@@ -14,8 +14,8 @@
   overflow-wrap: anywhere;
 }
 
-@media (prefers-color-scheme: dark) {
-  .area3-dialysis {
+@media screen {
+  :root[data-theme="dark"] .area3-dialysis {
     --dialysis-fluid: #a7d5ff;
     --dialysis-fluid-tint: #202d3f;
   }

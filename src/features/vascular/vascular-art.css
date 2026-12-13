@@ -1,0 +1,401 @@
+.va-art,
+.va-measure {
+  --va-blue: #236482;
+  --va-sky: #dceff5;
+  --va-dark: #243b50;
+  --va-white: #f8fafc;
+  --va-ring: #a16c29;
+  --va-artery: #ba5365;
+  --va-power: #6e51a0;
+  --va-bone: #f1d9b6;
+  --va-marrow: #d18e75;
+  --va-surface: var(--vascular-surface, #fff);
+  --va-tint: var(--vascular-tint, #faf4f6);
+  --va-border: var(--vascular-border, #ead9df);
+  --va-accent: var(--vascular-accent, #a82740);
+  --va-ink: var(--vascular-ink, #302329);
+  --va-muted: var(--vascular-muted, #6b515d);
+  min-width: 0;
+  margin: 0;
+  color: var(--va-ink);
+}
+
+.va-art-svg,
+.va-measure-figure svg {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-height: 300px;
+  background: var(--va-tint);
+  border: 1px solid var(--va-border);
+  border-radius: 12px;
+}
+
+.va-art-compact .va-art-svg {
+  max-height: 190px;
+}
+
+.va-art figcaption {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin-block: 8px 12px;
+  color: var(--va-muted);
+  font-size: 0.875rem;
+}
+
+.va-art figcaption p {
+  flex: 1 1 220px;
+}
+
+.va-art-expand,
+.va-art-choices button,
+.va-measure-options button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 7px 10px;
+  border: 1px solid var(--va-border);
+  border-radius: 8px;
+  background: var(--va-surface);
+  color: var(--va-ink);
+  text-align: left;
+  line-height: 1.35;
+}
+
+.va-art-expand,
+.va-art-choices button[aria-pressed="true"],
+.va-measure-options button[aria-pressed="true"] {
+  color: var(--va-accent);
+}
+
+.va-art-choices button[aria-pressed="true"],
+.va-measure-options button[aria-pressed="true"] {
+  border-color: var(--va-accent);
+  background: var(--va-tint);
+}
+
+.va-art-choices button span {
+  border: 1px solid var(--va-accent);
+  border-radius: 50%;
+  min-width: 21px;
+  text-align: center;
+  color: var(--va-accent);
+  font-weight: 700;
+}
+
+.va-art-choices,
+.va-measure-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.va-art-readout {
+  padding: 10px 12px;
+  margin-top: 9px;
+  background: var(--va-tint);
+  border-inline-start: 3px solid var(--va-accent);
+  border-radius: 6px;
+}
+
+.va-art .va-art-dialog {
+  max-width: min(760px, calc(100% - 26px));
+  max-height: 88dvh;
+  width: 100%;
+  padding: clamp(12px, 3vw, 24px);
+  border: 1px solid var(--va-border);
+  border-radius: 12px;
+  color: var(--va-ink);
+  background: var(--va-surface);
+  overflow: auto;
+}
+
+.va-art .va-art-dialog::backdrop {
+  background: #1e1523a8;
+}
+.va-art-dialog .va-art-svg {
+  max-height: min(55dvh, 415px);
+}
+.va-art-dialog-head {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.va-art-dialog .va-art-legend {
+  margin-top: 12px;
+}
+
+.va-art-marker {
+  cursor: pointer;
+}
+.va-art-target {
+  fill: transparent;
+}
+.va-art-pin {
+  fill: var(--va-surface);
+  stroke: var(--va-accent);
+  stroke-width: 1.5;
+}
+.va-art-marker text {
+  pointer-events: none;
+  font:
+    700 11px system-ui,
+    sans-serif;
+  fill: var(--va-accent);
+}
+.va-art-marker[data-active="true"] .va-art-pin {
+  fill: var(--va-accent);
+}
+.va-art-marker[data-active="true"] text {
+  fill: var(--va-surface);
+}
+
+.va-art-plug,
+.va-art-wing {
+  fill: var(--va-sky);
+  stroke: var(--va-dark);
+  stroke-width: 1.75;
+}
+
+.va-art-hub {
+  fill: var(--va-blue);
+  stroke: var(--va-dark);
+  stroke-width: 2;
+}
+.va-art-tube {
+  fill: none;
+  stroke: var(--va-blue);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.va-art-thin {
+  stroke-width: 4.5;
+}
+.va-art-wide {
+  stroke-width: 12;
+}
+.va-art-branch {
+  fill: none;
+  stroke: var(--va-dark);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.va-art-balloon {
+  fill: var(--va-sky);
+  fill-opacity: 0.76;
+  stroke: var(--va-dark);
+  stroke-width: 1.5;
+}
+.va-art-orifice {
+  fill: var(--va-white);
+  stroke: var(--va-dark);
+  stroke-width: 1.3;
+}
+.va-art-clamp {
+  fill: var(--va-white);
+  stroke: var(--va-dark);
+  stroke-width: 2;
+}
+.va-art-tick {
+  fill: none;
+  stroke: var(--va-dark);
+  stroke-width: 1.25;
+}
+.va-art-dressing {
+  fill: var(--va-sky);
+  fill-opacity: 0.32;
+  stroke: var(--va-blue);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+.va-art-anchor {
+  fill: var(--va-sky);
+  stroke: var(--va-blue);
+  stroke-width: 1;
+  opacity: 0.75;
+}
+.va-art-cuff {
+  fill: var(--va-bone);
+  stroke: var(--va-ring);
+  stroke-width: 2.25;
+}
+.va-art-tunnel {
+  fill: var(--va-bone);
+  fill-opacity: 0.65;
+  stroke: var(--va-ring);
+  stroke-width: 1;
+  stroke-dasharray: 6 4;
+}
+.va-art-power {
+  fill: var(--va-power);
+  stroke: var(--va-dark);
+  stroke-width: 1.7;
+}
+.va-art-septum {
+  fill: var(--va-white);
+  stroke: var(--va-dark);
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+}
+.va-art-artery {
+  fill: var(--va-artery);
+  fill-opacity: 0.42;
+}
+.va-art-artery-stroke {
+  stroke: var(--va-artery);
+}
+.va-art-vein-stroke {
+  stroke: var(--va-blue);
+}
+.va-art-vessel {
+  fill: none;
+  stroke-width: 25;
+  stroke-linecap: round;
+  opacity: 0.64;
+}
+.va-art-graft {
+  fill: none;
+  stroke: var(--va-dark);
+  stroke-width: 18;
+  stroke-linecap: round;
+  stroke-dasharray: 3 2;
+}
+.va-art-steel {
+  fill: var(--va-dark);
+  stroke: var(--va-dark);
+  stroke-width: 2;
+}
+.va-art-io {
+  stroke-width: 6;
+}
+.va-art-bone {
+  fill: var(--va-bone);
+  stroke: var(--va-ring);
+  stroke-width: 2;
+}
+.va-art-marrow {
+  fill: var(--va-marrow);
+  stroke: var(--va-ring);
+  stroke-width: 1.5;
+}
+.va-art-trace {
+  fill: none;
+  stroke: var(--va-white);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+.va-art-thermistor {
+  fill: none;
+  stroke: var(--va-artery);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+.va-art-circuit-drain,
+.va-art-circuit-return {
+  fill: none;
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+.va-art-circuit-drain {
+  stroke: var(--va-blue);
+}
+.va-art-circuit-return {
+  stroke: var(--va-artery);
+}
+
+.va-measure {
+  display: grid;
+  gap: 12px;
+}
+.va-measure-section {
+  display: grid;
+  gap: 9px;
+  padding: clamp(12px, 2vw, 22px);
+  border: 1px solid var(--va-border);
+  border-radius: 12px;
+  background: var(--va-surface);
+}
+.va-measure-units {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
+  margin: 0;
+}
+.va-measure-units > div {
+  padding: 10px;
+  background: var(--va-tint);
+  border-radius: 8px;
+}
+.va-measure-units dt {
+  font-weight: 700;
+}
+.va-measure-units dd {
+  margin: 0;
+}
+.va-measure-figure {
+  margin: 0;
+}
+.va-measure-figure figcaption {
+  margin-top: 8px;
+  color: var(--va-muted);
+}
+.va-measure-key {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+.va-measure-label {
+  fill: var(--va-ink);
+  font:
+    700 13px system-ui,
+    sans-serif;
+}
+.va-measure-dot {
+  fill: var(--va-tint);
+  stroke: var(--va-accent);
+  stroke-width: 1.8;
+}
+
+:root[data-theme="dark"] :is(.va-art, .va-measure) {
+  --va-blue: #73c4e4;
+  --va-sky: #264555;
+  --va-dark: #cce4ff;
+  --va-white: #1b2633;
+  --va-ring: #e4b66c;
+  --va-artery: #f68293;
+  --va-power: #a68be5;
+  --va-bone: #76553f;
+  --va-marrow: #a85d4d;
+  --va-surface: var(--vascular-surface, #221c22);
+  --va-tint: var(--vascular-tint, #382a32);
+  --va-border: var(--vascular-border, #644c58);
+  --va-accent: var(--vascular-accent, #ff9eb1);
+  --va-ink: var(--vascular-ink, #fff2f6);
+  --va-muted: var(--vascular-muted, #e2c1cd);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) :is(.va-art, .va-measure) {
+    --va-blue: #73c4e4;
+    --va-sky: #264555;
+    --va-dark: #cce4ff;
+    --va-white: #1b2633;
+    --va-ring: #e4b66c;
+    --va-artery: #f68293;
+    --va-power: #a68be5;
+    --va-bone: #76553f;
+    --va-marrow: #a85d4d;
+    --va-surface: var(--vascular-surface, #221c22);
+    --va-tint: var(--vascular-tint, #382a32);
+    --va-border: var(--vascular-border, #644c58);
+    --va-accent: var(--vascular-accent, #ff9eb1);
+    --va-ink: var(--vascular-ink, #fff2f6);
+    --va-muted: var(--vascular-muted, #e2c1cd);
+  }
+}

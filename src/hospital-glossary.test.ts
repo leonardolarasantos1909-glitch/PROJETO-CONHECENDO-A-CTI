@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import raw from './data/glossario-hospital.txt?raw';
 import confirmation from './data/siglario-confirmacao.json';
-import { cardioGlossarySource, filterGlossary, glossaryConfirmationLabel, glossarySource, glossaryTerms } from './hospital-glossary';
+import { cardioGlossarySource, filterGlossary, glossaryConfirmationLabel, glossarySource, glossaryTerms, vascularGlossarySource } from './hospital-glossary';
 import { searchContent } from './search';
 import { findFavorites } from './favorites';
 
@@ -11,7 +11,7 @@ describe('Transcrição do glossário fornecido para o projeto', () => {
   it('preserva o arquivo recebido e as 746 entradas sem duplicar o primeiro envio parcial', async () => {
     const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(raw));
     expect(Array.from(new Uint8Array(digest), value => value.toString(16).padStart(2, '0')).join('')).toBe('b4d467453c57ee43fce01d3087965587254677f96c104ccc0d2451630b8bbfa3');
-    const originalTerms = glossaryTerms.filter(item => item.sourceLabel !== cardioGlossarySource.label);
+    const originalTerms = glossaryTerms.filter(item => item.sourceLabel !== cardioGlossarySource.label && item.sourceLabel !== vascularGlossarySource.label);
     expect(originalTerms).toHaveLength(746);
     expect(glossaryTerms.slice(0, 746)).toEqual(originalTerms);
     expect(new Set(originalTerms.map(item => item.term)).size).toBe(745);
@@ -32,7 +32,7 @@ describe('Transcrição do glossário fornecido para o projeto', () => {
     const cardio = filterGlossary('', 'cardio');
     expect(cardio).toHaveLength(35);
     expect(cardio.filter(item => item.sourceLabel === cardioGlossarySource.label)).toHaveLength(19);
-    expect(glossaryTerms).toHaveLength(765);
+    expect(glossaryTerms).toHaveLength(766);
     expect(new Set(glossaryTerms.map(item => item.id)).size).toBe(glossaryTerms.length);
     expect(byTerm('IC')).toHaveLength(1);
     expect(filterGlossary('índice cardíaco', 'cardio')[0]).toMatchObject({

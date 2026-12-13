@@ -36,13 +36,13 @@ test("a central apresenta consulta e avaliação para as 14 escalas", async ({
   page,
 }) => {
   await page.goto("/#inicio");
-  await expect(page.locator(".module-card h3").first()).toHaveText("CTI Neuro");
   await page
-    .locator(".module-tile")
-    .filter({
-      has: page.getByRole("heading", { name: "Escalas clínicas", exact: true }),
-    })
-    .getByRole("link", { name: "Avaliar paciente" })
+    .getByRole("region", { name: "Acessos rápidos" })
+    .getByRole("link", { name: "Escalas", exact: true })
+    .click();
+  await page
+    .getByRole("navigation", { name: "Central de escalas clínicas" })
+    .getByRole("link", { name: "Avaliar paciente", exact: true })
     .click();
   await expect(page).toHaveURL(/#escalas\/avaliar$/);
   await expect(page.locator(".assessment-instrument")).toHaveCount(14);

@@ -1,0 +1,45 @@
+:root {
+  --v2-bg: #f5f6f8;
+  --v2-surface: #fff;
+  --v2-elevated: #f1f2f5;
+  --v2-ink: #17191d;
+  --v2-muted: #565e69;
+  --v2-border: #dce0e6;
+  --v2-accent: #a51332;
+  --v2-brand: #b51635;
+  --v2-brand-deep: #850d25;
+  --v2-burgundy: #630d20;
+  --v2-coral: #ff526d;
+  --v2-accent-soft: #fce8ee;
+  --v2-on-brand: #fff;
+  --v2-focus: #b51635;
+  --v2-radius: 1.25rem;
+  --v2-radius-sm: .875rem;
+  --v2-shadow: 0 10px 26px #17191d0a;
+  --v2-dock-shadow: 0 9px 26px #17191d1f, 0 2px 8px #17191d0f;
+  --v2-pcr-gradient: linear-gradient(146deg, #e51d40 6%, #b51635 63%, #850d25 100%);
+  --v2-dock-space: calc(8.75rem + env(safe-area-inset-bottom, 0px));
+  color-scheme: light;
+  scroll-padding-bottom: var(--v2-dock-space);
+}
+
+:root[data-theme="dark"] {
+  --v2-bg: #101419;
+  --v2-surface: #1c2127;
+  --v2-elevated: #252b34;
+  --v2-ink: #f2f4f8;
+  --v2-muted: #bac1cb;
+  --v2-border: #3b444e;
+  --v2-accent: #ff94aa;
+  --v2-accent-soft: #392430;
+  --v2-focus: #ff94aa;
+  --v2-shadow: 0 12px 26px #0004;
+  --v2-dock-shadow: 0 10px 29px #0008, 0 2px 8px #0005;
+  color-scheme: dark;
+}
+
+.v2-home :is(a, button, summary):focus-visible,
+.v2-dock a:focus-visible {
+  outline: 3px solid var(--v2-focus);
+  outline-offset: 3px;
+}

@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { Activity, Pause, Play } from "lucide-react";
+import { useV2Study } from "../v2/study";
 import { cardioRhythms, type CardioRhythm } from "./cardio-waveforms";
 import "./cardio-monitor.css";
 
@@ -158,6 +159,7 @@ export function CardioMonitor({
 }: {
   studyNotes?: Readonly<Record<string, StudyNote | undefined>>;
 }) {
+  const { recordQuiz } = useV2Study();
   const id = useId();
   const [mode, setMode] = useState<"study" | "training">("study");
   const [studyId, setStudyId] = useState<CardioRhythm["id"]>("sinusal");
@@ -187,7 +189,9 @@ export function CardioMonitor({
 
   function checkAnswer(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (answer) setChecked(true);
+    if (!answer || checked) return;
+    recordQuiz(answer === round.rhythm.id);
+    setChecked(true);
   }
 
   function next() {
