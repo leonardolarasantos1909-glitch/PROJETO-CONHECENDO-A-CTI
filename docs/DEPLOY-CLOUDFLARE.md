@@ -16,6 +16,7 @@ No painel da Cloudflare, abra **Workers e Pages → app → Configurações → 
 | Node.js | `24` |
 | Comando de build no painel | Deixar em branco |
 | Comando de deploy | `npm run deploy` |
+| Comando de preview | `npm run deploy:preview` |
 | Assets | `dist/` (declarado no Wrangler) |
 
 O Workers Builds instala as dependências a partir de `package-lock.json`. `npm run deploy` seleciona `wrangler.jsonc`, que executa `npm run build` e aponta para o Worker `app`. O subdomínio `cticonecta` é definido na conta da Cloudflare. O painel administra a autorização do GitHub e o acesso do Workers Builds ao Worker.
@@ -29,6 +30,7 @@ npm ci
 npm run build
 npm test
 npm run deploy:check
+npm run deploy:preview -- --dry-run
 ```
 
 ## Conferência após publicar

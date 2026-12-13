@@ -2,14 +2,14 @@
 
 ## Auditoria do código e da publicação
 
-- A branch `cti-conecta-interface` parte de `df54506`. O ref local `checkpoint-interface-20261213` preserva esse ponto de restauração e a `main` continua em `2bb0301` durante a homologação.
+- A branch `cti-conecta-interface` parte de `df54506`. O ref local `checkpoint-interface-20261213` preserva esse ponto de restauração. `cti-conecta-interface-revisao` integra o ícone aprovado e o destino atual de publicação à interface.
 - `index.html` carrega `src/main.tsx`. A aplicação usa React 19, TypeScript e Vite. O `HashRouter` conserva as rotas antigas, como `/#clinica`, `/#diluicao`, `/#rcp`, `/#area-3` e os links dos PDFs.
 - A Home anterior da branch combinava `V2Home` com uma cópia da vitrine e da busca da página de módulos. A nova Home é renderizada diretamente em `#inicio`. O catálogo completo, os cards originais e seus favoritos continuam em `#modulos`. As branches anteriores preservam o histórico do projeto.
 - `src/style.css` e `src/connect.css` continuam a fornecer estilos de conteúdo. A estrutura de navegação usa `app-shell.css`, `v2-theme.css` e `v2-navigation.css`. Home, Biblioteca, Estudos, PCR e Área 3 incluem estilos próprios conectados às rotas reais.
-- `npm run build` confere os cadernos, executa TypeScript e Vite e gera o Service Worker. Vite escreve em `dist/`. Os dois arquivos Wrangler apontam `assets.directory` para esse diretório, com fallback SPA.
+- `npm run build` confere os cadernos, executa TypeScript e Vite e gera o Service Worker. Vite escreve em `dist/`. `wrangler.jsonc` aponta `assets.directory` para esse diretório, com fallback SPA.
 - `public/_headers` configura revalidação do HTML, manifesto e Service Worker. Os assets do Vite usam nomes com hash. `scripts/build-sw.mjs` usa o conteúdo do build e dos PDFs para versionar o cache. O HTML é solicitado à rede com fallback offline. A troca do cache aguarda a confirmação na interface. O aviso de atualização fica oculto durante o registro de PCR.
-- A `main` e a versão 2.0 anterior são referências distintas. O build automático de `df54506` no Worker `cit-conecta` falhou. O endereço de produção informado no novo pedido é `conhecendo-a-cti.conhecendoa-cti.workers.dev`. O ambiente retornou 403 para esse endereço e para a referência estética `rockpraxedes.github.io`. A reprodução local da `main` foi usada como referência anterior, e o texto do pedido orientou a composição original.
-- A configuração versionada de produção tem nome `projeto-cit-conecta`. A configuração separada de teste tem nome `cti-conecta-homologacao`. O vínculo entre o domínio informado e o Worker responsável deve ser conferido no painel antes da aprovação de qualquer implantação.
+- A versão publicada e os builds conectados não puderam ser inspecionados no painel porque o acesso retornou 403 neste ambiente. A reprodução local da `main` foi usada como referência anterior. A referência estética `rockpraxedes.github.io` também retornou 403, e o texto do pedido orientou a composição original.
+- A configuração aponta para o Worker existente `app`. O endereço de produção é `https://app.cticonecta.workers.dev/`. Para homologar, o Workers Builds pode enviar uma versão de preview para esse mesmo Worker com `npm run deploy:preview`.
 
 ## Entrega
 
@@ -29,11 +29,11 @@ npm ci
 npm test
 npm run build
 npm run test:e2e
-npx wrangler deploy --dry-run --config wrangler.homologacao.jsonc
+npm run deploy:preview -- --dry-run
 ```
 
 Use Node.js 22.13 ou superior. Se usar o Chromium do sistema, informe o caminho em `PLAYWRIGHT_EXECUTABLE_PATH`. Para revisar localmente, execute `npm run preview -- --port 4175`. Compare as telas no mesmo tamanho de viewport e confira o cache na seção Application do navegador, com o Service Worker `/sw.js`.
 
-Em um Worker de homologação, associe o repositório e a branch `cti-conecta-interface` no Workers Builds. Use `npm run build` como comando de build e `npx wrangler deploy --config wrangler.homologacao.jsonc` como comando de implantação. Confira o commit e a URL de teste no resultado do serviço antes de considerar a publicação concluída. Caso o painel já use um Worker de teste com outro nome, a configuração de homologação deve apontar para o Worker selecionado. A implantação na produção depende de aprovação.
+No Workers Builds do Worker `app`, use `npm run deploy:preview` para branches de revisão e `npm run deploy` para a branch de produção `main`. O `wrangler.jsonc` executa `npm run build` em ambos os comandos. Confira o SHA e o endereço de preview no resultado da Cloudflare antes de aprovar a publicação. A implantação na produção depende de aprovação.
 
 Para homologar a conta, configure a URL e a chave pública do projeto de teste no build e aplique as migrações e funções. Habilite os redirecionamentos do ambiente, envio de e-mail e Google somente se disponível. Os passos e as verificações ponta a ponta estão no [guia de configuração do Supabase](CTI-CONECTA-V2-SUPABASE.md).

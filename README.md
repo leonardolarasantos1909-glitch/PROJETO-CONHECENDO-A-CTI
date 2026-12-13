@@ -2,7 +2,7 @@
 
 Conectando conhecimento ao cuidado intensivo. **Aprender, acolher e cuidar.**
 
-O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-interface` contém a reformulação visual para homologação. A versão anterior continua na `main` até a aprovação da publicação. Consulte o [guia da reformulação](docs/CTI-CONECTA-INTERFACE.md), a [auditoria da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
+O CTI Conecta 2.0 usa React, TypeScript, Vite, React Router e Cloudflare Workers. A branch `cti-conecta-interface-revisao` reúne a reformulação visual, o ícone oficial e a configuração do Worker `app` para homologação. A produção depende da aprovação da versão. Consulte o [guia da reformulação](docs/CTI-CONECTA-INTERFACE.md), a [auditoria da versão 2.0](docs/CTI-CONECTA-V2.md) e a [configuração de conta, banco e arquivos privados com Supabase](docs/CTI-CONECTA-V2-SUPABASE.md).
 
 ```sh
 npm ci
@@ -10,7 +10,7 @@ npm run dev
 npm test
 npm run typecheck
 npm run build
-npx wrangler deploy --dry-run --config wrangler.homologacao.jsonc
+npm run deploy:preview -- --dry-run
 ```
 
 O modo visitante funciona sem configuração externa. Login, sincronização e arquivos pessoais dependem do projeto Supabase configurado com as variáveis de `.env.example`. O acervo educacional continua sujeito a revisão clínica e institucional.

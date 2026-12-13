@@ -33,7 +33,7 @@ Apple Sign-In permanece uma integração futura. Caso seja configurado posterior
 
 ## 3. Build e ambiente Cloudflare
 
-Copie `.env.example` para `.env.local` no desenvolvimento. No Worker de homologação, configure estas variáveis no ambiente de build e reconstrua a branch de homologação.
+Copie `.env.example` para `.env.local` no desenvolvimento. Para o preview do Worker `app`, configure estas variáveis no build de homologação e verifique o escopo delas no Workers Builds. O build público funciona no modo visitante quando as variáveis de conta estão vazias.
 
 | Variável | Valor |
 | --- | --- |

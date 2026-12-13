@@ -14,6 +14,7 @@
     "typecheck": "tsc -b",
     "deploy": "wrangler deploy --config wrangler.jsonc",
     "deploy:check": "wrangler deploy --config wrangler.jsonc --dry-run",
+    "deploy:preview": "wrangler versions upload --config wrangler.jsonc",
     "test:e2e": "playwright test",
     "predev": "node scripts/prepare-pdf.mjs",
     "prebuild": "node scripts/prepare-pdf.mjs"
