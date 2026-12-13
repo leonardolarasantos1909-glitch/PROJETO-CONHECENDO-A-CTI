@@ -4,8 +4,8 @@ import {
   readAuthReturn,
   readRecoveryUser,
   saveRecoveryUser,
-  validAuthConfig,
 } from "./account-auth";
+import { validAuthConfig } from "./auth-config";
 
 function jwtFor(role: string) {
   return `e30.${btoa(JSON.stringify({ role })).replace(/=+$/, "")}.signature`;
