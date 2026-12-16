@@ -7,6 +7,7 @@ import {
   LibraryBig,
 } from "lucide-react";
 import "./v2-navigation.css";
+import { emergencyRoute } from "../emergency/emergency-routes";
 
 const tabs = [
   { route: "inicio", label: "Início", Icon: House, matches: ["inicio"] },
@@ -16,7 +17,7 @@ const tabs = [
     route: "estudos",
     label: "Estudos",
     Icon: GraduationCap,
-    matches: ["estudos", "evolucao", "avaliacao", "quiz", "cti-virtual", "primeiro-dia", "integracao"],
+    matches: ["estudos", "evolucao", "avaliacao", "quiz", "cti-virtual", "primeiro-dia", "integracao", emergencyRoute],
   },
   { route: "perfil", label: "Perfil", Icon: CircleUserRound, matches: ["perfil", "projeto"] },
 ];

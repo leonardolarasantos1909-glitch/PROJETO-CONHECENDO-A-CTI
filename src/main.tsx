@@ -62,6 +62,7 @@ import { pavTopic } from "./pav";
 import HomeSearch from "./HomeSearch";
 import { findAppPdf } from "./pdf-catalog";
 import { cartRoute, cartTitle } from "./features/crash-cart/cart-data";
+import { emergencyRoute, emergencyTitle } from "./features/emergency/emergency-routes";
 import {
   pathologyDictionaryHref,
   pathologyDictionaryRoute,
@@ -103,6 +104,7 @@ const V2Profile = lazy(() =>
 );
 const V2Search = lazy(() => import("./features/v2/V2Search"));
 const EmergencyStudy = lazy(() => import("./features/v2/EmergencyStudy"));
+const EmergencySection = lazy(() => import("./features/emergency/EmergencySection"));
 const VascularGuide = lazy(() => import("./features/vascular/VascularGuide"));
 const ProjectQr = lazy(() => import("./ProjectQr"));
 const Calculator = lazy(() => import("./features/calculator/Calculator"));
@@ -272,6 +274,7 @@ function App() {
       pesquisa: "Pesquisa global",
       calculadora: "Calculadora de enfermagem",
       biblioteca: "Biblioteca clínica",
+      [emergencyRoute]: emergencyTitle,
     },
   );
   const scaleFavorite = (id: string) => {
@@ -503,6 +506,8 @@ function App() {
                   Abrir calculadora
                 </button>
               </section>
+            ) : route === emergencyRoute ? (
+              <EmergencySection section={target} />
             ) : isRcpRoute && target === "estudos" ? (
               <EmergencyStudy />
             ) : [
