@@ -127,7 +127,7 @@ const VirtualCti = lazy(() =>
     default: m.VirtualCti,
   })),
 );
-const BookReader = lazy(() => import("./BookReader"));
+const PocketBook = lazy(() => import("./features/pocket-book/PocketBook"));
 const PdfReader = lazy(() => import("./PdfReader"));
 const NeuroGuide = lazy(() => import("./features/neuro/NeuroGuide"));
 const CardioGuide = lazy(() => import("./features/cardio/CardioGuide"));
@@ -252,7 +252,7 @@ function App() {
     } catch {}
     document.body.classList.toggle(
       "reading-mode",
-      ["pdf", "caderno"].includes(route),
+      route === "pdf",
     );
     return () => document.body.classList.remove("reading-mode");
   }, [route]);
@@ -334,7 +334,7 @@ function App() {
                     (route === "projeto"
                       ? "Sobre o projeto"
                       : route === "caderno"
-                        ? "Caderno digital"
+                        ? "Caderno de Bolso"
                         : route === "pdf"
                           ? "Documento em PDF"
                           : "Módulos")}
@@ -806,15 +806,11 @@ function App() {
                 </a>
                 <div className="eyebrow">LEITURA DIGITAL</div>
                 <h1 ref={title} tabIndex={-1} className="page-title">
-                  Caderno CTI Adulto
+                  Caderno de Bolso
                 </h1>
-                <p className="page-description">
-                  Uma página por vez. Deslize para os lados ou use os botões
-                  para continuar a leitura.
-                </p>
                 <FavoriteButton id="tool.caderno" />
                 <Suspense fallback={<p role="status">Preparando o leitor…</p>}>
-                  <BookReader />
+                  <PocketBook page={target} query={initialQuery} />
                 </Suspense>
               </>
             ) : route === "pdf" && pdfMaterial ? (

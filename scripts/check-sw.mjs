@@ -4,10 +4,11 @@ import { renderServiceWorker } from './build-sw.mjs';
 
 const ORIGIN = 'https://cti.example';
 const PDF_PATH = '/materiais/apostilas/material-teste.pdf';
+const BOOK_PATH = '/caderno/nativo/conteudo.json';
 const PDF_BYTES = new TextEncoder().encode('%PDF-1.7\nConteudo do material de teste.\n%%EOF');
 const pdfResponse = () => new Response(PDF_BYTES, { headers: { 'content-type': 'application/pdf', etag: '"pdf-1"', 'last-modified': 'Thu, 01 Oct 2026 12:00:00 GMT' } });
 
-function worker({ network = async () => pdfResponse(), failPut = false, failOpen = false } = {}) {
+function worker({ network = async () => pdfResponse(), failPut = false, failOpen = false, precache = {} } = {}) {
   const handlers = new Map();
   const stores = new Map();
   const calls = [];
@@ -21,7 +22,12 @@ function worker({ network = async () => pdfResponse(), failPut = false, failOpen
         const value = await response.arrayBuffer();
         entries.set(key, new Response(value, { status: response.status, headers: response.headers }));
       },
-      addAll: async files => calls.push({ precache: files }),
+      addAll: async files => {
+        calls.push({ precache: files });
+        for (const path of files) {
+          if (precache[path]) entries.set(ORIGIN + path, precache[path].clone());
+        }
+      },
     };
   };
   const context = vm.createContext({
@@ -34,7 +40,7 @@ function worker({ network = async () => pdfResponse(), failPut = false, failOpen
     },
     fetch: async request => { calls.push({ request }); return network(request); },
   });
-  vm.runInContext(renderServiceWorker({ version: 'test', files: ['/index.html'], apostilas: [PDF_PATH] }), context);
+  vm.runInContext(renderServiceWorker({ version: 'test', files: ['/index.html', ...Object.keys(precache)], apostilas: [PDF_PATH] }), context);
   return {
     calls, stores,
     async install() {
@@ -73,6 +79,17 @@ for (const path of ['/api/private', '/auth/v1/user', '/storage/v1/object/sign/pr
   assert.equal(await sample.get({ path }), undefined, `Pedido privado deve passar fora do service worker: ${path}`);
 }
 assert.equal(await sample.get({ headers: { Authorization: 'Bearer test' } }), undefined, 'Pedidos autenticados não passam pelo cache.');
+const book = worker({
+  network: async () => { throw new TypeError('Offline'); },
+  precache: { [BOOK_PATH]: Response.json({ pages: [{ number: 96 }] }) },
+});
+await book.install();
+assert.deepEqual((await book.get({ path: BOOK_PATH })).bytes,
+  new TextEncoder().encode('{"pages":[{"number":96}]}'),
+  'O Caderno nativo deve usar o conteúdo armazenado no cache de instalação.');
+assert.equal((await book.get({ path: BOOK_PATH, headers: { Authorization: 'Bearer test' } })),
+  undefined, 'A autorização deve ser respeitada também em caminhos públicos.');
+assert.equal(book.calls.filter(call => call.request).length, 0);
 const rangeCases = [
   ['bytes=0-4', 206, 0, 4],
   ['bytes=6-', 206, 6, PDF_BYTES.length - 1],
@@ -145,4 +162,4 @@ assert.match(new TextDecoder().decode(missing.bytes), /Conecte-se/);
 const unlisted = worker();
 await unlisted.get({ path: '/materiais/apostilas/fora-da-lista.pdf' });
 assert.equal(unlisted.stores.has('cti-test-apostilas'), false, 'O cache sob demanda deve respeitar a allowlist.');
-console.log('Service worker OK: Range/If-Range, cache completo sob demanda, leitura offline, allowlist e falhas de armazenamento.');
+console.log('Service worker OK: Range/If-Range, cache completo sob demanda, Caderno e apostilas offline, allowlist e falhas de armazenamento.');
