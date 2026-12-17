@@ -28,7 +28,7 @@ export const learningMaterials: LearningMaterial[] = [
   {
     id: 'caderno-digital',
     title: 'Caderno CTI Adulto',
-    description: 'Leia uma página por vez e deslize para os lados, como um livro. Use os botões ou o índice para navegar.',
+    description: 'Consulte as 96 páginas do Caderno de Bolso com busca, índice e acompanhamento da leitura.',
     href: '/materiais/caderno-cti-adulto-digital.pdf',
     originalFilename: 'Caderno_CTI_Adulto_App_A4_Sem_Furos.pdf',
     pages: 96,

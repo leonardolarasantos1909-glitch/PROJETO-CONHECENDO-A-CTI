@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 
 const APOSTILAS_DIRECTORY = '/materiais/apostilas/';
 const APOSTILAS_MANIFEST = `${APOSTILAS_DIRECTORY}integridade.json`;
+const NATIVE_BOOK = '/caderno/nativo/conteudo.json';
 
 async function listFiles(directory) {
   let entries;
@@ -177,7 +178,7 @@ export async function buildServiceWorker() {
     '/icon.svg', '/favicon.ico', '/apple-touch-icon.png',
     '/icon-192.png', '/icon-512.png', '/icon-1024.png',
     '/icon-maskable-192.png', '/icon-maskable-512.png',
-    ...assets, ...materials, ...cartMaterials, ...book, ...apostilas.manifest,
+    ...assets, ...materials, ...cartMaterials, ...book, NATIVE_BOOK, ...apostilas.manifest,
   ];
   const hash = createHash('sha256');
   // Changes to a PDF also invalidate its on-demand cache, without precaching it.

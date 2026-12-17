@@ -137,9 +137,9 @@ const entries: SearchEntry[] = [
     href: '#favoritos', aliases: ['favoritos', 'favorito', 'conteúdos salvos'], body: '',
   },
   {
-    id: 'tool.caderno', title: 'Caderno digital', kind: 'Ferramenta',
-    description: 'Leia o Caderno CTI Adulto no aplicativo, uma página por vez.',
-    href: '#caderno', aliases: ['livro', 'caderno CTI Adulto', 'ler caderno', 'continuar leitura'], body: learningMaterials[0].description,
+    id: 'tool.caderno', title: 'Caderno de Bolso', kind: 'Ferramenta',
+    description: 'Pesquise e leia as 96 páginas nativas do Caderno CTI Adulto.',
+    href: '#caderno', aliases: ['livro', 'caderno CTI Adulto', 'caderno digital', 'ler caderno', 'continuar leitura'], body: learningMaterials[0].description,
   },
   ...learningMaterials.map(material => ({
     id: `material.${material.id}`,

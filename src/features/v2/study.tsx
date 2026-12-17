@@ -13,6 +13,8 @@ const allowedKinds: ReadonlySet<string> = new Set(studyKinds);
 const localStatus = "Local neste dispositivo";
 const emptyRows: ReadonlyMap<string, StudyRecord> = new Map();
 const freshStudyClock = (now = Date.now()): StudyClock => ({ sampledAt: now, allowedUntil: now, uncommitted: 0 });
+export const pocketBookRecordPrefix = "caderno-nativo/";
+type PocketBookRecordKind = Extract<StudyKind, "visit" | "completion" | "favorite" | "settings" | "note">;
 
 export type StudyGoals = { dailyMinutes: number; weeklyMinutes: number; monthlyModules: number; weeklyQuestions: number; reviewDate: string };
 export const emptyStudyGoals: StudyGoals = { dailyMinutes: 0, weeklyMinutes: 0, monthlyModules: 0, weeklyQuestions: 0, reviewDate: "" };
@@ -58,6 +60,9 @@ type StudyContextValue = ReturnType<typeof summarizeStudy> & {
   notes: { id: string; title: string; body: string; date: string }[];
   saveNote(title: string, body: string, id?: string): void;
   deleteNote(id: string): void;
+  pocketBookScope: string | null;
+  pocketBookRecords: StudyRecord[];
+  writePocketBookRecord(kind: PocketBookRecordKind, key: string, data: StudyData | null, toggle?: boolean): boolean;
   clearLocal(): Promise<void>;
   exportLearning(): { records: Omit<RemoteStudyRecord, "version">[] };
   importGuest(): Promise<number>;
@@ -107,6 +112,15 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
     const previous = current.rows.get(keyOf({ kind, key }));
     commit(localRow(current.scope, kind, key, data, previous));
   }, [commit]);
+
+  const writePocketBookRecord = useCallback((kind: PocketBookRecordKind, key: string, data: StudyData | null, toggle = false) => {
+    const current = snapshot.current;
+    if (!scope || current.scope !== scope || wantedScope.current !== scope || !current.ready) return false;
+    const recordKey = `${pocketBookRecordPrefix}${key}`;
+    const previous = current.rows.get(keyOf({ kind, key: recordKey }));
+    write(kind, recordKey, toggle && previous && !previous.tombstone ? null : data);
+    return true;
+  }, [scope, write]);
 
   useEffect(() => {
     if (typeof BroadcastChannel === "undefined") return;
@@ -183,12 +197,26 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
     syncingScope.current = owner;
     setSync("Sincronizando");
     try {
-      for (const attempt of [...current.rows.values()].filter(({ pending, conflict }) => pending && !conflict)) {
+      const pendingWrites = [...current.rows.values()].filter(({ pending, conflict }) => pending && !conflict);
+      let pocketBookAuthorization: string | undefined;
+      if (pendingWrites.some(({ key }) => key.startsWith(pocketBookRecordPrefix))) {
+        const { data: { session }, error } = await client.auth.getSession();
         if (!isCurrent()) return;
-        const { data, error } = await client.rpc("put_learning_record", {
+        if (error || session?.user.id !== owner) throw new Error("Sessão de sincronização indisponível");
+        // The RPC uses the bearer token as the owner. Bind the Caderno writes
+        // to this account even if the browser changes sessions mid-sync.
+        pocketBookAuthorization = `Bearer ${session.access_token}`;
+      }
+      for (const attempt of pendingWrites) {
+        if (!isCurrent()) return;
+        const request = client.rpc("put_learning_record", {
           p_kind: attempt.kind, p_key: attempt.key, p_data: attempt.data,
           p_tombstone: attempt.tombstone, p_expected_version: attempt.version,
-        }).maybeSingle();
+        });
+        if (pocketBookAuthorization && attempt.key.startsWith(pocketBookRecordPrefix)) {
+          request.setHeader("Authorization", pocketBookAuthorization);
+        }
+        const { data, error } = await request.maybeSingle();
         if (error) throw error;
         const accepted = parseRemote(data);
         const latest = current.rows.get(keyOf(attempt));
@@ -297,11 +325,14 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
   const theme = rows.get(keyOf({ kind: "settings", key: "theme" }))?.data?.value;
   const goals = goalsFrom(rows.get(keyOf({ kind: "goal", key: "study-targets" }))?.data);
   const favoriteIds = rowList.filter(({ kind, tombstone, key }) => kind === "favorite" && !tombstone && favoriteKeys.has(key)).map(({ key }) => key);
-  const notes = rowList.filter(({ kind, tombstone }) => kind === "note" && !tombstone).map(({ key, data, updated_at }) => ({ id: key, title: textOf(data?.title), body: textOf(data?.body), date: updated_at })).sort((a, b) => b.date.localeCompare(a.date));
+  const notes = rowList.filter(({ kind, key, tombstone }) => kind === "note" && !tombstone && !key.startsWith(pocketBookRecordPrefix)).map(({ key, data, updated_at }) => ({ id: key, title: textOf(data?.title), body: textOf(data?.body), date: updated_at })).sort((a, b) => b.date.localeCompare(a.date));
 
   const store: StudyContextValue = {
     ...summary, ready, durable, syncStatus, lastSync, signedIn: Boolean(user), conflicts,
     goalMinutes: goals.dailyMinutes, goals, notes, favoriteIds,
+    pocketBookScope: ready ? scope : null,
+    pocketBookRecords: rowList.filter(({ key, tombstone }) => !tombstone && key.startsWith(pocketBookRecordPrefix)),
+    writePocketBookRecord,
     observe,
     toggleComplete(href) {
       const item = studyItem(href);
@@ -324,6 +355,7 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
     setThemePreference(preference) { write("settings", "theme", { value: preference }); },
     setGoals(value) { write("goal", "study-targets", value); },
     saveNote(title, body, id) {
+      if (id?.startsWith(pocketBookRecordPrefix)) return;
       const safeTitle = title.trim().slice(0, 120);
       const safeBody = body.trim().slice(0, 6000);
       if (safeTitle && safeBody) write("note", id ?? crypto.randomUUID(), { title: safeTitle, body: safeBody });

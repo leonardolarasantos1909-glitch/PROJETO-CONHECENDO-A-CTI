@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import HomeSearch from "../../HomeSearch";
 import { normalizeSearch, type SearchResult } from "../../search";
+import { loadPocketBook, pocketBookHref, searchPocketBook } from "../pocket-book/pocket-book-model";
 import { useV2Account } from "./account";
 
 export default function V2Search({
@@ -17,6 +18,7 @@ export default function V2Search({
     query: string;
     results: SearchResult[];
   }>();
+  const [pocketBook, setPocketBook] = useState<{ query: string; results: SearchResult[] }>();
   const [personal, setPersonal] = useState<{
     owner: string;
     query: string;
@@ -50,6 +52,26 @@ export default function V2Search({
     return () => {
       active = false;
     };
+  }, [normalized]);
+
+  useEffect(() => {
+    if (normalized.length < 2) return;
+    let active = true;
+    void loadPocketBook()
+      .then((book) => {
+        if (!active) return;
+        const results: SearchResult[] = searchPocketBook(book, normalized).slice(0, 8)
+          .map(({ page, title, snippet }) => ({
+            id: `pocket-book.page.${page}`,
+            title,
+            description: `Caderno de Bolso · Página ${page}${snippet ? ` · ${snippet}` : ""}`,
+            kind: "Assunto",
+            href: pocketBookHref(page, normalized),
+          }));
+        setPocketBook({ query: normalized, results });
+      })
+      .catch(() => {});
+    return () => { active = false; };
   }, [normalized]);
 
   useEffect(() => {
@@ -94,6 +116,7 @@ export default function V2Search({
   const extras = [
     ...(medicines?.query === normalized ? medicines.results : []),
     ...(ownResults?.results ?? []),
+    ...(pocketBook?.query === normalized ? pocketBook.results : []),
   ];
   return (
     <>
