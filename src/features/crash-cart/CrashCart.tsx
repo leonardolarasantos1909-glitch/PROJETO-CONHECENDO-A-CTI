@@ -16,6 +16,7 @@ import { CartChecklist } from "./CartChecklist";
 import { CartDiagram } from "./CartDiagram";
 import { CartStudy } from "./CartStudy";
 import { CartTraining } from "./CartTraining";
+import { pcrStudyHref, pcrStudyTitle } from "../emergency/emergency-routes";
 import {
   cartItems,
   cartPhotoHref,
@@ -175,6 +176,9 @@ export default function CrashCart({
           {cartTitle}
         </h1>
         <p>Consulta e treinamento em parada cardiorrespiratória</p>
+        <a href={pcrStudyHref} className="crash-cart-back">
+          <BookOpen size={17} aria-hidden="true" /> {pcrStudyTitle}
+        </a>
       </header>
       <nav
         className="crash-cart-tabs"

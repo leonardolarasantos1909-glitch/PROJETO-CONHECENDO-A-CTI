@@ -1,5 +1,6 @@
 import { Activity, ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, ClipboardCheck, HeartPulse, Siren } from "lucide-react";
 import { cartRoute, cartTitle } from "../crash-cart/cart-data";
+import { emergencyHref, emergencyTitle, pcrStudyHref, pcrStudyTitle } from "../emergency/emergency-routes";
 import "./emergency-study.css";
 
 const groups = [
@@ -7,6 +8,8 @@ const groups = [
     title: "Diretrizes e revisão",
     Icon: BookOpen,
     links: [
+      [emergencyTitle, emergencyHref],
+      [pcrStudyTitle, pcrStudyHref],
       ["Diretrizes e algoritmos de RCP · AHA 2025", "https://professional.heart.org/en/science-news/2025-aha-guidelines-for-cpr-and-ecc"],
       ["Reconhecimento da PCR, suporte básico e compressões", `${cartRoute}/revisao`],
       ["Suporte avançado, atribuições da equipe e desfibrilação", "#cardio/emergencias"],

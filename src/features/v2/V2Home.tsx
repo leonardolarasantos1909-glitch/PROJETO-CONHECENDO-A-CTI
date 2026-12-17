@@ -9,6 +9,7 @@ import {
 import { useFavorites } from "../../Favorites";
 import { findFavorites } from "../../favorites";
 import { visitorFolder } from "../../materials";
+import { emergencyHref, emergencyTitle } from "../emergency/emergency-routes";
 import { useV2Account } from "./account";
 import { ProfileAvatar } from "./V2ProfilePhoto";
 import { useV2Study } from "./study";
@@ -37,6 +38,7 @@ const featured = [
   { title: "CTI Área 3", description: "Nefrologia e isolamentos", href: "#area-3", Icon: Droplet, tone: "plum" },
   { title: "CTI Neuro", description: "Cuidados neurointensivos", href: "#neuro", Icon: Brain, tone: "slate" },
   { title: "CTI Cardio", description: "Monitorização cardiovascular", href: "#cardio", Icon: HeartPulse, tone: "ruby" },
+  { title: emergencyTitle, description: "IOT, PCR e treinamento", href: emergencyHref, Icon: HeartPulse, tone: "ruby" },
   { title: "Rotinas assistenciais", description: "Cuidados do plantão", href: "#rotinas", Icon: ClipboardList, tone: "slate" },
   { title: "Segurança do paciente", description: "Boas práticas no cuidado", href: "#acolhimento/seguranca-e-primeiro-dia", Icon: ShieldCheck, tone: "plum" },
 ] as const;

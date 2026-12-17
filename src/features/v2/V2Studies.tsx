@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { FavoriteButton } from "../../Favorites";
 import { cartRoute } from "../crash-cart/cart-data";
+import { emergencyHref } from "../emergency/emergency-routes";
 import { searchContent, searchIndex } from "../../search";
 import { categoryOf, studyCatalog } from "./study-records";
 import { StudyCompletion, useV2Study } from "./study";
@@ -19,7 +20,7 @@ import "./v2-study.css";
 import "./v2-study-hub.css";
 
 const modules = [
-  { title: "CTI Adulto", href: "#caderno", routes: ["#acolhimento", "#caderno"] },
+  { title: "CTI Adulto", href: "#caderno", routes: ["#acolhimento", "#caderno", emergencyHref] },
   { title: "CTI Neuro", href: "#neuro", routes: ["#neuro"] },
   { title: "CTI Cardio", href: "#cardio", routes: ["#cardio"] },
   { title: "CTI Área 3", href: "#area-3", routes: ["#area-3"] },
@@ -28,7 +29,7 @@ const modules = [
 const pathways = [
   ["Farmacologia intensiva", "#cardio/medicamentos"],
   ["Medicamentos e diluição", "#diluicao"],
-  ["Urgência e emergência", "#rcp/carrinho/revisao"],
+  ["Urgência e emergência", emergencyHref],
   ["Hemodiálise e terapias contínuas", "#area-3/terapias"],
   ["Monitorização hemodinâmica", "#cardio/hemodinamica"],
   ["Ventilação mecânica", "#equipamentos/ventilador-mecanico"],

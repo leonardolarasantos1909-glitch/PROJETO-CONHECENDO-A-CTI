@@ -1,3 +1,7 @@
+import {
+  emergencyHref, emergencyTitle, iotHref, iotTitle, pcrStudyHref, pcrStudyTitle,
+} from "../emergency/emergency-routes";
+
 const neuro = [
   ["avaliacao", "Avaliação neurológica", "Consciência, pupilas, resposta motora e linguagem"],
   ["dispositivos", "Dispositivos e monitorização", "DVE, DVP, PIC, PPC e EEG"],
@@ -41,7 +45,7 @@ const emergency = [
   ["carrinho/atlas", "Atlas do carrinho de parada", "Inventário ilustrado e dispositivos por compartimento"],
 ];
 
-export const studySectionEntries = Object.entries({ neuro, cardio, rcp: emergency }).flatMap(([module, sections]) =>
+const specialtyEntries = Object.entries({ neuro, cardio, rcp: emergency }).flatMap(([module, sections]) =>
   sections.map(([slug, title, description]) => ({
     id: `section.${module}.${slug.replaceAll("/", ".")}`,
     href: `#${module}/${slug}`,
@@ -50,3 +54,19 @@ export const studySectionEntries = Object.entries({ neuro, cardio, rcp: emergenc
     description,
   })),
 );
+
+export const studySectionEntries = [
+  ...specialtyEntries,
+  {
+    id: "section.urgencia-emergencia", href: emergencyHref, kind: "Assunto" as const, title: emergencyTitle,
+    description: "IOT e PCR no CTI Adulto, com materiais, funções de enfermagem e treinamento.",
+  },
+  {
+    id: "section.urgencia-emergencia.iot", href: iotHref, kind: "Assunto" as const, title: iotTitle,
+    description: "Intubação, via aérea, TOT, capnografia, medicamentos e bandeja de identificação.",
+  },
+  {
+    id: "section.urgencia-emergencia.pcr", href: pcrStudyHref, kind: "Assunto" as const, title: pcrStudyTitle,
+    description: "AHA 2025, ritmos chocáveis e não chocáveis, 5 Hs e 5 Ts, casos e reposição do carrinho.",
+  },
+];

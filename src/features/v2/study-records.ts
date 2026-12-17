@@ -84,6 +84,7 @@ const baseCategory: Record<string, string> = {
   glossario: "Siglário",
   clinica: "Dicionário de Patologias",
   rcp: "Urgência e emergência",
+  "urgencia-emergencia": "Urgência e emergência",
   "acessos-vasculares": "Acessos vasculares",
   "isolamento-contato": "Controle de infecções",
 };

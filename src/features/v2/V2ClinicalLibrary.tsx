@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { FavoriteButton, useFavorites } from "../../Favorites";
 import { normalizeSearch, searchContent, searchIndex, type SearchResult } from "../../search";
+import { emergencyHref, emergencyTitle } from "../emergency/emergency-routes";
 import "./v2-library.css";
 
 const sections = [
@@ -38,7 +39,7 @@ const sections = [
   { id: "isolamentos", title: "Isolamentos", href: "#area-3/precaucoes", routes: ["#area-3/precaucoes", "#isolamento-contato", "#area-3/biosseguranca"], Icon: ShieldPlus },
   { id: "seguranca", title: "Segurança do paciente", href: "#acolhimento/seguranca-e-primeiro-dia", routes: ["#acolhimento", "#rotinas/administracao-segura-de-medicamentos", "#primeiro-dia", "#isolamento-contato"], Icon: ShieldCheck },
   { id: "rotinas", title: "Rotinas de enfermagem", href: "#rotinas", routes: ["#rotinas", "#registros", "#integracao"], Icon: ClipboardList },
-  { id: "urgencia", title: "PCR e emergências", href: "#rcp/estudos", routes: ["#rcp", "#cardio/emergencias"], Icon: HeartPulse },
+  { id: "urgencia", title: emergencyTitle, href: emergencyHref, routes: [emergencyHref, "#rcp", "#cardio/emergencias"], Icon: HeartPulse },
   { id: "pdf", title: "Cadernos e apostilas", href: "#biblioteca", routes: ["#biblioteca", "#caderno"], Icon: FolderClosed },
 ] as const;
 
