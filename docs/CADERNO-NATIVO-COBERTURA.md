@@ -27,11 +27,6 @@ A validade clínica e a disponibilidade atual dos sites externos precisam de rev
 institucional própria. Para conferir novamente com PyMuPDF 1.26.6 instalado, execute
 `python scripts/extract-caderno-native.py --check`.
 
-A verificação no navegador percorreu as 96 rotas em uma tela de 375 px e
-conferiu a presença dos blocos de texto, a ordem e o conteúdo das células e
-a largura do leitor. Os testes Playwright incluem navegação em desktop e
-celular, pesquisa, persistência do visitante e abertura offline após o cache da PWA.
-
 | Página no PDF | Capítulo | Linhas conferidas | Quadros | Links do PDF | Observação |
 | ---: | --- | ---: | ---: | ---: | --- |
 | 1 | Caderno de Bolso CTI - Téc. Enfermagem | 3 | 0 | 0 | Sem divergência textual. |
