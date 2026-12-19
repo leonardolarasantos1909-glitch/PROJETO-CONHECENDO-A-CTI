@@ -36,7 +36,7 @@ test("início reformulado mantém os atalhos clínicos e oferece PCR no centro d
   const dock = dockOf(page);
   await expect(dock).toBeVisible();
   await expect(dock).toHaveCSS("position", "fixed");
-  const destinations = [["Início", "#inicio"], ["Biblioteca", "#biblioteca"], ["PCR", "#rcp"], ["Estudos", "#estudos"], ["Perfil", "#perfil"]];
+  const destinations = [["Início", "#inicio"], ["Estudar", "#estudos"], ["Plantão", "#plantao"], ["Simular", "#simular"], ["Perfil", "#perfil"], ["PCR", "#rcp"]];
   await expect(dock.getByRole("link")).toHaveText(destinations.map(([name]) => name));
   for (const [name, href] of destinations) {
     await expect(tab(page, name)).toHaveAttribute("href", href);
@@ -103,7 +103,7 @@ test("estudo concluído atualiza o progresso e é retomado depois de recarregar"
     .getByRole("progressbar", { name: "Conteúdos concluídos" });
   await page.goto("/");
   await expect(progress).toHaveJSProperty("value", 0);
-  await tab(page, "Estudos").click();
+  await tab(page, "Estudar").click();
   await expect(page.getByRole("heading", { name: "Estudos", exact: true })).toBeVisible();
   await page.getByRole("region", { name: "Áreas e conteúdos" })
     .getByRole("link", { name: /^CTI Neuro\b/ }).click();
@@ -124,9 +124,9 @@ test("estudo concluído atualiza o progresso e é retomado depois de recarregar"
 
 test("visitante consulta arquivos públicos e continua sem cadastro", async ({ page }) => {
   await page.goto("/");
-  await tab(page, "Biblioteca").click();
+  await page.getByRole("region", { name: "Acessos rápidos" }).getByRole("link", { name: "Biblioteca", exact: true }).click();
   await expect(page).toHaveURL(/#biblioteca$/);
-  await expect(tab(page, "Biblioteca")).toHaveAttribute("aria-current", "page");
+  await expect(tab(page, "Estudar")).toHaveAttribute("aria-current", "page");
   await expect(page.getByRole("heading", { name: "Biblioteca", exact: true })).toBeVisible();
   await page.getByRole("link", { name: "Meus arquivos", exact: true }).click();
   await expect(page.getByRole("heading", { name: "Arquivos", exact: true })).toBeVisible();
@@ -171,7 +171,8 @@ test("Biblioteca combina pesquisa, categoria e favoritos do visitante", async ({
   await expect(favorites).toHaveAttribute("aria-pressed", "true");
   await expect(result).toBeVisible();
   await expect(page.getByRole("link", { name: "PICC", exact: true })).toHaveCount(0);
-  await tab(page, "Biblioteca").click();
+  await page.getByLabel("Menu", { exact: true }).click();
+  await page.getByRole("navigation", { name: "Mais atalhos" }).getByRole("link", { name: "Biblioteca", exact: true }).click();
   await expect(page).toHaveURL(/#biblioteca$/);
   await page.reload();
   await favorites.click();

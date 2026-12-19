@@ -252,6 +252,13 @@ export default function Area3Guide({
               ))}
             </ul>
           </nav>
+          {(section === "nefrologia" || section === "terapias") && (
+            <nav className="area3-nav" aria-label="Ferramentas complementares">
+              <a className="secondary" href="#plantao/exames">Central de Exames</a>
+              <a className="secondary" href="#plantao/anotacoes/procedimentos">Treinar registros</a>
+              <a className="secondary" href="#plantao/round">Round multidisciplinar</a>
+            </nav>
+          )}
           {section === "nefrologia" && (
             <Area3Renal key={routeKey} item={item} />
           )}

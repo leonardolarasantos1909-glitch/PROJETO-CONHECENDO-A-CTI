@@ -4,22 +4,18 @@ import {
   GraduationCap,
   HeartPulse,
   House,
-  LibraryBig,
+  Activity,
+  Stethoscope,
 } from "lucide-react";
 import "./v2-navigation.css";
 import { emergencyRoute } from "../emergency/emergency-routes";
 
 const tabs = [
   { route: "inicio", label: "Início", Icon: House, matches: ["inicio"] },
-  { route: "biblioteca", label: "Biblioteca", Icon: LibraryBig, matches: [] },
-  { route: "rcp", label: "PCR", Icon: HeartPulse, matches: ["rcp"] },
-  {
-    route: "estudos",
-    label: "Estudos",
-    Icon: GraduationCap,
-    matches: ["estudos", "evolucao", "avaliacao", "quiz", "cti-virtual", "primeiro-dia", "integracao", emergencyRoute],
-  },
-  { route: "perfil", label: "Perfil", Icon: CircleUserRound, matches: ["perfil", "projeto"] },
+  { route: "estudos", label: "Estudar", Icon: GraduationCap, matches: ["estudos", "evolucao", "avaliacao", "biblioteca", "caderno", "pdf", "glossario", "clinica", emergencyRoute] },
+  { route: "plantao", label: "Plantão", Icon: Stethoscope, matches: ["plantao", "rcp", "calculadora", "escalas", "diluicao", "primeiro-dia", "integracao"] },
+  { route: "simular", label: "Simular", Icon: Activity, matches: ["simular", "quiz", "cti-virtual"] },
+  { route: "perfil", label: "Perfil", Icon: CircleUserRound, matches: ["perfil", "projeto", "arquivos"] },
 ];
 
 function PCRButton({ active }: { active: boolean }) {
@@ -38,15 +34,13 @@ function PCRButton({ active }: { active: boolean }) {
 }
 
 export function V2Navigation({ route }: { route: string }) {
-  const activeTab = tabs.find(({ matches }) => matches.includes(route))?.route ?? "biblioteca";
+  const activeTab = tabs.find(({ matches }) => matches.includes(route))?.route ?? "estudos";
 
   return (
     <nav className="v2-dock" aria-label="Navegação principal">
       {tabs.map(({ route: target, label, Icon }) => {
-        const active = target === activeTab;
-        return target === "rcp" ? (
-          <PCRButton key={target} active={active} />
-        ) : (
+        const active = target === activeTab && route !== "rcp";
+        return (
           <a
             key={target}
             className="v2-dock-link"
@@ -60,6 +54,7 @@ export function V2Navigation({ route }: { route: string }) {
           </a>
         );
       })}
+      <PCRButton active={route === "rcp"} />
     </nav>
   );
 }

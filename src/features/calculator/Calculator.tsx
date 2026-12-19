@@ -6,6 +6,7 @@ const modes: Record<string, { label: string; fields: string[] }> = {
     fields: ["Primeiro valor", "Segundo valor"],
   },
   pam: { label: "PAM estimada", fields: ["PAS (mmHg)", "PAD (mmHg)"] },
+  pf: { label: "Relação PaO₂/FiO₂", fields: ["PaO₂ do cenário (mmHg)", "FiO₂ do cenário (%)"] },
   balance: {
     label: "Balanço hídrico",
     fields: ["Entradas (mL)", "Saídas (mL)"],

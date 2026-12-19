@@ -54,6 +54,8 @@ type StudyContextValue = ReturnType<typeof summarizeStudy> & {
   recordQuiz(correct: boolean): void;
   themePreference?: StudyTheme;
   setThemePreference(preference: StudyTheme): void;
+  plantaoShortcuts: readonly string[];
+  setPlantaoShortcuts(ids: string[]): void;
   goalMinutes: number;
   goals: StudyGoals;
   setGoals(value: StudyGoals): void;
@@ -323,13 +325,17 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
   const syncStatus = !online ? "Offline" : !user ? localStatus : sync === "Sincronizando" || sync === "Erro de sincronização" ? sync : conflicts.length ? "Conflitos para revisar" : pending || !lastSync ? "Alterações pendentes" : "Sincronizado";
   const summary = summarizeStudy(rowList);
   const theme = rows.get(keyOf({ kind: "settings", key: "theme" }))?.data?.value;
+  const shortcutData = rows.get(keyOf({ kind: "settings", key: "plantao-shortcuts" }))?.data?.ids;
+  const plantaoShortcuts = Array.isArray(shortcutData)
+    ? shortcutData.filter((id): id is string => typeof id === "string")
+    : ["anotacoes", "sbar", "escalas", "calculadora"];
   const goals = goalsFrom(rows.get(keyOf({ kind: "goal", key: "study-targets" }))?.data);
   const favoriteIds = rowList.filter(({ kind, tombstone, key }) => kind === "favorite" && !tombstone && favoriteKeys.has(key)).map(({ key }) => key);
   const notes = rowList.filter(({ kind, key, tombstone }) => kind === "note" && !tombstone && !key.startsWith(pocketBookRecordPrefix)).map(({ key, data, updated_at }) => ({ id: key, title: textOf(data?.title), body: textOf(data?.body), date: updated_at })).sort((a, b) => b.date.localeCompare(a.date));
 
   const store: StudyContextValue = {
     ...summary, ready, durable, syncStatus, lastSync, signedIn: Boolean(user), conflicts,
-    goalMinutes: goals.dailyMinutes, goals, notes, favoriteIds,
+    goalMinutes: goals.dailyMinutes, goals, notes, favoriteIds, plantaoShortcuts,
     pocketBookScope: ready ? scope : null,
     pocketBookRecords: rowList.filter(({ key, tombstone }) => !tombstone && key.startsWith(pocketBookRecordPrefix)),
     writePocketBookRecord,
@@ -352,6 +358,7 @@ export function V2StudyProvider({ children }: { children: ReactNode }) {
       write("quiz", crypto.randomUUID(), { correct, day: dayOf(now), at: now });
     },
     themePreference: theme === "system" || theme === "light" || theme === "dark" ? theme : undefined,
+    setPlantaoShortcuts(ids) { write("settings", "plantao-shortcuts", { ids: [...new Set(ids)].slice(0, 24) }); },
     setThemePreference(preference) { write("settings", "theme", { value: preference }); },
     setGoals(value) { write("goal", "study-targets", value); },
     saveNote(title, body, id) {

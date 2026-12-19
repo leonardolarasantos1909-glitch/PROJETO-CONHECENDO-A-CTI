@@ -23,6 +23,12 @@ describe("Cálculos e validações", () => {
     expect(calculate("urine", ["140", "70", "2"]).value).toBe(1);
     expect(() => calculate("pam", ["60", "120"])).toThrow();
   });
+  it("usa FiO₂ em percentual na relação PaO₂/FiO₂", () => {
+    expect(calculate("pf", ["80", "40"])).toMatchObject({ value: 200, unit: "mmHg" });
+    for (const percent of ["", "0", "0,4", "20,9", "101"]) {
+      expect(() => calculate("pf", ["80", percent])).toThrow();
+    }
+  });
   it("distingue efluente normalizado de remoção líquida estimada", () => {
     expect(calculate("crrt", ["1600", "80"])).toMatchObject({
       value: 20,

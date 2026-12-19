@@ -336,6 +336,9 @@ export default function NeuroGuide({
               responsável pelo CTI Neuro.
             </p>
             <SectionContent section={current} />
+            {current.id === "escalas" && <p><a className="secondary" href="#plantao/padis">Central PADIS</a></p>}
+            {current.id === "checklist" && <p><a className="secondary" href="#plantao/admissao">Treinar admissão</a></p>}
+            {current.id === "registros" && <p><a className="secondary" href="#plantao/anotacoes">Central de Anotações</a></p>}
             {related.length > 0 && (
               <div className="neuro-content">
                 <h3>Conteúdos relacionados</h3>

@@ -90,6 +90,7 @@ const V2ClinicalLibrary = lazy(() =>
     default: m.V2ClinicalLibrary,
   })),
 );
+const ExpansionHub = lazy(() => import("./features/expansion/ExpansionHub"));
 const V2Studies = lazy(() =>
   import("./features/v2/V2Studies").then((m) => ({ default: m.V2Studies })),
 );
@@ -267,6 +268,8 @@ function App() {
       favoritos: "Meus favoritos",
       "isolamento-contato": "Isolamento de Contato",
       estudos: "Estudos",
+      plantao: "Plantão",
+      simular: "Simular",
       avaliacao: "Minha evolução",
       evolucao: "Minha evolução",
       arquivos: "Arquivos",
@@ -470,6 +473,8 @@ function App() {
                   </>
                 )}
               </>
+            ) : route === "plantao" || route === "simular" ? (
+              <ExpansionHub route={route} section={target} subpage={item} />
             ) : route === "estudos" ? (
               <V2Studies />
             ) : route === "evolucao" || route === "avaliacao" ? (
@@ -608,6 +613,7 @@ function App() {
                   <FavoriteButton id={`module.${module.id}`} />
                 </div>
                 <p className="page-description">{module.description}</p>
+                {route === "registros" && <a className="secondary" href="#plantao/anotacoes">Abrir Central de Anotações</a>}
                 {route === "acolhimento" && (
                   <div className="tool-actions">
                     <a className="button" href="#primeiro-dia">

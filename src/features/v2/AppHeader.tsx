@@ -3,6 +3,8 @@ import { useLocation } from "react-router-dom";
 import { useV2Theme } from "./theme";
 
 const menuLinks = [
+  ["Biblioteca", "#biblioteca"],
+  ["Central de Anotações", "#plantao/anotacoes"],
   ["Módulos", "#modulos"],
   ["Escalas clínicas", "#escalas"],
   ["Diluição", "#diluicao"],

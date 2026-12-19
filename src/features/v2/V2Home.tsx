@@ -6,6 +6,7 @@ import {
   Languages, Pill, Search, ShieldCheck, Stethoscope, Syringe, Waypoints,
   type LucideIcon,
 } from "lucide-react";
+import { ExpansionLinks } from "../expansion/links";
 import { useFavorites } from "../../Favorites";
 import { findFavorites } from "../../favorites";
 import { visitorFolder } from "../../materials";
@@ -195,6 +196,14 @@ export function V2Home({ onCalculator }: { onCalculator: (mode: string) => void 
       <HomeGreeting />
       <div className="cti-home-body">
         <div className="cti-home-content">
+          <section className="cti-home-areas" aria-labelledby="home-areas-title">
+            <div className="cti-home-heading"><h2 id="home-areas-title">Ambientes CTI Conecta</h2></div>
+            <ExpansionLinks items={[
+              { title: "Study", href: "#estudos", detail: "Biblioteca, especialidades e progresso de estudo." },
+              { title: "Plantão", href: "#plantao", detail: "Anotações, cálculos, comunicação e checklists." },
+              { title: "Simulator", href: "#simular", detail: "Casos fictícios e treinamento interativo." },
+            ]} />
+          </section>
           <section aria-labelledby="home-quick-title">
             <div className="cti-home-heading">
               <h2 id="home-quick-title">Acessos rápidos</h2>

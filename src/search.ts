@@ -188,7 +188,7 @@ const entries: SearchEntry[] = [
   ...vascularSearchEntries.map(({ href, title, description, aliases }) => ({
     id: href.slice(1).replaceAll('/', '.'), kind: 'Assunto' as const, href, title, description, aliases, body: '',
   })),
-  ...studySectionEntries.map(entry => ({ ...entry, aliases: [], body: '' })),
+  ...studySectionEntries.map(entry => ({ ...entry, aliases: [], body: 'terms' in entry && typeof entry.terms === 'string' ? entry.terms : '' })),
   ...[
     ['pam', 'Pressão arterial média', 'PAM'], ['balance', 'Balanço hídrico', 'entradas saídas'],
     ['urine', 'Débito urinário e diurese', 'volume peso tempo'], ['drip', 'Gotejamento', 'gotas equipo'],

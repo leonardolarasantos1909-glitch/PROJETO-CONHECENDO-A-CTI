@@ -1,3 +1,5 @@
+import { clinicalIndex } from "../expansion/clinical-catalog";
+import { expansionIndex } from "../expansion/catalog";
 import {
   emergencyHref, emergencyTitle, iotHref, iotTitle, pcrStudyHref, pcrStudyTitle,
 } from "../emergency/emergency-routes";
@@ -57,6 +59,14 @@ const specialtyEntries = Object.entries({ neuro, cardio, rcp: emergency }).flatM
 
 export const studySectionEntries = [
   ...specialtyEntries,
+  ...expansionIndex.map(({ id, title, href, detail, terms }) => ({
+    id: `section.expansion.${id}`, href, kind: "Assunto" as const, title,
+    description: detail, terms,
+  })),
+  ...clinicalIndex.map(({ id, title, href, detail, terms }) => ({
+    id: `section.expansion.${id}`, href, kind: "Ferramenta" as const, title,
+    description: detail, terms,
+  })),
   {
     id: "section.urgencia-emergencia", href: emergencyHref, kind: "Assunto" as const, title: emergencyTitle,
     description: "IOT e PCR no CTI Adulto, com materiais, funções de enfermagem e treinamento.",

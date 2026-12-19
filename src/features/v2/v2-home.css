@@ -388,3 +388,7 @@
   .cti-home :is(.cti-home-quick, .cti-home-module, .cti-home-visitor, .cti-icon-control) { transition: border-color .16s ease, background-color .16s ease, transform .16s ease; }
   .cti-home :is(.cti-home-quick, .cti-home-module):active { transform: translateY(1px); }
 }
+
+.cti-home-areas .expansion-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.75rem), 1fr));
+}

@@ -83,6 +83,8 @@ const baseCategory: Record<string, string> = {
   biblioteca: "Materiais de estudo",
   glossario: "Siglário",
   clinica: "Dicionário de Patologias",
+  plantao: "Ferramentas de plantão",
+  simular: "Simulação clínica",
   rcp: "Urgência e emergência",
   "urgencia-emergencia": "Urgência e emergência",
   "acessos-vasculares": "Acessos vasculares",
@@ -123,6 +125,7 @@ export function studyItem(href: string): SearchResult | undefined {
     return pdf && itemsByHref.get(`#biblioteca/${pdf.id}`);
   }
   if (route === "#dicionario-de-patologias" || route === "#dicionario-de-doencas") return itemsByHref.get("#clinica");
+  if (route.startsWith("#plantao/")) return itemsByHref.get(route.split("/").slice(0, 2).join("/"));
   if (route.startsWith("#rcp/carrinho/")) return itemsByHref.get("#rcp/carrinho");
   const base = route.split("/")[0];
   return moduleTitles.has(base.slice(1)) ? itemsByHref.get(base) : undefined;

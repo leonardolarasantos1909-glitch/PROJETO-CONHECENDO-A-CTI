@@ -27,6 +27,12 @@ const modules = [
 ];
 
 const pathways = [
+  ["Biblioteca e apostilas", "#biblioteca"],
+  ["Caderno de Bolso nativo", "#caderno"],
+  ["Central PADIS", "#plantao/padis"],
+  ["Central de Sedoanalgesia", "#plantao/sedoanalgesia"],
+  ["Central de Drogas Vasoativas", "#plantao/dva"],
+  ["Central de Exames", "#plantao/exames"],
   ["Farmacologia intensiva", "#cardio/medicamentos"],
   ["Medicamentos e diluição", "#diluicao"],
   ["Urgência e emergência", emergencyHref],
@@ -104,6 +110,7 @@ export function V2Studies() {
       <nav className="v2-study-actions" aria-label="Organização dos estudos">
         <a className="secondary" href="#evolucao"><Target size={16} aria-hidden="true" /> Minha evolução</a>
         <a className="secondary" href="#favoritos">Favoritos</a>
+        <a className="secondary" href="#biblioteca">Biblioteca</a>
         <a className="secondary" href="#evolucao?view=historico"><History size={16} aria-hidden="true" /> Histórico</a>
       </nav>
 

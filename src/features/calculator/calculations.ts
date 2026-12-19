@@ -54,6 +54,15 @@ export function calculate(
       note =
         "PAM estimada = (PAS + 2 × PAD) ÷ 3. Não equivale à medida invasiva.";
       break;
+    case "pf": {
+      const [oxygenPressure, oxygenPercent] = a;
+      if (a.length !== 2 || oxygenPressure <= 0 || oxygenPercent < 21 || oxygenPercent > 100)
+        throw new Error("Informe PaO₂ maior que zero e FiO₂ de 21 a 100 em porcentagem.");
+      value = oxygenPressure / (oxygenPercent / 100);
+      unit = "mmHg";
+      note = "PaO₂ (mmHg) ÷ (FiO₂ em % ÷ 100). Resultado descritivo, sem classificação diagnóstica.";
+      break;
+    }
     case "balance":
       value = a[0] - a[1];
       unit = "mL";

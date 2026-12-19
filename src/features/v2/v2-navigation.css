@@ -64,32 +64,31 @@
 }
 
 .v2-dock-link-pcr {
-  justify-content: flex-end;
-  padding-block-end: 0.32rem;
-  color: var(--v2-accent);
-  font-weight: 750;
-}
-
-.v2-dock-link-pcr .v2-dock-icon {
   position: absolute;
-  inset-block-start: -1.7rem;
   inset-inline-start: 50%;
+  inset-block-end: calc(100% + 0.25rem);
   transform: translateX(-50%);
-  width: 3.85rem;
-  height: 3.85rem;
+  gap: 0;
+  width: 3.6rem;
+  height: 3.6rem;
+  padding: 0.15rem;
   border: 3px solid var(--v2-surface);
   border-radius: 50%;
   background: var(--v2-brand, #b51635);
   box-shadow: 0 3px 14px #a5133259;
   color: #fff;
-  transition: background-color 160ms ease, transform 160ms ease;
+  font-weight: 750;
 }
 
-.v2-dock-link-pcr:hover .v2-dock-icon {
+.v2-dock-link-pcr .v2-dock-icon { width: 100%; height: 1.7rem; }
+
+.v2-dock-link-pcr:hover,
+.v2-dock-link-pcr[aria-current="page"] {
   background: var(--v2-brand-deep, #850d25);
+  color: #fff;
 }
 
-.v2-dock-link-pcr:active .v2-dock-icon {
+.v2-dock-link-pcr:active {
   transform: translateX(-50%) scale(0.96);
 }
 
@@ -143,7 +142,7 @@
     transition: none;
   }
 
-  .v2-dock-link-pcr:active .v2-dock-icon {
+  .v2-dock-link-pcr:active {
     transform: translateX(-50%);
   }
 }

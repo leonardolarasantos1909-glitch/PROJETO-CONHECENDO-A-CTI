@@ -335,6 +335,10 @@ export default function CardioGuide({
               Conteúdo educacional. Validação clínica institucional pendente.
             </p>
             <Content section={current} />
+            {current.id === "pos-operatorio" && <p><a className="secondary" href="#plantao/admissao">Treinar admissão</a></p>}
+            {current.id === "medicamentos" && <p><a className="secondary" href="#plantao/dva">Central de Drogas Vasoativas</a></p>}
+            {current.id === "escalas" && <p><a className="secondary" href="#plantao/padis">Central PADIS</a></p>}
+            {current.id === "exames" && <p><a className="secondary" href="#plantao/exames">Central de Exames</a></p>}
             {related.length > 0 && (
               <div className="neuro-content">
                 <h3>Conteúdos relacionados</h3>
