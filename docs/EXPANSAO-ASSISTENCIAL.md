@@ -55,7 +55,7 @@ inclui, o ICU Liberation da SCCM e o Bulário Eletrônico da Anvisa. As novas
 fichas não devem ser apresentadas como protocolos, e o vínculo com os
 instrumentos existentes não certifica outra versão ou licença.
 
-Estão pendentes a revisão específica das referências externas nesta execução,
+Na entrega inicial, ficaram pendentes a revisão das referências externas,
 as monografias completas com farmacocinética e contraindicações por apresentação,
 a validação de intervalos laboratoriais, a expansão de coleta e causas por
 exame, casos específicos por intercorrência, as ilustrações e monitorização
@@ -95,3 +95,43 @@ na branch de revisão, confirme a base da `main` e acompanhe o build do Worker
   o cache anterior e manteve a página retomada, o Caderno nativo e o PDF offline.
 - Capturas locais da página inicial, do Plantão no celular e da Central de
   Anotações estão em `/workspace/cti-expansao-previa/`.
+
+## Continuação da expansão
+
+| Entrega | Localização |
+| --- | --- |
+| 16 fichas com mecanismo, uso educacional, farmacocinética qualitativa, restrições, efeitos, monitorização e cuidados | `#farmacologia` e `#farmacologia/<medicamento>`, também acessíveis por Study, Sedoanalgesia, DVA, Biblioteca e busca |
+| Apresentações vinculadas pelas colunas originais da tabela de Diluição | As concentrações aparecem como descrições do acervo. Nenhuma apresentação preenche dose ou cálculo automaticamente |
+| Leitura das cinco apostilas, busca por conteúdo, tabelas e figuras ampliáveis | `#apostilas` e `#apostilas/<apostila>/<página>`, com os PDFs existentes em `#pdf/<apostila>` |
+| 26 exercícios específicos das intercorrências e prática de gasometria | `#plantao/intercorrencias/<evento>` e `#plantao/exames` |
+
+A conversão executa `scripts/extract-apostilas-native.py --check`. O build
+confere os cinco PDFs, a paginação, o vínculo com a edição em PDF e o SHA-256
+das ilustrações. A cobertura das 147 páginas está no
+[relatório das apostilas](APOSTILAS-NATIVAS-COBERTURA.md). O leitor e seus
+recursos nativos entram no cache inicial. Os PDFs das cinco apostilas
+continuam com download e cache sob demanda.
+
+Na Farmacologia, as fichas são educacionais, e o Bulário Eletrônico da Anvisa
+e os rótulos do DailyMed já citados no Caderno são indicados para conferência.
+A rede do ambiente bloqueou a consulta direta a esses rótulos. Valores de dose,
+tempos quantitativos e protocolos de titulação não foram deduzidos. A ficha
+de cetamina diferencia o registro de escetamina identificado na planilha.
+
+As entregas acima substituem as pendências de leitura nativa das apostilas,
+de fichas farmacológicas introdutórias e de exercícios por intercorrência.
+Continuam pendentes a validação institucional das monografias e das
+referências, valores críticos por laboratório, licenciamento de
+instrumentos adicionais, revisão dos conteúdos especializados e homologação
+de cadastro, login e exclusão com contas reais de teste. A consulta offline
+do material didático não habilita uso assistencial como protocolo institucional.
+
+### Verificação desta rodada
+
+- Build de produção, 285 testes unitários e 118 testes de navegação passaram.
+- As 147 páginas nativas foram conferidas em tela de celular, incluindo as
+  linhas de texto, as células das tabelas e a presença das ilustrações.
+- O Service Worker `bd4538120de7` foi validado. A primeira abertura das
+  cinco apostilas e da Farmacologia offline passou em desktop e celular emulado.
+- A busca cobre o texto extraído de cada página. O texto que faz parte das
+  ilustrações continua visível nas figuras ampliáveis.

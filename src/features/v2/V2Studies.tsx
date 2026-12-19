@@ -27,13 +27,13 @@ const modules = [
 ];
 
 const pathways = [
-  ["Biblioteca e apostilas", "#biblioteca"],
+  ["Apostilas nativas", "#apostilas"],
   ["Caderno de Bolso nativo", "#caderno"],
   ["Central PADIS", "#plantao/padis"],
   ["Central de Sedoanalgesia", "#plantao/sedoanalgesia"],
   ["Central de Drogas Vasoativas", "#plantao/dva"],
   ["Central de Exames", "#plantao/exames"],
-  ["Farmacologia intensiva", "#cardio/medicamentos"],
+  ["Farmacologia intensiva", "#farmacologia"],
   ["Medicamentos e diluição", "#diluicao"],
   ["Urgência e emergência", emergencyHref],
   ["Hemodiálise e terapias contínuas", "#area-3/terapias"],

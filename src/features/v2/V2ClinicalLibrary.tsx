@@ -28,7 +28,7 @@ import "./v2-library.css";
 const sections = [
   { id: "patologias", title: "Dicionário de patologias", href: "#clinica", routes: ["#clinica", "#cardio/patologias", "#neuro/patologias", "#area-3/nefrologia"], Icon: Stethoscope },
   { id: "glossario", title: "Glossário de termos", href: "#glossario", routes: ["#glossario"], Icon: LibraryBig },
-  { id: "medicamentos", title: "Medicamentos", href: "#cardio/medicamentos", routes: ["#cardio/medicamentos", "#neuro/medicamentos", "#diluicao", "#rcp/carrinho/medicamentos"], Icon: Pill },
+  { id: "medicamentos", title: "Medicamentos", href: "#farmacologia", routes: ["#farmacologia", "#cardio/medicamentos", "#neuro/medicamentos", "#diluicao", "#rcp/carrinho/medicamentos"], Icon: Pill },
   { id: "diluicoes", title: "Diluição de medicamentos", href: "#diluicao", routes: ["#diluicao"], Icon: FlaskConical },
   { id: "procedimentos", title: "Procedimentos", href: "#rotinas", routes: ["#rotinas", "#primeiro-dia", "#rcp/carrinho/checklist"], Icon: ListChecks },
   { id: "dispositivos", title: "Dispositivos", href: "#dispositivos", routes: ["#dispositivos", "#equipamentos", "#cardio/dispositivos", "#neuro/dispositivos"], Icon: Syringe },
@@ -40,7 +40,7 @@ const sections = [
   { id: "seguranca", title: "Segurança do paciente", href: "#acolhimento/seguranca-e-primeiro-dia", routes: ["#acolhimento", "#rotinas/administracao-segura-de-medicamentos", "#primeiro-dia", "#isolamento-contato"], Icon: ShieldCheck },
   { id: "rotinas", title: "Rotinas de enfermagem", href: "#rotinas", routes: ["#rotinas", "#registros", "#integracao"], Icon: ClipboardList },
   { id: "urgencia", title: emergencyTitle, href: emergencyHref, routes: [emergencyHref, "#rcp", "#cardio/emergencias"], Icon: HeartPulse },
-  { id: "pdf", title: "Cadernos e apostilas", href: "#biblioteca", routes: ["#biblioteca", "#caderno"], Icon: FolderClosed },
+  { id: "pdf", title: "Cadernos e apostilas", href: "#biblioteca", routes: ["#biblioteca", "#caderno", "#apostilas"], Icon: FolderClosed },
 ] as const;
 
 type LibrarySection = (typeof sections)[number];

@@ -20,3 +20,6 @@
 
 /caderno/*
   Cache-Control: no-cache
+
+/apostilas/nativo/*
+  Cache-Control: no-cache

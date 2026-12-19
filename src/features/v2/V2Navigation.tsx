@@ -12,7 +12,7 @@ import { emergencyRoute } from "../emergency/emergency-routes";
 
 const tabs = [
   { route: "inicio", label: "Início", Icon: House, matches: ["inicio"] },
-  { route: "estudos", label: "Estudar", Icon: GraduationCap, matches: ["estudos", "evolucao", "avaliacao", "biblioteca", "caderno", "pdf", "glossario", "clinica", emergencyRoute] },
+  { route: "estudos", label: "Estudar", Icon: GraduationCap, matches: ["estudos", "evolucao", "avaliacao", "biblioteca", "caderno", "apostilas", "farmacologia", "pdf", "glossario", "clinica", emergencyRoute] },
   { route: "plantao", label: "Plantão", Icon: Stethoscope, matches: ["plantao", "rcp", "calculadora", "escalas", "diluicao", "primeiro-dia", "integracao"] },
   { route: "simular", label: "Simular", Icon: Activity, matches: ["simular", "quiz", "cti-virtual"] },
   { route: "perfil", label: "Perfil", Icon: CircleUserRound, matches: ["perfil", "projeto", "arquivos"] },

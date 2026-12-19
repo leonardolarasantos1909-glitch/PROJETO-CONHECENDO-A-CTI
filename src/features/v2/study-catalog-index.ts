@@ -1,3 +1,4 @@
+import { pharmacologyIndex } from "../pharmacology/drugs";
 import { clinicalIndex } from "../expansion/clinical-catalog";
 import { expansionIndex } from "../expansion/catalog";
 import {
@@ -59,6 +60,15 @@ const specialtyEntries = Object.entries({ neuro, cardio, rcp: emergency }).flatM
 
 export const studySectionEntries = [
   ...specialtyEntries,
+  ...pharmacologyIndex,
+  {
+    id: "section.pharmacology", href: "#farmacologia", kind: "Assunto" as const, title: "Farmacologia intensiva",
+    description: "Fichas educacionais de sedativos, analgésicos e drogas vasoativas.",
+  },
+  {
+    id: "section.apostilas-native", href: "#apostilas", kind: "Assunto" as const, title: "Apostilas nativas",
+    description: "Busca e leitura nativa das cinco apostilas do CTI Conecta.",
+  },
   ...expansionIndex.map(({ id, title, href, detail, terms }) => ({
     id: `section.expansion.${id}`, href, kind: "Assunto" as const, title,
     description: detail, terms,

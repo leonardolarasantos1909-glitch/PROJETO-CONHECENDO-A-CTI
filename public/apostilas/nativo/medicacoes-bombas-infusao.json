@@ -1,0 +1,4128 @@
+{
+  "version": 1,
+  "source": "/materiais/apostilas/medicacoes-bombas-infusao.pdf",
+  "sourceSha256": "cd80e4f2e4d070e58695b97bc66963f4b1c2f5bf45b8ff4dce17c60ea043e49f",
+  "pageCount": 42,
+  "pages": [
+    {
+      "number": 1,
+      "title": "MEDICAÇÕES E BOMBAS DE INFUSÃO NO CTI ADULTO",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "MEDICAÇÕES E\nBOMBAS DE INFUSÃO\nNO CTI ADULTO",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "MEDICAÇÕES E",
+            "BOMBAS DE INFUSÃO",
+            "NO CTI ADULTO"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Apostila ilustrada por fichas • 67 medicamentos • programação segura e"
+        },
+        {
+          "kind": "text",
+          "text": "monitorização"
+        },
+        {
+          "kind": "heading",
+          "text": "Da indicação à observação do paciente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Cada ficha responde a quatro perguntas: o que é, para que serve, existe reversor e o que devo"
+        },
+        {
+          "kind": "text",
+          "text": "observar. Os nomes indicados são princípios ativos, evitando confusão com marcas comerciais."
+        },
+        {
+          "kind": "alert",
+          "text": "Segurança: este material é para estudo. Dose, diluição, velocidade, compatibilidade e ajustes renais"
+        },
+        {
+          "kind": "text",
+          "text": "precisam ser consultados na prescrição, na bula vigente e nos protocolos do hospital. A"
+        },
+        {
+          "kind": "text",
+          "text": "disponibilidade dos antídotos varia por instituição."
+        },
+        {
+          "kind": "text",
+          "text": "Setembro de 2026 • CTI adulto • Revisão baseada nas referências ao final"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n01",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "01"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 2,
+      "title": "Antes de começar",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Antes de começar",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Antagonista é uma substância que bloqueia o efeito de outra. No uso clínico, o termo muitas vezes é"
+        },
+        {
+          "kind": "text",
+          "text": "ampliado para antídoto ou reversor. A naloxona antagoniza opioides; a protamina neutraliza a"
+        },
+        {
+          "kind": "text",
+          "text": "heparina. Já insulina e glicose tratam os efeitos da hipercalemia, mas não “antagonizam”"
+        },
+        {
+          "kind": "text",
+          "text": "diretamente o cloreto de potássio."
+        },
+        {
+          "kind": "text",
+          "text": "Sem reversor específico não significa sem tratamento. A equipe pode interromper o fármaco,"
+        },
+        {
+          "kind": "text",
+          "text": "oferecer suporte ventilatório e circulatório, corrigir alterações e usar medidas específicas conforme a"
+        },
+        {
+          "kind": "text",
+          "text": "causa."
+        },
+        {
+          "kind": "heading",
+          "text": "O que priorizar em toda administração",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Prescrição e identificação. Confira paciente, princípio ativo, apresentação, dose, via, horário e"
+        },
+        {
+          "kind": "text",
+          "text": "registro conforme a rotina."
+        },
+        {
+          "kind": "text",
+          "text": "Bomba e acesso. Confira concentração, programação, etiqueta, permeabilidade e local de infusão."
+        },
+        {
+          "kind": "text",
+          "text": "Não improvise compatibilidade."
+        },
+        {
+          "kind": "text",
+          "text": "Meta e resposta. Saiba por que o medicamento foi prescrito e qual parâmetro revela benefício ou"
+        },
+        {
+          "kind": "text",
+          "text": "toxicidade."
+        },
+        {
+          "kind": "text",
+          "text": "Comunicação. Em piora clínica, erro, extravasamento ou reação, proteja o paciente e acione"
+        },
+        {
+          "kind": "text",
+          "text": "enfermeiro e equipe conforme protocolo."
+        },
+        {
+          "kind": "heading",
+          "text": "Dez reversões para memorizar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Opioides → naloxona."
+        },
+        {
+          "kind": "text",
+          "text": "• Benzodiazepínicos → flumazenil, apenas em casos selecionados; há risco de convulsão."
+        },
+        {
+          "kind": "text",
+          "text": "• Heparina não fracionada → protamina; enoxaparina → reversão parcial com protamina."
+        },
+        {
+          "kind": "text",
+          "text": "• Varfarina → vitamina K; sangramento grave pode exigir complexo protrombínico."
+        },
+        {
+          "kind": "text",
+          "text": "• Dabigatrana → idarucizumabe."
+        },
+        {
+          "kind": "text",
+          "text": "• Apixabana e rivaroxabana → andexanet alfa onde disponível/aprovado; alternativas seguem protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "• Rocurônio e vecurônio → sugamadex."
+        },
+        {
+          "kind": "text",
+          "text": "• Paracetamol em intoxicação → N-acetilcisteína."
+        },
+        {
+          "kind": "text",
+          "text": "• Digoxina em intoxicação grave → Fab antidigoxina."
+        },
+        {
+          "kind": "text",
+          "text": "• Magnésio em toxicidade → cálcio IV conforme avaliação clínica."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n02",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "02"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "Bombas de infusão: visão prática",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Bombas de infusão: visão prática",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A bomba controla a velocidade e o volume administrado, mas não confirma sozinha se medicamento,"
+        },
+        {
+          "kind": "text",
+          "text": "concentração, paciente, via e acesso estão corretos. A programação é uma etapa crítica da"
+        },
+        {
+          "kind": "text",
+          "text": "administração."
+        },
+        {
+          "kind": "text",
+          "text": "Antes de tocar no equipamento: leia a prescrição completa; identifique paciente, medicamento,"
+        },
+        {
+          "kind": "text",
+          "text": "concentração final, volume total, via, velocidade, meta clínica e limites de titulação. Use o modelo de"
+        },
+        {
+          "kind": "text",
+          "text": "bomba e o equipo padronizados pelo hospital."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Dispositivo",
+              "Característica",
+              "Uso frequente no CTI"
+            ],
+            [
+              "Bomba\nvolumétrica",
+              "Administra soluções por equipo\npróprio, normalmente em mL/h.",
+              "Hidratação, antimicrobianos e infusões\ncontínuas de maior volume."
+            ],
+            [
+              "Bomba de\nseringa",
+              "Move o êmbolo de uma seringa com\nalta precisão em baixos fluxos.",
+              "Drogas vasoativas, sedativos, opioides,\ninsulina e outras soluções concentradas."
+            ],
+            [
+              "Bomba enteral",
+              "Projetada para dieta e água pela via\nenteral; conexões devem impedir uso\nvenoso.",
+              "Nutrição enteral contínua ou intermitente\nconforme prescrição."
+            ],
+            [
+              "Bomba\ninteligente",
+              "Possui biblioteca de medicamentos e\nlimites de dose/velocidade. O alerta\nnão substitui conferência.",
+              "Redução de erros de programação\nquando biblioteca e protocolos estão\natualizados."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "Atenção: equipo, seringa e acessórios precisam ser compatíveis com o modelo da bomba. Não usar um conjunto"
+        },
+        {
+          "kind": "text",
+          "text": "“parecido” sem confirmação do fabricante e do protocolo institucional."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n03",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "03"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "Programação segura: sequência de conferência",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Programação segura: sequência de conferência",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "1. Prescrição. Confirme solução, concentração final, volume, via, velocidade e tempo. Se houver"
+        },
+        {
+          "kind": "text",
+          "text": "titulação, identifique meta, intervalo e limites prescritos."
+        },
+        {
+          "kind": "text",
+          "text": "2. Paciente e acesso. Use os identificadores institucionais. Avalie via, permeabilidade, sinais de"
+        },
+        {
+          "kind": "text",
+          "text": "infiltração, flebite, extravasamento e necessidade de lúmen exclusivo."
+        },
+        {
+          "kind": "text",
+          "text": "3. Preparo e rótulo. Faça higiene das mãos e técnica asséptica. Rotule imediatamente com"
+        },
+        {
+          "kind": "text",
+          "text": "medicamento, concentração, diluente, volume, data/hora e identificação profissional conforme a"
+        },
+        {
+          "kind": "text",
+          "text": "rotina."
+        },
+        {
+          "kind": "text",
+          "text": "4. Bomba e equipo. Selecione o perfil correto, instale o equipo sem fluxo livre, retire o ar e programe"
+        },
+        {
+          "kind": "text",
+          "text": "unidade, velocidade e volume a infundir. Confira se mL/h não foi confundido com dose/h."
+        },
+        {
+          "kind": "text",
+          "text": "5. Dupla checagem. Para medicamentos de alta vigilância, a segunda pessoa deve refazer a"
+        },
+        {
+          "kind": "text",
+          "text": "conferência de forma independente - não apenas concordar com quem programou."
+        },
+        {
+          "kind": "text",
+          "text": "6. Início e reavaliação. Conecte na via correta, libere pinças, inicie e observe o funcionamento."
+        },
+        {
+          "kind": "text",
+          "text": "Reavalie paciente, acesso, linha, volume restante e resposta clínica nos intervalos definidos."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n04",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "04"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "Parâmetros e cálculos essenciais",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Parâmetros e cálculos essenciais",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Velocidade da bomba (mL/h) = volume total (mL) ÷ tempo (h)."
+        },
+        {
+          "kind": "text",
+          "text": "Volume a administrar (mL) = dose prescrita ÷ concentração disponível. Use sempre unidades"
+        },
+        {
+          "kind": "text",
+          "text": "compatíveis antes de calcular."
+        },
+        {
+          "kind": "text",
+          "text": "Exemplo didático: 100 mL prescritos para correr em 2 horas → 100 ÷ 2 = 50 mL/h. Antes de"
+        },
+        {
+          "kind": "text",
+          "text": "programar, confira se o volume informado já inclui medicamento e diluente."
+        },
+        {
+          "kind": "text",
+          "text": "Infusão baseada em peso: quando a prescrição utiliza mcg/kg/min ou unidade/kg/h, a conversão"
+        },
+        {
+          "kind": "text",
+          "text": "depende do peso validado e da concentração final. Utilize a calculadora institucional ou a fórmula"
+        },
+        {
+          "kind": "text",
+          "text": "padronizada e faça dupla checagem independente."
+        },
+        {
+          "kind": "text",
+          "text": "Armadilhas frequentes: mg × mcg; minuto × hora; concentração da ampola × concentração final;"
+        },
+        {
+          "kind": "text",
+          "text": "peso estimado × peso validado; ponto decimal; volume do frasco × volume realmente preparado."
+        },
+        {
+          "kind": "text",
+          "text": "O material anexado “Bônus calculadora de medicamentos” foi usado como apoio para equivalências, cálculo de volume"
+        },
+        {
+          "kind": "text",
+          "text": "e gotejamento. Esta apostila não substitui a calculadora institucional nem autoriza preparo fora da prescrição."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n05",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "05"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "Alarmes: nunca apenas silenciar",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Alarmes: nunca apenas silenciar",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O alarme informa um problema no sistema, mas a prioridade continua sendo o paciente. Leia a"
+        },
+        {
+          "kind": "text",
+          "text": "mensagem, avalie a infusão e corrija a causa antes de reiniciar."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Alarme",
+              "Verificar",
+              "Conduta segura"
+            ],
+            [
+              "Oclusão",
+              "Pinças, dobras, conexões, filtro,\ncateter e posição do membro.",
+              "Não aumentar pressão nem fazer flush\nàs cegas. Identifique a causa e avalie o\nacesso."
+            ],
+            [
+              "Ar na linha",
+              "Bolha, conexão frouxa, frasco vazio e\ndetector corretamente posicionado.",
+              "Interrompa conforme o equipamento,\nclampe a linha e retire o ar pelo método\ninstitucional antes de reiniciar."
+            ],
+            [
+              "Fim de volume",
+              "Bolsa/seringa, volume restante e\nprescrição de continuidade.",
+              "Não deixar infusão crítica interrompida\nsem avisar e preparar a transição\nconforme protocolo."
+            ],
+            [
+              "Porta\naberta/equipo",
+              "Encaixe do equipo, cassete, tampa e\nmodelo compatível.",
+              "Reposicione sem forçar; se persistir,\nsubstitua o conjunto/equipamento\nconforme rotina."
+            ],
+            [
+              "Bateria/rede",
+              "Cabo, tomada, carga e necessidade de\ntransporte.",
+              "Conecte à rede elétrica e garanta\nautonomia antes de deslocar o paciente."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Infusão crítica: vasoativos, sedativos, insulina e outros medicamentos de ação rápida podem causar deterioração"
+        },
+        {
+          "kind": "text",
+          "text": "quando interrompidos ou administrados em bolus inadvertido. Planeje a troca e comunique qualquer pausa."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n06",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "06"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "Linhas, acessos e troca de infusão",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Linhas, acessos e troca de infusão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "• Identifique cada linha junto à bomba e próximo ao paciente; rastreie visualmente da solução até o"
+        },
+        {
+          "kind": "text",
+          "text": "acesso antes de conectar ou desconectar."
+        },
+        {
+          "kind": "text",
+          "text": "• Use lúmen exclusivo quando indicado. Compatibilidade entre medicamentos deve ser confirmada"
+        },
+        {
+          "kind": "text",
+          "text": "em fonte institucional ou com a farmácia clínica."
+        },
+        {
+          "kind": "text",
+          "text": "• Na troca de seringa de droga vasoativa, evite pausa e bolus. Siga a técnica definida pelo setor e"
+        },
+        {
+          "kind": "text",
+          "text": "observe pressão, frequência cardíaca e perfusão durante a transição."
+        },
+        {
+          "kind": "text",
+          "text": "• Considere o volume residual do equipo e o espaço morto. Alterar a velocidade para “empurrar”"
+        },
+        {
+          "kind": "text",
+          "text": "medicamento pode produzir bolus e é inseguro sem ordem/protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "• Em infusão periférica de vasoativo, vigie dor, palidez, edema, endurecimento, mudança de"
+        },
+        {
+          "kind": "text",
+          "text": "temperatura e ausência de refluxo. Suspeita de extravasamento exige interrupção e acionamento"
+        },
+        {
+          "kind": "text",
+          "text": "imediato do enfermeiro/equipe conforme protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "• Durante transporte, verifique bateria, volume disponível, fixação, cabos, extensão suficiente e"
+        },
+        {
+          "kind": "text",
+          "text": "plano para alarmes ou falha do equipamento."
+        },
+        {
+          "kind": "text",
+          "text": "O técnico de enfermagem atua conforme prescrição, treinamento, protocolos institucionais e supervisão do enfermeiro."
+        },
+        {
+          "kind": "text",
+          "text": "Titulação autônoma, alteração de concentração ou substituição de via não devem ser feitas fora dessas condições."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n07",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "07"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "1. Hemodinâmica e choque",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "1. Hemodinâmica e choque",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Esses fármacos modificam a pressão arterial, a força de contração do coração ou a resistência dos"
+        },
+        {
+          "kind": "text",
+          "text": "vasos. A mesma pressão pode esconder perfusão inadequada; observe também consciência,"
+        },
+        {
+          "kind": "text",
+          "text": "extremidades e diurese. Drogas vasoativas exigem atenção especial à identificação da linha e ao"
+        },
+        {
+          "kind": "text",
+          "text": "acesso venoso."
+        },
+        {
+          "kind": "heading",
+          "text": "01 Noradrenalina (norepinefrina)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Vasopressor; choque vasodilatador, sobretudo séptico."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico; tratar efeito adverso e titular/suspender conforme prescrição."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA/PAM, perfusão, extravasamento e acesso."
+        },
+        {
+          "kind": "heading",
+          "text": "02 Adrenalina (epinefrina)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Parada cardiorrespiratória, anafilaxia; choque refratário em situações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG, PA, arritmias, glicemia e perfusão."
+        },
+        {
+          "kind": "heading",
+          "text": "03 Vasopressina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Vasopressor adjuvante no choque séptico."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, perfusão periférica e abdominal, sódio."
+        },
+        {
+          "kind": "heading",
+          "text": "04 Dobutamina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Inotrópico na disfunção cardíaca com baixo débito."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, FC, arritmias e perfusão."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n08",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "08"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 9,
+      "title": "05 Dopamina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "05 Dopamina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Inotrópico/vasopressor em casos selecionados; bradicardia instável conforme algoritmo."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG, PA, extravasamento."
+        },
+        {
+          "kind": "heading",
+          "text": "06 Milrinona",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Inodilatador na falência cardíaca e baixo débito selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, arritmias e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "07 Nitroglicerina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Vasodilatador; isquemia miocárdica e edema agudo de pulmão selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, cefaleia; checar uso de inibidores de PDE5."
+        },
+        {
+          "kind": "heading",
+          "text": "08 Nitroprussiato de sódio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Controle rápido de hipertensão grave em situações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista farmacológico direto; toxicidade por cianeto exige tratamento específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA contínua; proteção da luz e risco de toxicidade em infusão prolongada."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n09",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "09"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 10,
+      "title": "09 Hidralazina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "09 Hidralazina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anti-hipertensivo em cenários selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA e FC."
+        },
+        {
+          "kind": "heading",
+          "text": "10 Labetalol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Controle de hipertensão e taquicardia em cenários selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem reversor específico; glucagon pode ser usado em intoxicação grave por betabloqueador, por"
+        },
+        {
+          "kind": "text",
+          "text": "equipe médica."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, FC, broncoespasmo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n10",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "10"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 11,
+      "title": "2. Sedação, analgesia e delirium",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "2. Sedação, analgesia e delirium",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Analgesia trata dor; sedação reduz vigília e ansiedade. Uma não substitui a outra. Combine a"
+        },
+        {
+          "kind": "text",
+          "text": "observação clínica com a meta prescrita e a escala usada no setor. Se houver piora respiratória ou"
+        },
+        {
+          "kind": "text",
+          "text": "hemodinâmica, comunique imediatamente."
+        },
+        {
+          "kind": "heading",
+          "text": "11 Propofol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação de paciente ventilado e procedimentos."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, ventilação, triglicerídeos e sinais de síndrome de infusão."
+        },
+        {
+          "kind": "heading",
+          "text": "12 Dexmedetomidina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação de paciente crítico, inclusive sedação leve selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Bradicardia, PA e nível de sedação."
+        },
+        {
+          "kind": "heading",
+          "text": "13 Midazolam",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação, convulsões e procedimentos."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Flumazenil pode reverter benzodiazepínicos em casos selecionados; pode precipitar convulsões."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FR, ventilação, PA e escala de sedação."
+        },
+        {
+          "kind": "heading",
+          "text": "14 Fentanil",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Analgesia e sedoanalgesia."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Naloxona reverte depressão respiratória por opioide; pode exigir repetição."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FR, ventilação, sedação e PA."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n11",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "11"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 12,
+      "title": "15 Morfina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "15 Morfina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Analgesia para dor moderada a intensa."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Naloxona."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FR, sedação, PA, náusea e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "16 Remifentanil",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Analgesia de curta duração em sedação/procedimentos."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Naloxona em toxicidade opioide; suporte ventilatório."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Ventilação, dor e resposta hemodinâmica."
+        },
+        {
+          "kind": "heading",
+          "text": "17 Cetamina (escetamina quando aplicável)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anestesia/analgesia e sedação em situações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, FC, secreções e efeitos dissociativos."
+        },
+        {
+          "kind": "heading",
+          "text": "18 Haloperidol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Agitação grave em situações selecionadas; não trata a causa do delirium."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "QTc, sintomas extrapiramidais e nível de consciência."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n12",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "12"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 13,
+      "title": "19 Quetiapina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "19 Quetiapina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Sintomas de agitação/delirium em casos selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação, PA, QTc e glicemia."
+        },
+        {
+          "kind": "heading",
+          "text": "20 Dipirona (metamizol)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Dor e febre."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Resposta analgésica; hipotensão na via IV, alergia."
+        },
+        {
+          "kind": "heading",
+          "text": "21 Paracetamol (acetaminofeno)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Dor e febre."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "N-acetilcisteína é antídoto para intoxicação por paracetamol."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Dose diária total e função hepática."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n13",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "13"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 14,
+      "title": "3. Bloqueio neuromuscular e vias aéreas",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "3. Bloqueio neuromuscular e vias aéreas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Bloqueadores neuromusculares paralisam músculos, inclusive os respiratórios, mas não aliviam dor"
+        },
+        {
+          "kind": "text",
+          "text": "nem produzem inconsciência. Confira a presença de analgesia, sedação e suporte ventilatório."
+        },
+        {
+          "kind": "text",
+          "text": "Broncodilatadores e corticoides atuam por mecanismos distintos."
+        },
+        {
+          "kind": "heading",
+          "text": "22 Rocurônio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Bloqueio neuromuscular para intubação e situações selecionadas de ventilação."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sugamadex pode reverter rocurônio; disponibilidade e indicação variam."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Não produz analgesia/sedação; garantir ambas e monitorar bloqueio."
+        },
+        {
+          "kind": "heading",
+          "text": "23 Vecurônio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Bloqueio neuromuscular para ventilação selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sugamadex pode reverter vecurônio."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação, analgesia, ventilação e bloqueio."
+        },
+        {
+          "kind": "heading",
+          "text": "24 Cisatracúrio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Bloqueio neuromuscular na ventilação selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Neostigmina pode reverter bloqueio residual com recuperação parcial; não é reversão imediata do"
+        },
+        {
+          "kind": "text",
+          "text": "bloqueio profundo."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sedação/analgesia, ventilação e bloqueio."
+        },
+        {
+          "kind": "heading",
+          "text": "25 Succinilcolina (suxametônio)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Bloqueio rápido para intubação em casos selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem reversor específico; suporte ventilatório até cessar efeito."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Risco de hipercalemia, bradicardia e hipertermia maligna."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n14",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "14"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 15,
+      "title": "26 Salbutamol",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "26 Salbutamol",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Broncodilatação em broncoespasmo; adjuvante na hipercalemia."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FC, tremor, potássio e resposta respiratória."
+        },
+        {
+          "kind": "heading",
+          "text": "27 Brometo de ipratrópio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Broncodilatação em exacerbações obstrutivas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Resposta respiratória; evitar contato ocular."
+        },
+        {
+          "kind": "heading",
+          "text": "28 Metilprednisolona",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Exacerbação inflamatória respiratória e outras indicações específicas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Glicemia, infecção, PA."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n15",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "15"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 16,
+      "title": "4. Arritmias e emergências cardiovasculares",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "4. Arritmias e emergências cardiovasculares",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A indicação depende do ritmo identificado no ECG e do estado clínico. Um mesmo fármaco pode ser"
+        },
+        {
+          "kind": "text",
+          "text": "adequado para uma arritmia e inadequado para outra. Priorize monitorização contínua e protocolo de"
+        },
+        {
+          "kind": "text",
+          "text": "emergência."
+        },
+        {
+          "kind": "heading",
+          "text": "29 Amiodarona",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Arritmias ventriculares e supraventriculares selecionadas; FV/TV sem pulso conforme algoritmo."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG, QT, FC, PA e flebite."
+        },
+        {
+          "kind": "heading",
+          "text": "30 Adenosina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Taquicardia supraventricular regular selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem reversor de rotina; efeito é muito breve."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG contínuo; pode causar pausa transitória e broncoespasmo."
+        },
+        {
+          "kind": "heading",
+          "text": "31 Atropina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Bradicardia sintomática conforme algoritmo."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem reversor usado na prática usual."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FC, ECG e resposta clínica."
+        },
+        {
+          "kind": "heading",
+          "text": "32 Lidocaína",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Arritmia ventricular selecionada; anestesia local em outras apresentações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico; emulsão lipídica pode tratar toxicidade sistêmica por anestésico local."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG, nível de consciência e sinais neurológicos."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n16",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "16"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 17,
+      "title": "33 Sulfato de magnésio",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "33 Sulfato de magnésio",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Torsades de pointes, deficiência de magnésio e outras indicações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Gluconato/cloreto de cálcio antagoniza toxicidade por magnésio."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Reflexos, FR, PA, ECG e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "34 Digoxina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Controle de frequência/insuficiência cardíaca em casos selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Fragmentos Fab antidigoxina para intoxicação grave, conforme disponibilidade."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "FC, ECG, potássio, função renal e sintomas de toxicidade."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n17",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "17"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 18,
+      "title": "5. Anticoagulação, antiagregação e trombólise",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "5. Anticoagulação, antiagregação e trombólise",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Esses medicamentos alteram coagulação ou agregação das plaquetas. Nem todo sangramento exige"
+        },
+        {
+          "kind": "text",
+          "text": "o mesmo reversor. Investigue sinais de sangramento, último horário da dose, exames e função renal;"
+        },
+        {
+          "kind": "text",
+          "text": "comunique rapidamente alterações."
+        },
+        {
+          "kind": "heading",
+          "text": "35 Heparina não fracionada",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anticoagulação em tromboembolismo, síndrome coronariana e circuitos."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Protamina reverte heparina não fracionada."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento, plaquetas e TTPa/anti-Xa conforme protocolo."
+        },
+        {
+          "kind": "heading",
+          "text": "36 Enoxaparina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Profilaxia e tratamento de tromboembolismo."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Protamina reverte apenas parcialmente."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento, plaquetas e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "37 Varfarina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anticoagulação oral em indicações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Vitamina K; complexo protrombínico em hemorragia grave conforme protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "INR e sangramento."
+        },
+        {
+          "kind": "heading",
+          "text": "38 Apixabana / rivaroxabana",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anticoagulantes orais inibidores do fator Xa."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Andexanet alfa onde aprovado/disponível; complexo protrombínico pode ser estratégia protocolada."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento, função renal, última dose."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n18",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "18"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 19,
+      "title": "39 Dabigatrana",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "39 Dabigatrana",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Anticoagulante oral inibidor de trombina."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Idarucizumabe."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento, função renal, última dose."
+        },
+        {
+          "kind": "heading",
+          "text": "40 Ácido acetilsalicílico (AAS)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Antiagregação em doença coronariana e outras indicações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antídoto específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento e sinais gastrointestinais."
+        },
+        {
+          "kind": "heading",
+          "text": "41 Clopidogrel / ticagrelor",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Antiagregação após síndrome coronariana/intervenção e outras indicações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antídoto específico de uso rotineiro."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento e procedimentos programados."
+        },
+        {
+          "kind": "heading",
+          "text": "42 Alteplase",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Trombólise em indicações estritas, como AVC isquêmico e TEP selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico; hemorragia exige protocolo de reversão hemostática."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento e avaliação neurológica frequente."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n19",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "19"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 20,
+      "title": "43 Ácido tranexâmico",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "43 Ácido tranexâmico",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Antifibrinolítico para sangramento em indicações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento, função renal e risco trombótico."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n20",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "20"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 21,
+      "title": "6. Infecção: antimicrobianos comuns",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "6. Infecção: antimicrobianos comuns",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Antibiótico não é escolhido apenas pelo nome da infecção: foco, culturas, resistência local, alergia e"
+        },
+        {
+          "kind": "text",
+          "text": "função renal mudam a escolha. Respeite horários e técnica de administração; verifique se as culturas"
+        },
+        {
+          "kind": "text",
+          "text": "prescritas foram coletadas sem atrasar tratamento urgente."
+        },
+        {
+          "kind": "heading",
+          "text": "44 Piperacilina + tazobactam",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções graves por bactérias suscetíveis, conforme foco e cultura."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Alergia, função renal e horário da infusão."
+        },
+        {
+          "kind": "heading",
+          "text": "45 Ceftriaxona",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções bacterianas suscetíveis."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Alergia, função hepática e resposta."
+        },
+        {
+          "kind": "heading",
+          "text": "46 Cefepima",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções graves, inclusive por gram-negativos suscetíveis."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função renal e neurotoxicidade, sobretudo com acúmulo."
+        },
+        {
+          "kind": "heading",
+          "text": "47 Meropeném",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções graves por microrganismos suscetíveis; escolha guiada por perfil local."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função renal, convulsões e culturas."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n21",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "21"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 22,
+      "title": "48 Vancomicina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "48 Vancomicina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções por gram-positivos suscetíveis, inclusive MRSA."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função renal, níveis séricos conforme protocolo e reação à infusão."
+        },
+        {
+          "kind": "heading",
+          "text": "49 Linezolida",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções graves por gram-positivos suscetíveis."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Hemograma e interações serotoninérgicas."
+        },
+        {
+          "kind": "heading",
+          "text": "50 Metronidazol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções por anaeróbios e indicações específicas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função hepática e efeitos neurológicos."
+        },
+        {
+          "kind": "heading",
+          "text": "51 Azitromicina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções respiratórias selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "QTc e função hepática."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n22",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "22"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 23,
+      "title": "52 Amicacina",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "52 Amicacina",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções graves por gram-negativos selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função renal, níveis séricos e ototoxicidade."
+        },
+        {
+          "kind": "heading",
+          "text": "53 Fluconazol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções fúngicas suscetíveis em situações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Função hepática, QT e interações."
+        },
+        {
+          "kind": "heading",
+          "text": "54 Anidulafungina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Candidíase invasiva selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Reação à infusão e função hepática."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n23",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "23"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 24,
+      "title": "7. Metabolismo, eletrólitos e suporte geral",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "7. Metabolismo, eletrólitos e suporte geral",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Neste grupo, a monitorização laboratorial e o balanço hídrico são decisivos. Eletrólitos concentrados"
+        },
+        {
+          "kind": "text",
+          "text": "e insulina são medicamentos de alta vigilância; confira preparo, concentração, via e bomba conforme"
+        },
+        {
+          "kind": "text",
+          "text": "protocolo."
+        },
+        {
+          "kind": "heading",
+          "text": "55 Insulina regular",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Controle de hiperglicemia e cetoacidose; deslocamento de K na hipercalemia."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Glicose é tratamento da hipoglicemia; glucagon pode ser usado quando indicado."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Glicemia frequente e potássio."
+        },
+        {
+          "kind": "heading",
+          "text": "56 Glicose hipertônica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Hipoglicemia; associada à insulina na hipercalemia."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Glicemia e acesso venoso."
+        },
+        {
+          "kind": "heading",
+          "text": "57 Cloreto de potássio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Reposição de potássio em hipocalemia."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antídoto específico; hipercalemia requer medidas específicas."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Nunca IV em bolus; diluição, bomba, ECG e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "58 Gluconato de cálcio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Estabilização cardíaca na hipercalemia; hipocalcemia; toxicidade por magnésio."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG, cálcio sérico e acesso."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n24",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "24"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 25,
+      "title": "59 Bicarbonato de sódio",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "59 Bicarbonato de sódio",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Acidose metabólica em situações selecionadas e algumas intoxicações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Gasometria, sódio, potássio e ventilação."
+        },
+        {
+          "kind": "heading",
+          "text": "60 Furosemida",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Diurese em sobrecarga volêmica e edema pulmonar."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Diurese, PA, potássio e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "61 Hidrocortisona",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Choque séptico com necessidade persistente de vasopressor e outras indicações."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Glicemia, PA e sinais de infecção."
+        },
+        {
+          "kind": "heading",
+          "text": "62 Pantoprazol / omeprazol",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Supressão ácida quando houver indicação de profilaxia/tratamento."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Indicação diária e sangramento digestivo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n25",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "25"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 26,
+      "title": "63 Ondansetrona",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "63 Ondansetrona",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Prevenção/tratamento de náuseas e vômitos."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "QTc e constipação."
+        },
+        {
+          "kind": "heading",
+          "text": "64 Metoclopramida",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Náuseas e gastroparesia selecionada."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Efeitos extrapiramidais e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "65 Levetiracetam",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Prevenção/tratamento de crises convulsivas em indicações específicas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "Estado neurológico e função renal."
+        },
+        {
+          "kind": "heading",
+          "text": "66 Fenitoína",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Crises convulsivas/status epiléptico em indicações selecionadas."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "ECG/PA na infusão, níveis e interações."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n26",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "26"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 27,
+      "title": "67 Levofloxacino",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "67 Levofloxacino",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "USO NO CTI"
+        },
+        {
+          "kind": "text",
+          "text": "Infecções por bactérias suscetíveis em casos selecionados."
+        },
+        {
+          "kind": "text",
+          "text": "REVERSOR OU ANTÍDOTO"
+        },
+        {
+          "kind": "text",
+          "text": "Sem antagonista específico."
+        },
+        {
+          "kind": "text",
+          "text": "OBSERVAR NA PRÁTICA"
+        },
+        {
+          "kind": "text",
+          "text": "QTc, glicemia e função renal."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n27",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "27"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 28,
+      "title": "Mapas mentais para revisão rápida",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapas mentais para revisão rápida",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Os mapas a seguir funcionam como síntese visual. Use-os para revisar conceitos e organizar o"
+        },
+        {
+          "kind": "text",
+          "text": "raciocínio, mas confirme doses, diluições, compatibilidades, velocidades e condutas na prescrição, na"
+        },
+        {
+          "kind": "text",
+          "text": "bula vigente e nos protocolos da instituição."
+        },
+        {
+          "kind": "text",
+          "text": "Como estudar: primeiro leia o mapa; depois feche a página e tente explicar cada bloco em voz alta."
+        },
+        {
+          "kind": "text",
+          "text": "Por fim, relacione o conteúdo com uma das fichas desta apostila."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n28",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "28"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 29,
+      "title": "Mapa 1 — Os 10 certos da administração",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 1 — Os 10 certos da administração",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Checklist visual para reduzir falhas desde a identificação do paciente até o registro e a orientação."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-29-1.webp",
+          "alt": "Ilustração da apostila na página 29",
+          "sha256": "b72dc9df0a99ef0e6ba3f14172878d60499ed425f8830673d6841c62cd6804e5"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: Mapas mentais — Administração de Medicamentos, p. 2. Reprodução para estudo a partir do material"
+        },
+        {
+          "kind": "text",
+          "text": "fornecido pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n29",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "29"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 30,
+      "title": "Mapa 2 — Segurança no preparo",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 2 — Segurança no preparo",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Reforça ambiente, higiene, rotulagem, cálculo, dupla checagem e descarte seguro durante o preparo."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-30-1.webp",
+          "alt": "Ilustração da apostila na página 30",
+          "sha256": "6dbef6a02a5fd360f12b2d31d0f132101b99412cf41e66b440f076179139311c"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: Mapas mentais — Administração de Medicamentos, p. 13. Reprodução para estudo a partir do material"
+        },
+        {
+          "kind": "text",
+          "text": "fornecido pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n30",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "30"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 31,
+      "title": "Mapa 3 — Cálculo de doses",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 3 — Cálculo de doses",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Use apenas como roteiro conceitual. Todo cálculo deve ser conferido com a prescrição, a"
+        },
+        {
+          "kind": "text",
+          "text": "apresentação disponível e a rotina institucional."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-31-1.webp",
+          "alt": "Ilustração da apostila na página 31",
+          "sha256": "0968e59750954618f118d73a205b3d9ea9ae099b36928410710dac0a32ae8f8e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: Mapas mentais — Administração de Medicamentos, p. 30. Reprodução para estudo a partir do material"
+        },
+        {
+          "kind": "text",
+          "text": "fornecido pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n31",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "31"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 32,
+      "title": "Mapa 4 — Vasopressor, inotrópico e vasodilatador",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 4 — Vasopressor, inotrópico e vasodilatador",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Compara o efeito predominante dessas classes. A resposta clínica depende do perfil hemodinâmico,"
+        },
+        {
+          "kind": "text",
+          "text": "da dose e do paciente."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-32-1.webp",
+          "alt": "Ilustração da apostila na página 32",
+          "sha256": "68e6d681ad5aa54e788ac1b62a924381ac52b8411257e73d4c9073b332142d4e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 43. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n32",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "32"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 33,
+      "title": "Mapa 5 — Antagonista de opioides",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 5 — Antagonista de opioides",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A naloxona pode reverter depressão respiratória por opioides, mas exige vigilância porque sua"
+        },
+        {
+          "kind": "text",
+          "text": "duração pode ser menor que a do opioide."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-33-1.webp",
+          "alt": "Ilustração da apostila na página 33",
+          "sha256": "7435f98caaabee84d2190eef23a6769e20536c7129aa2de2de9b34e5a394b488"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 135. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n33",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "33"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 34,
+      "title": "Mapa 6 — Medicamentos de alta vigilância",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 6 — Medicamentos de alta vigilância",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Destaca medicamentos associados a maior risco de dano grave quando ocorre erro. Padronização,"
+        },
+        {
+          "kind": "text",
+          "text": "identificação e dupla checagem são barreiras de segurança."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-34-1.webp",
+          "alt": "Ilustração da apostila na página 34",
+          "sha256": "d67e692d04bb58762b6086df65e9430338517dffc41ecd10c800d65389c00d7d"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 154. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n34",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "34"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 35,
+      "title": "Mapa 7 — Sedativos na UTI",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 7 — Sedativos na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Ajuda a diferenciar classes e pontos de monitorização. Sedação não substitui analgesia e precisa de"
+        },
+        {
+          "kind": "text",
+          "text": "meta clínica definida."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-35-1.webp",
+          "alt": "Ilustração da apostila na página 35",
+          "sha256": "24ea9c84dd452f6dc40faba9da99e51a66109cc59e80ed94d3696dd6da95811e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 161. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n35",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "35"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 36,
+      "title": "Mapa 8 — Os 10 certos da bomba de infusão",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 8 — Os 10 certos da bomba de infusão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Resume programação, alarmes, bateria, equipo, monitorização e registro seguro da terapia"
+        },
+        {
+          "kind": "text",
+          "text": "infusional."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-36-1.webp",
+          "alt": "Ilustração da apostila na página 36",
+          "sha256": "eb28420446eab95c14401c5aadb99def877141ba00387c825448c805b71e134e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: Mapas mentais — Administração de Medicamentos, p. 32. Reprodução para estudo a partir do material"
+        },
+        {
+          "kind": "text",
+          "text": "fornecido pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n36",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "36"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 37,
+      "title": "Mapa 9 — Bolus e tipos de infusão",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 9 — Bolus e tipos de infusão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Diferencia bolus, infusão rápida, lenta e contínua. Tempo e velocidade devem seguir prescrição e"
+        },
+        {
+          "kind": "text",
+          "text": "protocolo."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-37-1.webp",
+          "alt": "Ilustração da apostila na página 37",
+          "sha256": "1bb37a99a0b1a6b79e2a1087ae14b6e3c796a81167a46bd4b5b344c6bdd846ad"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 137. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n37",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "37"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 38,
+      "title": "Mapa 10 — Dupla checagem de vasoativos",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 10 — Dupla checagem de vasoativos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A dupla checagem independente deve revisar medicamento, concentração, cálculo, bomba, via e"
+        },
+        {
+          "kind": "text",
+          "text": "identificação do paciente."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-38-1.webp",
+          "alt": "Ilustração da apostila na página 38",
+          "sha256": "867536f0925f99d04858c84bec22f90d0a91c2d313bfb5b99990e6d3a64e1df9"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 149. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n38",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "38"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 39,
+      "title": "Mapa 11 — Preparo seguro de vasoativos",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 11 — Preparo seguro de vasoativos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Organiza os pontos críticos do preparo de fármacos potentes, incluindo técnica asséptica, rótulo e"
+        },
+        {
+          "kind": "text",
+          "text": "conferência."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-39-1.webp",
+          "alt": "Ilustração da apostila na página 39",
+          "sha256": "9f2c3c99d43aaa666d02318fa3dccdae93347b6388ee6cfa1f4fbadd998d7f57"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 159. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n39",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "39"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 40,
+      "title": "Mapa 12 — Titulação segura de vasoativos",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 12 — Titulação segura de vasoativos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A titulação segue prescrição ou protocolo, meta hemodinâmica e reavaliação. Registre dose, horário"
+        },
+        {
+          "kind": "text",
+          "text": "e resposta clínica."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/medicacoes-bombas-infusao-40-1.webp",
+          "alt": "Ilustração da apostila na página 40",
+          "sha256": "1016cf2922e061d33ef062d352a60e11c90958a3a9dfc9274acc11e7c955b639"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte do mapa: 350 mapas mentais UTI atualizado, p. 163. Reprodução para estudo a partir do material fornecido pelo"
+        },
+        {
+          "kind": "text",
+          "text": "usuário."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n40",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "40"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 41,
+      "title": "Situações para raciocinar",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Situações para raciocinar",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "1. Hipotensão durante sedação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Após iniciar propofol, a pressão cai. Confira bomba e acesso, observe perfusão e respiração e avise a"
+        },
+        {
+          "kind": "text",
+          "text": "equipe. O propofol não tem antagonista específico; a conduta depende da avaliação clínica."
+        },
+        {
+          "kind": "heading",
+          "text": "2. Sangramento em paciente anticoagulado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Registre local, volume estimado, sinais vitais e o anticoagulante prescrito. Heparina, varfarina e"
+        },
+        {
+          "kind": "text",
+          "text": "anticoagulantes orais têm estratégias distintas de reversão."
+        },
+        {
+          "kind": "heading",
+          "text": "3. Bradicardia com dexmedetomidina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Compare FC e PA com os valores anteriores, avalie perfusão e nível de sedação e comunique a"
+        },
+        {
+          "kind": "text",
+          "text": "equipe. Não confunda a ausência de reversor com ausência de medidas terapêuticas."
+        },
+        {
+          "kind": "heading",
+          "text": "4. Potássio concentrado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Uma ampola de KCl nunca deve ser administrada IV em bolus. Diante de prescrição duvidosa ou"
+        },
+        {
+          "kind": "text",
+          "text": "preparo sem identificação, interrompa o processo e confira com o enfermeiro e a farmácia."
+        },
+        {
+          "kind": "heading",
+          "text": "5. Alarme de oclusão em noradrenalina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Avalie imediatamente o paciente e rastreie a linha da bomba ao acesso. Não aumente a pressão nem"
+        },
+        {
+          "kind": "text",
+          "text": "faça flush às cegas, pois isso pode liberar um bolus. Acione o enfermeiro e siga o protocolo de"
+        },
+        {
+          "kind": "text",
+          "text": "continuidade da infusão."
+        },
+        {
+          "kind": "heading",
+          "text": "6. Troca de seringa de vasoativo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Antecipe o término da seringa, prepare a nova solução com dupla checagem e realize a transição"
+        },
+        {
+          "kind": "text",
+          "text": "conforme a técnica do setor. Observe pressão arterial, frequência cardíaca e perfusão durante a"
+        },
+        {
+          "kind": "text",
+          "text": "troca."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n41",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "41"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 42,
+      "title": "Fontes e atualização",
+      "category": "Medicações e bombas de infusão",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Fontes e atualização",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Material de estudo preparado em 22/09/2026. As indicações são resumidas; consulte a bula e o"
+        },
+        {
+          "kind": "text",
+          "text": "protocolo institucional para contraindicações, interações, doses e ajustes."
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo de segurança na prescrição, uso e administração de medicamentos."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "text",
+          "text": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "text",
+          "text": "SCCM/ESICM. Surviving Sepsis Campaign, diretriz para adultos 2026."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-m"
+        },
+        {
+          "kind": "text",
+          "text": "anagement-of-sepsis-and-septic-shock-2026"
+        },
+        {
+          "kind": "text",
+          "text": "SCCM. PADIS Guidelines 2018 e atualização 2025."
+        },
+        {
+          "kind": "text",
+          "text": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        },
+        {
+          "kind": "text",
+          "text": "American Heart Association. 2025 Adult Advanced Life Support."
+        },
+        {
+          "kind": "text",
+          "text": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+        },
+        {
+          "kind": "text",
+          "text": "IDSA. Guidance on treatment of antimicrobial-resistant gram-negative infections (2026)."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+        },
+        {
+          "kind": "text",
+          "text": "MSD Manual Professional. Common Specific Antidotes."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.msdmanuals.com/professional/multimedia/table/common-specific-antidotes"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo de segurança na prescrição, uso e administração de medicamentos"
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "text",
+          "text": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Cartilha para avaliação de modos de falhas de bombas de infusão"
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-para-avaliaca"
+        },
+        {
+          "kind": "text",
+          "text": "o-de-modos-de-falhas-bombas-de-infusao.pdf"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Compatibilidade de equipos destinados a bombas de infusão"
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alterada-rdc-sobre-equipos-de-transfusao-e-infusao"
+        },
+        {
+          "kind": "text",
+          "text": "ISMP Brasil. Segurança na programação de bombas de infusão"
+        },
+        {
+          "kind": "text",
+          "text": "https://ismp-brasil.org/"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO\n42",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MEDICAÇÕES E BOMBAS DE INFUSÃO • CTI ADULTO",
+            "42"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "label": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-m"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "label": "anagement-of-sepsis-and-septic-shock-2026"
+        },
+        {
+          "kind": "external",
+          "href": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+          "label": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        },
+        {
+          "kind": "external",
+          "href": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+          "label": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.idsociety.org/practice-guideline/amr-guidance/",
+          "label": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.msdmanuals.com/professional/multimedia/table/common-specific-antidotes",
+          "label": "https://www.msdmanuals.com/professional/multimedia/table/common-specific-antidotes"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-para-avaliacao-de-modos-de-falhas-bombas-de-infusao.pdf",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-para-avaliaca"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/monitoramento/tecnovigilancia/cartilha-para-avaliacao-de-modos-de-falhas-bombas-de-infusao.pdf",
+          "label": "o-de-modos-de-falhas-bombas-de-infusao.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alterada-rdc-sobre-equipos-de-transfusao-e-infusao",
+          "label": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2020/alterada-rdc-sobre-equipos-de-transfusao-e-infusao"
+        },
+        {
+          "kind": "external",
+          "href": "https://ismp-brasil.org/",
+          "label": "https://ismp-brasil.org/"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "MEDICAÇÕES E BOMBAS DE INFUSÃO NO CTI ADULTO",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "title": "Antes de começar",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "title": "Bombas de infusão: visão prática",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "title": "Programação segura: sequência de conferência",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "title": "Parâmetros e cálculos essenciais",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "title": "Alarmes: nunca apenas silenciar",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "title": "Linhas, acessos e troca de infusão",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "title": "1. Hemodinâmica e choque",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "title": "05 Dopamina",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "title": "09 Hidralazina",
+      "start": 10,
+      "end": 10
+    },
+    {
+      "title": "2. Sedação, analgesia e delirium",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "title": "15 Morfina",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "title": "19 Quetiapina",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "title": "3. Bloqueio neuromuscular e vias aéreas",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "title": "26 Salbutamol",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "title": "4. Arritmias e emergências cardiovasculares",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "title": "33 Sulfato de magnésio",
+      "start": 17,
+      "end": 17
+    },
+    {
+      "title": "5. Anticoagulação, antiagregação e trombólise",
+      "start": 18,
+      "end": 18
+    },
+    {
+      "title": "39 Dabigatrana",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "title": "43 Ácido tranexâmico",
+      "start": 20,
+      "end": 20
+    },
+    {
+      "title": "6. Infecção: antimicrobianos comuns",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "title": "48 Vancomicina",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "title": "52 Amicacina",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "title": "7. Metabolismo, eletrólitos e suporte geral",
+      "start": 24,
+      "end": 24
+    },
+    {
+      "title": "59 Bicarbonato de sódio",
+      "start": 25,
+      "end": 25
+    },
+    {
+      "title": "63 Ondansetrona",
+      "start": 26,
+      "end": 26
+    },
+    {
+      "title": "67 Levofloxacino",
+      "start": 27,
+      "end": 27
+    },
+    {
+      "title": "Mapas mentais para revisão rápida",
+      "start": 28,
+      "end": 28
+    },
+    {
+      "title": "Mapa 1 — Os 10 certos da administração",
+      "start": 29,
+      "end": 29
+    },
+    {
+      "title": "Mapa 2 — Segurança no preparo",
+      "start": 30,
+      "end": 30
+    },
+    {
+      "title": "Mapa 3 — Cálculo de doses",
+      "start": 31,
+      "end": 31
+    },
+    {
+      "title": "Mapa 4 — Vasopressor, inotrópico e vasodilatador",
+      "start": 32,
+      "end": 32
+    },
+    {
+      "title": "Mapa 5 — Antagonista de opioides",
+      "start": 33,
+      "end": 33
+    },
+    {
+      "title": "Mapa 6 — Medicamentos de alta vigilância",
+      "start": 34,
+      "end": 34
+    },
+    {
+      "title": "Mapa 7 — Sedativos na UTI",
+      "start": 35,
+      "end": 35
+    },
+    {
+      "title": "Mapa 8 — Os 10 certos da bomba de infusão",
+      "start": 36,
+      "end": 36
+    },
+    {
+      "title": "Mapa 9 — Bolus e tipos de infusão",
+      "start": 37,
+      "end": 37
+    },
+    {
+      "title": "Mapa 10 — Dupla checagem de vasoativos",
+      "start": 38,
+      "end": 38
+    },
+    {
+      "title": "Mapa 11 — Preparo seguro de vasoativos",
+      "start": 39,
+      "end": 39
+    },
+    {
+      "title": "Mapa 12 — Titulação segura de vasoativos",
+      "start": 40,
+      "end": 40
+    },
+    {
+      "title": "Situações para raciocinar",
+      "start": 41,
+      "end": 41
+    },
+    {
+      "title": "Fontes e atualização",
+      "start": 42,
+      "end": 42
+    }
+  ]
+}

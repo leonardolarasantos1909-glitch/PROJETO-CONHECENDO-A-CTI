@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import HomeSearch from "../../HomeSearch";
 import { normalizeSearch, type SearchResult } from "../../search";
 import { loadPocketBook, pocketBookHref, searchPocketBook } from "../pocket-book/pocket-book-model";
+import { apostilaPath, findApostilaPages } from "../apostilas/native-apostilas";
 import { useV2Account } from "./account";
 
 export default function V2Search({
@@ -19,6 +20,7 @@ export default function V2Search({
     results: SearchResult[];
   }>();
   const [pocketBook, setPocketBook] = useState<{ query: string; results: SearchResult[] }>();
+  const [apostilaPages, setApostilaPages] = useState<{ query: string; results: SearchResult[] }>();
   const [personal, setPersonal] = useState<{
     owner: string;
     query: string;
@@ -75,6 +77,24 @@ export default function V2Search({
   }, [normalized]);
 
   useEffect(() => {
+    if (normalized.length < 3) return;
+    let active = true;
+    const timer = window.setTimeout(() => {
+      void findApostilaPages(normalized).then(({ pages }) => {
+        if (!active) return;
+        setApostilaPages({ query: normalized, results: pages.slice(0, 8).map(({ material, page, title, snippet }) => ({
+          id: `apostila.page.${material.id}.${page}`,
+          title,
+          description: `${material.title} · Página ${page}${snippet ? ` · ${snippet}` : ""}`,
+          kind: "Assunto",
+          href: apostilaPath(material.id, page, normalized),
+        })) });
+      });
+    }, 200);
+    return () => { active = false; window.clearTimeout(timer); };
+  }, [normalized]);
+
+  useEffect(() => {
     if (!client || !owner || normalized.length < 2) return;
     let active = true;
     const controller = new AbortController();
@@ -117,6 +137,7 @@ export default function V2Search({
     ...(medicines?.query === normalized ? medicines.results : []),
     ...(ownResults?.results ?? []),
     ...(pocketBook?.query === normalized ? pocketBook.results : []),
+    ...(apostilaPages?.query === normalized ? apostilaPages.results : []),
   ];
   return (
     <>

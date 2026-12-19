@@ -1,0 +1,1786 @@
+{
+  "version": 1,
+  "source": "/materiais/apostilas/monitorizacao-equipamentos.pdf",
+  "sourceSha256": "897eeaa99b239cd862d27e068e34bf882c36362518eab88de38182c6fd4cc716",
+  "pageCount": 24,
+  "pages": [
+    {
+      "number": 1,
+      "title": "Capa",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-01-1.webp",
+          "alt": "Ilustração da apostila na página 1",
+          "sha256": "b862f3b581b5def429091a6c2f72a4c4b4e0e3ddf6f6b8d4adb960a92cd75500"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA DE ESTUDO • TÉCNICO DE ENFERMAGEM"
+        },
+        {
+          "kind": "text",
+          "text": "CTI ADULTO • SETEMBRO DE 2026"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n01",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "01"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 2,
+      "title": "Como utilizar esta apostila",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Como utilizar esta apostila",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Monitorizar é acompanhar tendências, reconhecer deterioração e comunicar alterações. O monitor"
+        },
+        {
+          "kind": "text",
+          "text": "amplia a observação, mas não substitui avaliação clínica, inspeção do paciente, palpação de pulso,"
+        },
+        {
+          "kind": "text",
+          "text": "ausculta quando indicada nem conferência manual de um dado duvidoso."
+        },
+        {
+          "kind": "heading",
+          "text": "Regra central",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Trate o paciente, não apenas o número. Antes de considerar um alarme verdadeiro, verifique consciência,"
+        },
+        {
+          "kind": "text",
+          "text": "respiração, pulso, perfusão, posição dos sensores, conexões e qualidade da curva."
+        },
+        {
+          "kind": "text",
+          "text": "Escopo do técnico: instalar sensores e acessórios conforme treinamento, acompanhar parâmetros,"
+        },
+        {
+          "kind": "text",
+          "text": "reconhecer alterações e artefatos, registrar dados, realizar cuidados com dispositivos e comunicar"
+        },
+        {
+          "kind": "text",
+          "text": "prontamente. Punções, ajustes terapêuticos e procedimentos privativos seguem legislação, prescrição,"
+        },
+        {
+          "kind": "text",
+          "text": "protocolos e supervisão do enfermeiro."
+        },
+        {
+          "kind": "text",
+          "text": "Limites: os valores apresentados são referências gerais para adultos. Metas individuais dependem do"
+        },
+        {
+          "kind": "text",
+          "text": "diagnóstico, idade, comorbidades, ventilação, sedação e plano terapêutico. Alarmes nunca devem ser"
+        },
+        {
+          "kind": "text",
+          "text": "padronizados sem considerar o paciente."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n02",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "02"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "1. Monitorização: do dado à decisão",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "1. Monitorização: do dado à decisão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "Observar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Nível de consciência, trabalho respiratório, coloração, dor, temperatura da pele, enchimento capilar,"
+        },
+        {
+          "kind": "text",
+          "text": "sangramento, edema, secreções e comportamento."
+        },
+        {
+          "kind": "heading",
+          "text": "Medir",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Frequência cardíaca e respiratória, pressão arterial, SpO₂, temperatura, glicemia, diurese e parâmetros"
+        },
+        {
+          "kind": "text",
+          "text": "invasivos quando presentes."
+        },
+        {
+          "kind": "heading",
+          "text": "Validar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Compare o valor com a curva, com o paciente, com medidas anteriores e, se necessário, com outro método."
+        },
+        {
+          "kind": "text",
+          "text": "Um número isolado pode ser artefato."
+        },
+        {
+          "kind": "heading",
+          "text": "Interpretar tendência",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Mudanças progressivas podem ser mais importantes que um valor único. Relacione sinais: queda de"
+        },
+        {
+          "kind": "text",
+          "text": "pressão + pele fria + oligúria sugere piora de perfusão."
+        },
+        {
+          "kind": "heading",
+          "text": "Comunicar e registrar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Informe o que mudou, quando começou, sintomas, valores, curva, intervenções realizadas e resposta."
+        },
+        {
+          "kind": "text",
+          "text": "Registre de forma objetiva."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n03",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "03"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "2. Monitor multiparamétrico",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "2. Monitor multiparamétrico",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "É o núcleo da monitorização contínua. Pode integrar ECG, frequência cardíaca, SpO₂, pressão não"
+        },
+        {
+          "kind": "text",
+          "text": "invasiva, pressão invasiva, frequência respiratória, temperatura e capnografia."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Parâmetro",
+              "Origem do dado",
+              "Principais limitações"
+            ],
+            [
+              "FC/ECG",
+              "Eletrodos no tórax",
+              "Movimento, eletrodo seco, cabo solto, interferência\nelétrica e dupla contagem."
+            ],
+            [
+              "SpO₂",
+              "Sensor óptico",
+              "Baixa perfusão, tremor, esmalte, luz intensa, posição\ninadequada e dis-hemoglobinas."
+            ],
+            [
+              "PANI",
+              "Manguito",
+              "Tamanho incorreto, braço fora da altura do coração,\nmovimento, arritmia e ciclos excessivos."
+            ],
+            [
+              "FR por\nimpedância",
+              "Variação elétrica torácica",
+              "Movimento, respiração superficial, eletrodos mal\nposicionados; não mede ventilação diretamente."
+            ],
+            [
+              "Pressão invasiva",
+              "Cateter + transdutor",
+              "Nível/zero incorretos, bolhas, dobras, coágulo, curva\namortecida ou hiperdinâmica."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Os alarmes devem ser audíveis, individualizados e revisados quando o quadro muda. Silenciar"
+        },
+        {
+          "kind": "text",
+          "text": "temporariamente é diferente de desativar; a causa precisa ser investigada."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n04",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "04"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "3. ECG contínuo e frequência cardíaca",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "3. ECG contínuo e frequência cardíaca",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O ECG de monitorização acompanha ritmo e frequência, mas geralmente não substitui o ECG diagnóstico"
+        },
+        {
+          "kind": "text",
+          "text": "de 12 derivações. Uma alteração no monitor deve ser correlacionada com pulso, sintomas e estabilidade."
+        },
+        {
+          "kind": "heading",
+          "text": "Preparação prática",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Explique o procedimento e preserve privacidade."
+        },
+        {
+          "kind": "text",
+          "text": "• Se necessário, remova pelos conforme protocolo; limpe e seque a pele sem fricção agressiva."
+        },
+        {
+          "kind": "text",
+          "text": "• Posicione eletrodos em áreas planas, evitando músculos, proeminências ósseas, feridas e regiões"
+        },
+        {
+          "kind": "text",
+          "text": "úmidas."
+        },
+        {
+          "kind": "text",
+          "text": "• Conecte os cabos corretamente e deixe folga para movimentação sem tração."
+        },
+        {
+          "kind": "text",
+          "text": "• Escolha a derivação com melhor visualização do ritmo e configure alarmes de acordo com a meta"
+        },
+        {
+          "kind": "text",
+          "text": "prescrita."
+        },
+        {
+          "kind": "heading",
+          "text": "Artefato ou arritmia?",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Se o traçado parecer grave, olhe o paciente e palpe o pulso. Verifique eletrodos, cabos e movimento. Nunca"
+        },
+        {
+          "kind": "text",
+          "text": "conclua que é artefato sem avaliar o paciente; nunca trate apenas a tela sem confirmar o ritmo e a"
+        },
+        {
+          "kind": "text",
+          "text": "perfusão."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Situação",
+              "Pista útil",
+              "Ação inicial"
+            ],
+            [
+              "Taquicardia no monitor",
+              "Pulso rápido? dor? febre? agitação?",
+              "Avaliar paciente, conferir ritmo e\ncomunicar."
+            ],
+            [
+              "Linha reta",
+              "Paciente responsivo? cabo solto?\nderivação desligada?",
+              "Checar paciente e pulso\nimediatamente; acionar ajuda se\nausência de pulso."
+            ],
+            [
+              "Traçado serrilhado",
+              "Tremor, calafrio ou cabo em\nmovimento",
+              "Aquecimento/posicionamento e revisão\ndos eletrodos."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n05",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "05"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "4. Oximetria de pulso",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "4. Oximetria de pulso",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A SpO₂ estima a saturação periférica de oxigênio. Interprete junto de respiração, coloração, nível de"
+        },
+        {
+          "kind": "text",
+          "text": "consciência, curva pletismográfica e oxigenoterapia. O oxímetro não mede ventilação nem substitui"
+        },
+        {
+          "kind": "text",
+          "text": "gasometria quando esta é indicada."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Fator",
+              "Possível efeito",
+              "Como conferir",
+              ""
+            ],
+            [
+              "Extremidade fria/choque",
+              "Sinal fraco ou valor instável",
+              "Avaliar perfusão e usar local alternativo\npermitido.",
+              ""
+            ],
+            [
+              "Movimento/tremor",
+              "Oscilações e falsos alarmes",
+              "Imobilizar suavemente e comparar FC do\noxímetro com pulso/ECG.",
+              ""
+            ],
+            [
+              "Esmalte/unha artificial",
+              "Pode interferir conforme sensor e\ncor",
+              "Reposicionar ou usar outro local/sensor.",
+              ""
+            ],
+            [
+              "Luz intensa",
+              "Interferência óptica",
+              "Proteger o sensor sem comprimir.",
+              ""
+            ],
+            [
+              "Sensor apertado",
+              "Lesão de pele e leitura\ninadequada",
+              "Reavaliar local e alternar conforme\nprotocolo.",
+              ""
+            ],
+            [
+              "Queda de SpO₂\nAvalie primeiro o paciente e o sensor. Confira via aérea, padrão respiratório, dispositivo de oxigênio,\nconexões e curva. Se a queda for real ou houver sinais de desconforto, comunique imediatamente e siga o\nprotocolo do setor.",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "headerRows": []
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n06",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "06"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "5. Pressão arterial não invasiva",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "5. Pressão arterial não invasiva",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A qualidade da medida depende principalmente do tamanho do manguito, posicionamento e ausência de"
+        },
+        {
+          "kind": "text",
+          "text": "movimento. A bolsa insuflável deve ser compatível com a circunferência do braço; manguito pequeno"
+        },
+        {
+          "kind": "text",
+          "text": "tende a superestimar e grande pode subestimar."
+        },
+        {
+          "kind": "heading",
+          "text": "Passo a passo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Escolha membro permitido e manguito adequado. Evite acesso vascular, fístula, lesão ou restrição"
+        },
+        {
+          "kind": "text",
+          "text": "documentada."
+        },
+        {
+          "kind": "text",
+          "text": "• Posicione o marcador sobre a artéria e mantenha o braço apoiado na altura do coração quando"
+        },
+        {
+          "kind": "text",
+          "text": "possível."
+        },
+        {
+          "kind": "text",
+          "text": "• Programe intervalo de ciclos conforme necessidade e protocolo; ciclos muito frequentes podem causar"
+        },
+        {
+          "kind": "text",
+          "text": "dor, lesão e congestão venosa."
+        },
+        {
+          "kind": "text",
+          "text": "• Diante de valor inesperado, repita manualmente ou em outro membro permitido e avalie o paciente."
+        },
+        {
+          "kind": "text",
+          "text": "• Observe tendência e pressão arterial média, sem ignorar sistólica, diastólica e sinais de perfusão."
+        },
+        {
+          "kind": "heading",
+          "text": "Número incompatível com a clínica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Uma pressão muito baixa em paciente alerta e bem perfundido pode ser erro de técnica; uma pressão"
+        },
+        {
+          "kind": "text",
+          "text": "aparentemente aceitável em paciente frio, confuso e oligúrico pode não representar perfusão adequada."
+        },
+        {
+          "kind": "text",
+          "text": "Valide e comunique."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n07",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "07"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "6. Pressão arterial invasiva (PAI)",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "6. Pressão arterial invasiva (PAI)",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A PAI fornece pressão batimento a batimento por cateter arterial conectado a um transdutor. A"
+        },
+        {
+          "kind": "text",
+          "text": "instalação do cateter intra-arterial para monitorização segue competência profissional e protocolo"
+        },
+        {
+          "kind": "text",
+          "text": "institucional; a Resolução Cofen 703/2022 trata da execução pelo enfermeiro."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Elemento",
+              "Função",
+              "Cuidado",
+              ""
+            ],
+            [
+              "Cateter arterial",
+              "Transmite a pressão do vaso",
+              "Fixação, curativo, perfusão distal e sinais de\nsangramento/infecção.",
+              ""
+            ],
+            [
+              "Equipo rígido e flush",
+              "Mantém coluna líquida",
+              "Conexões firmes, ausência de ar e bolsa\npressurizada conforme protocolo.",
+              ""
+            ],
+            [
+              "Transdutor",
+              "Converte pressão em sinal",
+              "Nivelar no eixo flebostático e zerar conforme\nrotina/posição.",
+              ""
+            ],
+            [
+              "Curva arterial",
+              "Mostra qualidade do sinal",
+              "Observar morfologia; curva achatada ou\nexagerada pode distorcer valores.",
+              ""
+            ],
+            [
+              "Nunca fazer\nNão administrar medicamentos, coletar amostras sem técnica autorizada, realizar flush não prescrito ou\ndesconectar o sistema de PAI sem treinamento e protocolo. Uma desconexão pode causar hemorragia\nrápida.",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "headerRows": []
+        },
+        {
+          "kind": "text",
+          "text": "Vigilância do membro: temperatura, cor, dor, enchimento capilar, pulso distal, sangramento, hematoma"
+        },
+        {
+          "kind": "text",
+          "text": "e integridade do curativo. Alterações exigem comunicação imediata."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n08",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "08"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 9,
+      "title": "7. PVC e outras monitorizações invasivas",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "7. PVC e outras monitorizações invasivas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A pressão venosa central (PVC) é medida por cateter venoso central e transdutor. Isoladamente, não"
+        },
+        {
+          "kind": "text",
+          "text": "define volemia nem resposta a fluidos; deve ser interpretada com contexto clínico, tendência e outros"
+        },
+        {
+          "kind": "text",
+          "text": "dados."
+        },
+        {
+          "kind": "heading",
+          "text": "Cuidados com o sistema",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Manter sistema fechado, conexões seguras e técnica asséptica."
+        },
+        {
+          "kind": "text",
+          "text": "• Nivelar e zerar o transdutor conforme posição e protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "• Reconhecer que ventilação mecânica, tosse, esforço, posição e pressão intratorácica modificam o"
+        },
+        {
+          "kind": "text",
+          "text": "valor."
+        },
+        {
+          "kind": "text",
+          "text": "• Não usar o lúmen destinado à monitorização para infusões incompatíveis."
+        },
+        {
+          "kind": "text",
+          "text": "• Observar sinais de infecção, sangramento, exteriorização e obstrução do cateter."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Método",
+              "O que acompanha",
+              "Ponto crítico"
+            ],
+            [
+              "PVC",
+              "Pressão no sistema venoso central",
+              "Não é medida isolada confiável de volume\ncirculante."
+            ],
+            [
+              "PAP/CAP",
+              "Pressões pulmonares por cateter\nespecífico",
+              "Alto risco; requer equipe treinada e\nprotocolo rigoroso."
+            ],
+            [
+              "Débito cardíaco",
+              "Fluxo bombeado por minuto",
+              "Métodos e interpretações variam."
+            ],
+            [
+              "Avaliação\nultrassonográfica",
+              "Coração, pulmão e vasos à\nbeira-leito",
+              "Executada e interpretada por profissional\nhabilitado."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n09",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "09"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 10,
+      "title": "8. Capnografia, temperatura, glicemia e diurese",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "8. Capnografia, temperatura, glicemia e diurese",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "Capnografia",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Exibe CO₂ ao final da expiração e curva respiratória. Ajuda a detectar desconexão, hipoventilação,"
+        },
+        {
+          "kind": "text",
+          "text": "alterações de perfusão e problemas de via aérea. A curva é tão importante quanto o número."
+        },
+        {
+          "kind": "heading",
+          "text": "Temperatura",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Métodos periféricos e centrais não são diretamente equivalentes. Registre local e método; observe"
+        },
+        {
+          "kind": "text",
+          "text": "tendência, exposição ambiental, dispositivos de aquecimento e sinais clínicos."
+        },
+        {
+          "kind": "heading",
+          "text": "Glicemia capilar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Perfusão ruim, edema, hematócrito e contaminação da amostra podem alterar resultados. Valor"
+        },
+        {
+          "kind": "text",
+          "text": "incompatível com a clínica deve ser confirmado pelo método institucional."
+        },
+        {
+          "kind": "heading",
+          "text": "Diurese",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "É marcador de função renal e perfusão. Confira tempo, volume, permeabilidade do sistema, dobras e"
+        },
+        {
+          "kind": "text",
+          "text": "posição da bolsa. Oligúria não deve ser atribuída automaticamente a obstrução sem avaliação."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n10",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "10"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 11,
+      "title": "9. Equipamentos essenciais no CTI",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "9. Equipamentos essenciais no CTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Equipamento",
+              "Finalidade",
+              "Checagem essencial"
+            ],
+            [
+              "Monitor multiparamétrico",
+              "Vigilância contínua",
+              "Cabos, sensores, limites, bateria e rede."
+            ],
+            [
+              "Desfibrilador/cardioversor",
+              "Choques e estimulação conforme\nindicação",
+              "Autoteste, pás/eletrodos, bateria, cabo e\ncarro de emergência."
+            ],
+            [
+              "Ventilador mecânico",
+              "Suporte ventilatório invasivo ou\nnão invasivo",
+              "Circuito, alarmes, fonte de gases,\numidificação e bolsa-válvula-máscara\ndisponível."
+            ],
+            [
+              "Bomba de infusão",
+              "Administração controlada",
+              "Equipo compatível, programação,\nidentificação da linha, bateria e alarmes."
+            ],
+            [
+              "Aspirador",
+              "Remoção de secreções",
+              "Vácuo, frasco, extensão, filtro e pressão\nregulada."
+            ],
+            [
+              "Cama elétrica",
+              "Posicionamento e segurança",
+              "Freios, grades, comandos, cabos e posição\npara emergência."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Todo equipamento deve estar limpo, funcional, ligado à fonte correta e com acessórios compatíveis."
+        },
+        {
+          "kind": "text",
+          "text": "Falha, dano, queda, cabo rompido ou desempenho irregular devem ser retirados de uso e comunicados"
+        },
+        {
+          "kind": "text",
+          "text": "conforme fluxo da engenharia clínica."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n11",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "11"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 12,
+      "title": "10. Dispositivos, drenos e acessos",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "10. Dispositivos, drenos e acessos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Dispositivo",
+              "Monitorar",
+              "Sinais de alerta",
+              ""
+            ],
+            [
+              "Cateter venoso central",
+              "Curativo, fixação, conexões e\nlúmens",
+              "Dor, hiperemia, secreção, sangramento,\nexteriorização e resistência.",
+              ""
+            ],
+            [
+              "Cateter arterial",
+              "Curva, curativo e perfusão distal",
+              "Sangramento, palidez, frialdade, dor,\nausência de pulso e curva alterada.",
+              ""
+            ],
+            [
+              "Sonda vesical",
+              "Diurese, cor, fluxo e sistema\nfechado",
+              "Oligúria, hematúria, obstrução, vazamento\ne desconexão.",
+              ""
+            ],
+            [
+              "Sonda enteral",
+              "Fixação, marca externa e\npermeabilidade",
+              "Deslocamento, tosse, vômito, distensão e\nobstrução.",
+              ""
+            ],
+            [
+              "Dreno torácico",
+              "Oscilação, débito, aspecto e\nsistema",
+              "Desconexão, borbulhamento novo,\nausência súbita de débito com piora,\nsangramento.",
+              ""
+            ],
+            [
+              "Dreno cirúrgico",
+              "Débito, aspecto, sucção e inserção",
+              "Aumento súbito, sangue vivo, perda de\nvácuo ou exteriorização.",
+              ""
+            ],
+            [
+              "Regra de ouro\nNunca clampear, ordenhar, lavar, reconectar ou reposicionar um dispositivo invasivo sem indicação,\ntreinamento e protocolo. Proteja o paciente, mantenha o sistema seguro e acione o enfermeiro/equipe.",
+              "",
+              "",
+              ""
+            ]
+          ],
+          "headerRows": []
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n12",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "12"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 13,
+      "title": "11. Alarmes, artefatos e falhas",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "11. Alarmes, artefatos e falhas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Problema",
+              "Possíveis causas",
+              "Resposta segura"
+            ],
+            [
+              "Alarme repetido de SpO₂",
+              "Baixa perfusão, movimento, sensor\nsolto ou hipoxemia real",
+              "Avaliar paciente, curva e sensor;\nconfirmar queda real."
+            ],
+            [
+              "FC muito alta sem pulso\ncorrespondente",
+              "Artefato, tremor ou dupla contagem",
+              "Palpar pulso, revisar ECG e eletrodos."
+            ],
+            [
+              "PAI incompatível",
+              "Nível/zero, bolha, dobra ou curva\namortecida",
+              "Avaliar paciente, curva, transdutor e\nsistema; comunicar."
+            ],
+            [
+              "Ventilador em alta\npressão",
+              "Secreção, tosse, dobra, mordida,\nbroncoespasmo ou piora pulmonar",
+              "Avaliar paciente e circuito; acionar\nequipe, sem simplesmente aumentar\nlimites."
+            ],
+            [
+              "Equipamento desligado",
+              "Bateria, tomada, cabo ou falha\ninterna",
+              "Manter suporte alternativo, conectar\nfonte segura e substituir equipamento."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Alarme por fadiga: muitos alarmes sem ação reduzem a capacidade de reconhecer o evento verdadeiro."
+        },
+        {
+          "kind": "text",
+          "text": "Ajustar limites deve ser uma decisão clínica compatível com prescrição e protocolo - nunca uma"
+        },
+        {
+          "kind": "text",
+          "text": "estratégia para “deixar o setor quieto”."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n13",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "13"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 14,
+      "title": "12. Checklist do início do turno",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "12. Checklist do início do turno",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "☐ Identificar paciente, diagnóstico, riscos, metas e suporte atual."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Avaliar consciência, respiração, circulação, dor, pele, perfusão e dispositivos."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Conferir monitor, derivação, sensores, alarmes, curvas e tendências."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Revisar oxigênio/ventilador, aspiração, bolsa-válvula-máscara e material de emergência."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Conferir bombas, soluções, linhas, concentrações, volumes e acessos."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Inspecionar cateteres, sondas, drenos, curativos, fixações e débitos."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Checar balanço hídrico, diurese, glicemia, temperatura e exames pendentes."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Verificar grades, freios, cabeceira, campainha, identificação e prevenção de quedas/lesão por pressão."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Registrar achados e comunicar prioridades."
+        },
+        {
+          "kind": "heading",
+          "text": "Checklist antes do transporte",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "☐ Destino e equipe confirmados; estabilidade avaliada."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Oxigênio suficiente com reserva; ventilação e aspiração planejadas."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Baterias carregadas; cabos organizados; bombas fixadas."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Monitorização portátil adequada e material de emergência disponível."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Drenos, sondas, acessos e tubos fixados, visíveis e sem tração."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Documentos, medicações e comunicação com o setor de destino concluídos."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n14",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "14"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 15,
+      "title": "Mapas mentais para revisão",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapas mentais para revisão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Leia cada mapa e depois tente explicar os blocos sem consultar. Confirme condutas e metas nos"
+        },
+        {
+          "kind": "text",
+          "text": "protocolos institucionais."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n15",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "15"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 16,
+      "title": "Mapa 1 - Organização física do CTI",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 1 - Organização física do CTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Relaciona leito, equipamentos, segurança, fluxos e materiais essenciais."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-16-1.webp",
+          "alt": "Ilustração da apostila na página 16",
+          "sha256": "6aff596ab5e1256bd6eb369db6da5c326a2ea8d506472ba471ac6b1082f002d1"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 20. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n16",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "16"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 17,
+      "title": "Mapa 2 - Monitorização e sinais vitais",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 2 - Monitorização e sinais vitais",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Síntese da avaliação dos parâmetros e de fatores que alteram a leitura."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-17-1.webp",
+          "alt": "Ilustração da apostila na página 17",
+          "sha256": "27b5e72848dae31bd31aff17377f6df149923e08cc37c1c7ff2f247f9541dc50"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 53. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n17",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "17"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 18,
+      "title": "Mapa 3 - Monitorização cardíaca contínua",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 3 - Monitorização cardíaca contínua",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Revisa preparo da pele, eletrodos, derivações, alarmes e artefatos."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-18-1.webp",
+          "alt": "Ilustração da apostila na página 18",
+          "sha256": "99c4c468cfc44d7491355b03db9acef499a2738cef0b68034ca9d9342395ff47"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 54. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n18",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "18"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 19,
+      "title": "Mapa 4 - Pressão arterial invasiva",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 4 - Pressão arterial invasiva",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Organiza componentes, indicações, nivelamento, curva e complicações."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-19-1.webp",
+          "alt": "Ilustração da apostila na página 19",
+          "sha256": "e05bf0599b74d14fb5735aa419f8cb9b1c5b824b3fd6f83ebb7409de5d08f868"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 61. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n19",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "19"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 20,
+      "title": "Mapa 5 - Pressão venosa central",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 5 - Pressão venosa central",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Resume sistema, medida, limitações e cuidados com o cateter/transdutor."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-20-1.webp",
+          "alt": "Ilustração da apostila na página 20",
+          "sha256": "1a2dc769f4a34aadc667ddfc0ff80a19df917c582ec8701cdfe909f7ecd7ef0d"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 63. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n20",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "20"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 21,
+      "title": "Mapa 6 - Perfusão periférica",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 6 - Perfusão periférica",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Integra pele, temperatura, pulso, enchimento capilar e contexto hemodinâmico."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-21-1.webp",
+          "alt": "Ilustração da apostila na página 21",
+          "sha256": "d4a8bde59b5f908e66febc1a8cded672c8277a7c63edbd3df7b032e16a4839d0"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 59. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n21",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "21"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 22,
+      "title": "Mapa 7 - Linha arterial",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 7 - Linha arterial",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Reforça montagem, monitorização, coleta, segurança e sinais de complicação."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/monitorizacao-equipamentos-22-1.webp",
+          "alt": "Ilustração da apostila na página 22",
+          "sha256": "4b8a572270410988d55962bcba91c4cb791bbdd02e0841ad457f80edb534978e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 49. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n22",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "22"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 23,
+      "title": "Situações para raciocinar",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Situações para raciocinar",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "1. SpO₂ cai para 78%, mas o paciente conversa",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Avalie respiração, coloração e consciência; confira curva, posição e perfusão do sensor. Se o valor não se"
+        },
+        {
+          "kind": "text",
+          "text": "confirmar, corrija o sensor e registre. Se houver dúvida ou alteração clínica, comunique imediatamente."
+        },
+        {
+          "kind": "heading",
+          "text": "2. Monitor mostra taquicardia de 180 bpm",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Palpe pulso, avalie estabilidade e observe o traçado. Verifique tremor/eletrodos sem atrasar o chamado"
+        },
+        {
+          "kind": "text",
+          "text": "da equipe se o pulso estiver realmente rápido ou houver sintomas."
+        },
+        {
+          "kind": "heading",
+          "text": "3. PAI mostra 60/30 mmHg após mudança de decúbito",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Avalie o paciente, confira nível do transdutor, curva, conexões e zero. Reposicionamento pode alterar o"
+        },
+        {
+          "kind": "text",
+          "text": "nível; não aceite nem descarte o valor sem validação."
+        },
+        {
+          "kind": "heading",
+          "text": "4. Alarme de alta pressão no ventilador",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Observe paciente e circuito: tosse, secreção, dobra, mordida, condensado ou piora respiratória. Acione a"
+        },
+        {
+          "kind": "text",
+          "text": "equipe e mantenha suporte seguro. Não silencie permanentemente nem aumente limites por conta"
+        },
+        {
+          "kind": "text",
+          "text": "própria."
+        },
+        {
+          "kind": "heading",
+          "text": "5. Dreno torácico deixa de oscilar e o paciente piora",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Verifique dobras, compressões, posição e conexões sem manipulação indevida. Comunique"
+        },
+        {
+          "kind": "text",
+          "text": "imediatamente: pode haver obstrução, mudança clínica ou problema do sistema."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n23",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "23"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 24,
+      "title": "Referências principais",
+      "category": "Monitorização e equipamentos",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Referências principais",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Assistência Segura: uma reflexão teórica aplicada à prática\nhttps://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-1-assistencia-s\negura-uma-reflexao-teorica-aplicada-a-pratica.pdf",
+          "lines": [
+            "ANVISA. Assistência Segura: uma reflexão teórica aplicada à prática",
+            "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-1-assistencia-s",
+            "egura-uma-reflexao-teorica-aplicada-a-pratica.pdf"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Resolução nº 703/2022 - punção arterial e cateter intra-arterial para PAI\nhttps://www.cofen.gov.br/resolucao-cofen-no-703-2022/",
+          "lines": [
+            "COFEN. Resolução nº 703/2022 - punção arterial e cateter intra-arterial para PAI",
+            "https://www.cofen.gov.br/resolucao-cofen-no-703-2022/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Curso de Monitorização do Paciente Crítico\nhttps://biblioteca.cofen.gov.br/videos/curso-de-monitorizacao-do-paciente-critico-atuacao-da-equipe-de-enfermagem/",
+          "lines": [
+            "COFEN. Curso de Monitorização do Paciente Crítico",
+            "https://biblioteca.cofen.gov.br/videos/curso-de-monitorizacao-do-paciente-critico-atuacao-da-equipe-de-enfermagem/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "American Heart Association. Practice Standards for ECG Monitoring in Hospital Settings\nhttps://professional.heart.org/en/guidelines-statements/update-to-practice-standards-for-electrocardiographic-monitori\nng-in-hospitalcircd1700041_revised",
+          "lines": [
+            "American Heart Association. Practice Standards for ECG Monitoring in Hospital Settings",
+            "https://professional.heart.org/en/guidelines-statements/update-to-practice-standards-for-electrocardiographic-monitori",
+            "ng-in-hospitalcircd1700041_revised"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "SCCM. Surviving Sepsis Campaign - Adult Guidelines\nhttps://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines",
+          "lines": [
+            "SCCM. Surviving Sepsis Campaign - Adult Guidelines",
+            "https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "SCCM. Hemodynamic Monitoring in Critical Care\nhttps://www.sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccm-pod-517-benefits-of-hemodynam\nic-monitoring-in-critical-care",
+          "lines": [
+            "SCCM. Hemodynamic Monitoring in Critical Care",
+            "https://www.sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccm-pod-517-benefits-of-hemodynam",
+            "ic-monitoring-in-critical-care"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Material complementar fornecido: 350 mapas mentais UTI atualizado\nUso educacional na seção de mapas mentais.",
+          "lines": [
+            "Material complementar fornecido: 350 mapas mentais UTI atualizado",
+            "Uso educacional na seção de mapas mentais."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "Aviso educacional",
+          "runs": [
+            [
+              {
+                "text": "Aviso educacional",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Esta apostila apoia estudo e estágio supervisionado. Não substitui avaliação profissional, manuais dos"
+        },
+        {
+          "kind": "text",
+          "text": "fabricantes, prescrição, treinamento do equipamento nem protocolos do hospital."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO\n24",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • MONITORIZAÇÃO E EQUIPAMENTOS • CTI ADULTO",
+            "24"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-1-assistencia-segura-uma-reflexao-teorica-aplicada-a-pratica.pdf",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-1-assistencia-s"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-1-assistencia-segura-uma-reflexao-teorica-aplicada-a-pratica.pdf",
+          "label": "egura-uma-reflexao-teorica-aplicada-a-pratica.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/resolucao-cofen-no-703-2022/",
+          "label": "https://www.cofen.gov.br/resolucao-cofen-no-703-2022/"
+        },
+        {
+          "kind": "external",
+          "href": "https://biblioteca.cofen.gov.br/videos/curso-de-monitorizacao-do-paciente-critico-atuacao-da-equipe-de-enfermagem/",
+          "label": "https://biblioteca.cofen.gov.br/videos/curso-de-monitorizacao-do-paciente-critico-atuacao-da-equipe-de-enfermagem/"
+        },
+        {
+          "kind": "external",
+          "href": "https://professional.heart.org/en/guidelines-statements/update-to-practice-standards-for-electrocardiographic-monitoring-in-hospitalcircd1700041_revised",
+          "label": "https://professional.heart.org/en/guidelines-statements/update-to-practice-standards-for-electrocardiographic-monitori"
+        },
+        {
+          "kind": "external",
+          "href": "https://professional.heart.org/en/guidelines-statements/update-to-practice-standards-for-electrocardiographic-monitoring-in-hospitalcircd1700041_revised",
+          "label": "ng-in-hospitalcircd1700041_revised"
+        },
+        {
+          "kind": "external",
+          "href": "https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines",
+          "label": "https://sccm.org/survivingsepsiscampaign/guidelines-and-resources/surviving-sepsis-campaign-adult-guidelines"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccm-pod-517-benefits-of-hemodynamic-monitoring-in-critical-care",
+          "label": "https://www.sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccm-pod-517-benefits-of-hemodynam"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccm-pod-517-benefits-of-hemodynamic-monitoring-in-critical-care",
+          "label": "ic-monitoring-in-critical-care"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Capa",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "title": "Como utilizar esta apostila",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "title": "1. Monitorização: do dado à decisão",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "title": "2. Monitor multiparamétrico",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "title": "3. ECG contínuo e frequência cardíaca",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "title": "4. Oximetria de pulso",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "title": "5. Pressão arterial não invasiva",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "title": "6. Pressão arterial invasiva (PAI)",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "title": "7. PVC e outras monitorizações invasivas",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "title": "8. Capnografia, temperatura, glicemia e diurese",
+      "start": 10,
+      "end": 10
+    },
+    {
+      "title": "9. Equipamentos essenciais no CTI",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "title": "10. Dispositivos, drenos e acessos",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "title": "11. Alarmes, artefatos e falhas",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "title": "12. Checklist do início do turno",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "title": "Mapas mentais para revisão",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "title": "Mapa 1 - Organização física do CTI",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "title": "Mapa 2 - Monitorização e sinais vitais",
+      "start": 17,
+      "end": 17
+    },
+    {
+      "title": "Mapa 3 - Monitorização cardíaca contínua",
+      "start": 18,
+      "end": 18
+    },
+    {
+      "title": "Mapa 4 - Pressão arterial invasiva",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "title": "Mapa 5 - Pressão venosa central",
+      "start": 20,
+      "end": 20
+    },
+    {
+      "title": "Mapa 6 - Perfusão periférica",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "title": "Mapa 7 - Linha arterial",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "title": "Situações para raciocinar",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "title": "Referências principais",
+      "start": 24,
+      "end": 24
+    }
+  ]
+}

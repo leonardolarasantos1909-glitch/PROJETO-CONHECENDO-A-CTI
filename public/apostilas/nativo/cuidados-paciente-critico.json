@@ -1,0 +1,2566 @@
+{
+  "version": 1,
+  "source": "/materiais/apostilas/cuidados-paciente-critico.pdf",
+  "sourceSha256": "cc4befd2a5e038f21f58978c83c496cc6b68561f311f6c898e83f29daf953f23",
+  "pageCount": 26,
+  "pages": [
+    {
+      "number": 1,
+      "title": "CUIDADOS COM O PACIENTE CRÍTICO",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "CUIDADOS COM\nO PACIENTE\nCRÍTICO",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "CUIDADOS COM",
+            "O PACIENTE",
+            "CRÍTICO"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Apostila em fichas para o técnico de enfermagem no CTI adulto"
+        },
+        {
+          "kind": "text",
+          "text": "Paciente",
+          "runs": [
+            [
+              {
+                "text": "Paciente",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Sinais",
+          "runs": [
+            [
+              {
+                "text": "Sinais",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Dispositivos",
+          "runs": [
+            [
+              {
+                "text": "Dispositivos",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Registro",
+          "runs": [
+            [
+              {
+                "text": "Registro",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Consciência e conforto"
+        },
+        {
+          "kind": "text",
+          "text": "Tendências e perfusão"
+        },
+        {
+          "kind": "text",
+          "text": "Posição e função"
+        },
+        {
+          "kind": "text",
+          "text": "Comunique e anote"
+        },
+        {
+          "kind": "heading",
+          "text": "Avaliar, prevenir, reconhecer e comunicar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O paciente crítico exige atenção contínua às mudanças. Esta apostila reúne cuidados frequentes e"
+        },
+        {
+          "kind": "text",
+          "text": "sinais de alerta; não substitui prescrição, treinamento, supervisão do enfermeiro ou protocolo do"
+        },
+        {
+          "kind": "text",
+          "text": "serviço."
+        },
+        {
+          "kind": "text",
+          "text": "Setembro de 2026 • Referências oficiais e diretrizes clínicas ao final"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n01",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "01"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 2,
+      "title": "Como estudar estas fichas",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Como estudar estas fichas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Em cada tema, leia primeiro o motivo clínico e depois a ação prática. Ao chegar ao leito, organize seu"
+        },
+        {
+          "kind": "text",
+          "text": "raciocínio: o que mudou, quando mudou, qual o risco e quem precisa saber agora?"
+        },
+        {
+          "kind": "heading",
+          "text": "Seu papel no cuidado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O técnico participa da observação, execução de cuidados e registro sob supervisão do enfermeiro,"
+        },
+        {
+          "kind": "text",
+          "text": "seguindo prescrição e protocolos. Diagnóstico, decisões terapêuticas e ajustes complexos pertencem"
+        },
+        {
+          "kind": "text",
+          "text": "aos profissionais habilitados responsáveis."
+        },
+        {
+          "kind": "heading",
+          "text": "Mapa de prioridades",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Imediato: via aérea/respiração, circulação, consciência e sinais de deterioração."
+        },
+        {
+          "kind": "text",
+          "text": "• Contínuo: medicamentos, dispositivos, diurese, pele, dor, segurança e prevenção de infecção."
+        },
+        {
+          "kind": "text",
+          "text": "• Em toda mudança: confirmar achado, proteger paciente, comunicar, registrar intervenção e"
+        },
+        {
+          "kind": "text",
+          "text": "resposta."
+        },
+        {
+          "kind": "heading",
+          "text": "1. Primeira avaliação e prioridades",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Paciente crítico pode mudar rapidamente. Compare o estado atual com o anterior e comunique"
+        },
+        {
+          "kind": "text",
+          "text": "alterações: tendência e contexto são tão importantes quanto um número isolado."
+        },
+        {
+          "kind": "heading",
+          "text": "01 Recebimento do plantão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Confira identificação, motivo da internação, alergias, metas e restrições, dispositivos, bombas,"
+        },
+        {
+          "kind": "text",
+          "text": "medicações de alto risco e intercorrências."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Faça conferência à beira-leito conforme rotina e esclareça dúvidas antes de assumir os cuidados."
+        },
+        {
+          "kind": "heading",
+          "text": "02 Identificação segura",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Use pelo menos dois identificadores conforme protocolo. Leito e aparência não substituem"
+        },
+        {
+          "kind": "text",
+          "text": "identificação."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Antes de medicação, coleta, procedimento, dieta ou transporte, confira pulseira e prescrição."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n02",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "02"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "03 Abordagem ABCDE",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "03 Abordagem ABCDE",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "A: via aérea; B: respiração; C: circulação; D: estado neurológico; E: exposição/pele. É uma estrutura"
+        },
+        {
+          "kind": "text",
+          "text": "para reconhecer deterioração."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Se houver instabilidade, acione a equipe imediatamente e atue dentro do protocolo e da sua"
+        },
+        {
+          "kind": "text",
+          "text": "competência."
+        },
+        {
+          "kind": "heading",
+          "text": "04 Tendências dos sinais vitais",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "PA, PAM, FC, FR, SpO₂ e temperatura precisam ser interpretados com linha de base e condição clínica."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Documente valores e horários, confirme achado inesperado e comunique piora persistente ou súbita."
+        },
+        {
+          "kind": "heading",
+          "text": "05 Perfusão periférica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Cor, temperatura das extremidades, enchimento capilar, consciência e diurese podem indicar"
+        },
+        {
+          "kind": "text",
+          "text": "alteração de perfusão."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe em conjunto com PA e contexto; não considere PAM isolada suficiente para avaliar o paciente."
+        },
+        {
+          "kind": "heading",
+          "text": "06 Mudança de consciência",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Confusão nova, sonolência excessiva, agitação e menor resposta podem refletir hipóxia, perfusão,"
+        },
+        {
+          "kind": "text",
+          "text": "glicemia, sedação ou outra causa."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Avalie segurança da via aérea, glicemia conforme protocolo, sinais vitais e avise a equipe."
+        },
+        {
+          "kind": "heading",
+          "text": "2. Respiração e via aérea",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O paciente vem antes do monitor. A oxigenação pode deteriorar mesmo com dispositivos"
+        },
+        {
+          "kind": "text",
+          "text": "aparentemente conectados."
+        },
+        {
+          "kind": "heading",
+          "text": "07 Padrão respiratório",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Observe FR, profundidade, uso de musculatura acessória, cianose, fala e movimento torácico."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Taquipneia, esforço ou redução da consciência exigem avaliação rápida, mesmo que SpO₂ ainda esteja"
+        },
+        {
+          "kind": "text",
+          "text": "aceitável."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n03",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "03"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "08 Oximetria e oxigênio",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "08 Oximetria e oxigênio",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "SpO₂ estima saturação; não mede CO₂ e pode sofrer interferência por má perfusão ou sensor"
+        },
+        {
+          "kind": "text",
+          "text": "inadequado."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Compare com sinais clínicos, meta prescrita, dispositivo e posição do sensor."
+        },
+        {
+          "kind": "heading",
+          "text": "09 Ventilação mecânica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "O cuidado inclui via aérea, fixação, circuito, valores medidos, alarmes e condição do paciente."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Não silencie alarme sem avaliar. Confirme tubo e conexões antes e após banho, virada ou transporte."
+        },
+        {
+          "kind": "heading",
+          "text": "10 Aspiração de via aérea",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Indicada por sinais clínicos de secreções; pode provocar dessaturação e alterações hemodinâmicas."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Siga técnica e atribuições institucionais, monitore resposta e registre aspecto de secreção quando"
+        },
+        {
+          "kind": "text",
+          "text": "pertinente."
+        },
+        {
+          "kind": "heading",
+          "text": "11 Prevenção de pneumonia associada à VM",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Inclui cabeceira quando permitida, higiene oral, cuidado com cuff e avaliação diária da necessidade de"
+        },
+        {
+          "kind": "text",
+          "text": "ventilação pela equipe."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confirme cabeceira, realize higiene conforme protocolo e comunique secreção, alteração respiratória"
+        },
+        {
+          "kind": "text",
+          "text": "ou falha no dispositivo."
+        },
+        {
+          "kind": "heading",
+          "text": "12 Risco de broncoaspiração",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Rebaixamento de consciência, disfagia e dieta enteral podem aumentar risco, mas a avaliação é"
+        },
+        {
+          "kind": "text",
+          "text": "individual."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe tosse, vômito, distensão, posição e alterações respiratórias; siga rotina da dieta e avise"
+        },
+        {
+          "kind": "text",
+          "text": "intercorrências."
+        },
+        {
+          "kind": "heading",
+          "text": "3. Circulação, perfusão e terapias",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Acompanhe resposta a fluidos, drogas vasoativas e dispositivos invasivos sem improvisar ajustes."
+        },
+        {
+          "kind": "text",
+          "text": "Identifique cedo sinais de choque e sangramento."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n04",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "04"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "13 Pressão arterial invasiva (PAI)",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "13 Pressão arterial invasiva (PAI)",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Cateter arterial permite monitorização contínua; valores dependem de sistema íntegro e nivelamento"
+        },
+        {
+          "kind": "text",
+          "text": "correto."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe curva, fixação, local, sangramento e discrepâncias. Zeragem e manejo conforme"
+        },
+        {
+          "kind": "text",
+          "text": "protocolo/equipe habilitada."
+        },
+        {
+          "kind": "heading",
+          "text": "14 Drogas vasoativas em bomba",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Noradrenalina e outros agentes alteram circulação; interrupção, erro de concentração e"
+        },
+        {
+          "kind": "text",
+          "text": "extravasamento podem ser graves."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confira identificação da linha e bomba, acesso, volume remanescente, meta prescrita e resposta;"
+        },
+        {
+          "kind": "text",
+          "text": "avise qualquer falha."
+        },
+        {
+          "kind": "heading",
+          "text": "15 Cateter venoso central (CVC)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Usado para terapias selecionadas; infecção, obstrução, deslocamento e extravasamento são riscos."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe curativo, conexões, permeabilidade, dor, hiperemia, secreção e integridade da linha; técnica"
+        },
+        {
+          "kind": "text",
+          "text": "asséptica."
+        },
+        {
+          "kind": "heading",
+          "text": "16 Acesso venoso periférico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Pode falhar por infiltração, flebite ou extravasamento, sobretudo em infusões irritantes."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Inspecione local e queixa de dor/ardor; registre e comunique alteração antes de seguir infusão."
+        },
+        {
+          "kind": "heading",
+          "text": "17 Sangramento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Anticoagulação, procedimentos e coagulopatia alteram risco. Sangramento oculto também é possível."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe curativos, drenos, urina, fezes, mucosas, PA e FC; comunique nova perda ou piora."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n05",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "05"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "18 Reposição de volume",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "18 Reposição de volume",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Entrada de fluidos deve ser cotejada com diurese, edema, perfusão e respiração."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Registre volume infundido corretamente e observe sinais de sobrecarga ou hipoperfusão."
+        },
+        {
+          "kind": "heading",
+          "text": "4. Rins, metabolismo e nutrição",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O registro correto permite reconhecer disfunção e acompanhar tratamento. Um valor deve sempre ser"
+        },
+        {
+          "kind": "text",
+          "text": "relacionado ao período em que foi medido."
+        },
+        {
+          "kind": "heading",
+          "text": "19 Balanço hídrico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Soma entradas e saídas no intervalo definido; erros de medida podem comprometer decisões."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Inclua infusões, dietas, lavagens quando previstas, diurese, drenos e outras perdas segundo protocolo."
+        },
+        {
+          "kind": "heading",
+          "text": "20 Diurese",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Queda persistente pode sugerir disfunção renal, hipoperfusão, obstrução do sistema ou outra causa."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Meça por horário, verifique coletor e dobras, compare com período anterior e avise queda inesperada."
+        },
+        {
+          "kind": "heading",
+          "text": "21 Cateter vesical de demora",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Sistema fechado e indicação revisada ajudam a reduzir infecção urinária associada ao cateter."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Mantenha coletor abaixo da bexiga, evite dobras e desconexões, cuide da fixação e registre"
+        },
+        {
+          "kind": "text",
+          "text": "aspecto/volume."
+        },
+        {
+          "kind": "heading",
+          "text": "22 Glicemia capilar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Hipoglicemia e hiperglicemia podem alterar consciência e evolução clínica."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confira horários, protocolo de insulina, dieta e valor inesperado; comunique e aja pelo protocolo de"
+        },
+        {
+          "kind": "text",
+          "text": "hipoglicemia."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n06",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "06"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "23 Eletrólitos",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "23 Eletrólitos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Potássio, sódio, cálcio e magnésio influenciam ritmo cardíaco, músculos e consciência."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe resultados comunicados, ECG, sintomas e infusões; eletrólitos concentrados exigem alta"
+        },
+        {
+          "kind": "text",
+          "text": "vigilância."
+        },
+        {
+          "kind": "heading",
+          "text": "24 Dieta enteral",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "A nutrição pode ser por sonda nasogástrica ou nasoenteral, conforme prescrição; deslocamento e"
+        },
+        {
+          "kind": "text",
+          "text": "intolerância são riscos."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confirme identificação e posicionamento segundo rotina antes de administrar, cabeceira e sinais de"
+        },
+        {
+          "kind": "text",
+          "text": "intolerância."
+        },
+        {
+          "kind": "heading",
+          "text": "25 Náusea, evacuação e abdome",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Distensão, vômitos, diarreia e ausência de evacuação podem influenciar dieta, hidratação e risco de"
+        },
+        {
+          "kind": "text",
+          "text": "aspiração."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Registre frequência, volume/aspecto pertinente e comunique mudança importante."
+        },
+        {
+          "kind": "heading",
+          "text": "5. Pele, mobilidade e conforto",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Imobilidade, umidade, dispositivos e baixa perfusão aumentam risco de lesão. Prevenção é contínua e"
+        },
+        {
+          "kind": "text",
+          "text": "individualizada."
+        },
+        {
+          "kind": "heading",
+          "text": "26 Avaliação da pele",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Inspecione proeminências ósseas, sacro, calcâneos, occipital e áreas sob dispositivos."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Descreva localização e aspecto de alteração e avise o enfermeiro; não massageie área hiperemiada."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n07",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "07"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "27 Mudança de decúbito",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "27 Mudança de decúbito",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Reposicionamento distribui pressão; frequência e técnica dependem de tolerância, dispositivos e plano"
+        },
+        {
+          "kind": "text",
+          "text": "de cuidado."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Planeje com equipe, proteja linhas/tubo, use recursos de alívio de pressão e reavalie pele e sinais"
+        },
+        {
+          "kind": "text",
+          "text": "vitais."
+        },
+        {
+          "kind": "heading",
+          "text": "28 Dispositivos e lesão por pressão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Máscaras, cânulas, fixadores, oxímetros e meias podem comprimir pele."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Verifique pontos de contato e proteção adequada, sem comprometer função do dispositivo."
+        },
+        {
+          "kind": "heading",
+          "text": "29 Higiene e banho",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Além de conforto, é oportunidade de examinar pele, dispositivos e nível de consciência."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Organize materiais, preserve privacidade e temperatura, evite tração e confira tudo ao final."
+        },
+        {
+          "kind": "heading",
+          "text": "30 Dor",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "O paciente pode relatar dor mesmo intubado; quando não consegue, escalas comportamentais"
+        },
+        {
+          "kind": "text",
+          "text": "ajudam."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Aplique escala institucional, observe antes/depois de cuidados e comunique dor não controlada."
+        },
+        {
+          "kind": "heading",
+          "text": "31 Sono e ambiente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Ruído, luz, dor e procedimentos fragmentam sono, aumentando desconforto."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Agrupe cuidados quando possível, oriente dia/noite e reduza estímulos sem atrasar cuidados"
+        },
+        {
+          "kind": "text",
+          "text": "necessários."
+        },
+        {
+          "kind": "heading",
+          "text": "32 Mobilização precoce",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Pode reduzir consequências da imobilidade quando planejada para paciente elegível."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Não mobilize sem avaliar estabilidade e apoio. Proteja dispositivos e interrompa se houver intolerância."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n08",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "08"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 9,
+      "title": "6. Neurológico, sedação e delirium",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "6. Neurológico, sedação e delirium",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Sedação, dor e delirium são dimensões diferentes. Escalas e comunicação ajudam a encontrar"
+        },
+        {
+          "kind": "text",
+          "text": "mudanças sutis."
+        },
+        {
+          "kind": "heading",
+          "text": "33 Escala de sedação (RASS)",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Expressa nível de agitação/sedação; meta é individualizada e prescrita pela equipe."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Registre valor conforme treinamento e comunique desvio da meta ou mudança súbita."
+        },
+        {
+          "kind": "heading",
+          "text": "34 Delirium",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Alteração aguda e flutuante de atenção e consciência; pode ser hipoativo, sem agitação evidente."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Observe flutuação, sono, orientação e comportamento; informe para avaliação com ferramenta do"
+        },
+        {
+          "kind": "text",
+          "text": "setor."
+        },
+        {
+          "kind": "heading",
+          "text": "35 Orientação e comunicação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Fale com o paciente, explique procedimentos e ofereça recursos de comunicação se ele não consegue"
+        },
+        {
+          "kind": "text",
+          "text": "falar."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Cheque compreensão e necessidades básicas; respeite privacidade e autonomia sempre que possível."
+        },
+        {
+          "kind": "heading",
+          "text": "36 Convulsão ou déficit focal novo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Movimentos anormais, assimetria, fraqueza ou mudança súbita de pupilas/resposta requerem"
+        },
+        {
+          "kind": "text",
+          "text": "avaliação imediata."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Proteja contra trauma, marque início e duração, avalie via aérea e acione a equipe; não contenha à"
+        },
+        {
+          "kind": "text",
+          "text": "força."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n09",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "09"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 10,
+      "title": "37 Família e acolhimento",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "37 Família e acolhimento",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Presença e informação adequada podem apoiar recuperação e reduzir desorientação, conforme"
+        },
+        {
+          "kind": "text",
+          "text": "políticas do serviço."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Identifique pessoa autorizada, acolha dúvidas e direcione decisões e informações clínicas à equipe"
+        },
+        {
+          "kind": "text",
+          "text": "responsável."
+        },
+        {
+          "kind": "heading",
+          "text": "7. Segurança, medicações e procedimentos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "No CTI há muitas linhas, bombas e medicamentos de alta vigilância. Rotina padronizada diminui erros."
+        },
+        {
+          "kind": "heading",
+          "text": "38 Medicamentos de alta vigilância",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Insulina, anticoagulantes, opioides, sedativos, vasopressores e eletrólitos concentrados exigem"
+        },
+        {
+          "kind": "text",
+          "text": "barreiras adicionais."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Aplique dupla checagem onde indicada, confira bomba, via, concentração, paciente e monitorização."
+        },
+        {
+          "kind": "heading",
+          "text": "39 Compatibilidade e identificação das linhas",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Misturar soluções incompatíveis pode precipitar ou reduzir efeito; linha sem etiqueta favorece erros."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Não conecte em via desconhecida; identifique solução, paciente, horário e linha conforme protocolo e"
+        },
+        {
+          "kind": "text",
+          "text": "consulte farmácia/equipe."
+        },
+        {
+          "kind": "heading",
+          "text": "40 Higiene das mãos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Medida essencial antes e depois do contato, procedimento, exposição a fluidos e entorno do paciente."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Luvas não substituem higiene das mãos; siga precauções e técnica institucional."
+        },
+        {
+          "kind": "heading",
+          "text": "41 Precauções e isolamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Contato, gotículas e aerossóis exigem medidas específicas segundo agente e procedimento."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confira sinalização, equipamento de proteção, transporte e limpeza de itens compartilhados."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n10",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "10"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 11,
+      "title": "42 Prevenção de quedas",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "42 Prevenção de quedas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Mesmo paciente crítico pode tentar levantar quando melhora, fica confuso ou muda sedação."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Avalie risco conforme protocolo, organize leito e campainha, garanta assistência na mobilização."
+        },
+        {
+          "kind": "heading",
+          "text": "43 Coletas e resultados críticos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Resultados podem demandar resposta rápida; coleta errada pode levar a tratamento equivocado."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Confirme identificação, recipiente e horário; comunique resultado crítico segundo fluxo e registre"
+        },
+        {
+          "kind": "text",
+          "text": "comunicação."
+        },
+        {
+          "kind": "heading",
+          "text": "44 Transporte intra-hospitalar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Movimento e troca de equipamentos aumentam risco de perda de via aérea, infusão e monitorização."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Equipe define plano; confira identificação, dispositivos, oxigênio, bombas, bateria e documentação"
+        },
+        {
+          "kind": "text",
+          "text": "antes e após."
+        },
+        {
+          "kind": "heading",
+          "text": "8. Registro e resposta a intercorrências",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Anotação objetiva mostra o que foi observado, feito e comunicado. Em deterioração, primeiro proteja"
+        },
+        {
+          "kind": "text",
+          "text": "o paciente e chame ajuda."
+        },
+        {
+          "kind": "heading",
+          "text": "45 Anotação de enfermagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Registre horário, achado mensurável, cuidado realizado, resposta e comunicação relevante, sem"
+        },
+        {
+          "kind": "text",
+          "text": "julgamento ou cópia automática."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Exemplo: “14h20: SpO₂ 88% com esforço respiratório; enfermeira comunicada às 14h22; equipe à"
+        },
+        {
+          "kind": "text",
+          "text": "beira-leito”."
+        },
+        {
+          "kind": "heading",
+          "text": "46 Passagem de plantão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Transmita riscos ativos, mudanças, pendências, metas e dispositivos."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Se houver informação contraditória, confira prontuário e paciente com a equipe."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n11",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "11"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 12,
+      "title": "47 Deterioração inesperada",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "47 Deterioração inesperada",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Dessaturação, hipotensão, arritmia, sangramento, rebaixamento ou parada exigem resposta"
+        },
+        {
+          "kind": "text",
+          "text": "coordenada."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Acione ajuda e protocolo local, avalie segurança imediata e informe o que mudou, quando e quais"
+        },
+        {
+          "kind": "text",
+          "text": "medidas ocorreram."
+        },
+        {
+          "kind": "heading",
+          "text": "48 Evento adverso ou quase erro",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "POR QUE IMPORTA"
+        },
+        {
+          "kind": "text",
+          "text": "Identificar uma falha antes do dano permite corrigir o processo."
+        },
+        {
+          "kind": "text",
+          "text": "O QUE O TÉCNICO OBSERVA / FAZ"
+        },
+        {
+          "kind": "text",
+          "text": "Proteja paciente, avise enfermeiro, registre fatos e siga fluxo de notificação institucional."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n12",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "12"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 13,
+      "title": "Mapas mentais para revisão prática",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapas mentais para revisão prática",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Os mapas complementam as fichas e ajudam a revisar o cuidado à beira-leito. Leia o mapa, feche a"
+        },
+        {
+          "kind": "text",
+          "text": "página e tente explicar os pontos principais. Condutas, frequência dos cuidados e metas devem seguir"
+        },
+        {
+          "kind": "text",
+          "text": "o protocolo do CTI."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n13",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "13"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 14,
+      "title": "Mapa 1 - Admissão do paciente na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 1 - Admissão do paciente na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Organiza identificação, avaliação inicial, segurança, dispositivos, registros e comunicação com a"
+        },
+        {
+          "kind": "text",
+          "text": "família."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-14-1.webp",
+          "alt": "Ilustração da apostila na página 14",
+          "sha256": "aec71fc482297cb407ea369a991ee505afa4d92865af5af7e1abae8f73b87368"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 2. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n14",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "14"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 15,
+      "title": "Mapa 2 - Checklist de enfermagem no paciente crítico",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 2 - Checklist de enfermagem no paciente crítico",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Síntese das prioridades que precisam ser revisitadas ao longo do turno."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-15-1.webp",
+          "alt": "Ilustração da apostila na página 15",
+          "sha256": "017c3628f8ac882c6b990c38d03256d2a6fbb2a4f9c80a7919fcbbd8b49b760f"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 25. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n15",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "15"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 16,
+      "title": "Mapa 3 - Cuidados diários essenciais na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 3 - Cuidados diários essenciais na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Integra higiene, prevenção de infecção, pele, mobilização, dispositivos, conforto e registro."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-16-1.webp",
+          "alt": "Ilustração da apostila na página 16",
+          "sha256": "047ff0296df751f883f9aa227175ed207755e85e6e615c78121ab3af895b1edd"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 202. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n16",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "16"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 17,
+      "title": "Mapa 4 - Avaliação da dor na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 4 - Avaliação da dor na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Revisa autorrelato, escalas comportamentais, fatores agravantes e reavaliação após intervenção."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-17-1.webp",
+          "alt": "Ilustração da apostila na página 17",
+          "sha256": "10c97f5e9e872cc08271a1890e1042e471eb634efd0d861e973ab78895f9cb21"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 326. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n17",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "17"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 18,
+      "title": "Mapa 5 - Delirium na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 5 - Delirium na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Ajuda a reconhecer formas hiperativa e hipoativa, fatores de risco e medidas não farmacológicas."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-18-1.webp",
+          "alt": "Ilustração da apostila na página 18",
+          "sha256": "af4f7a95214c68e8eb82d337ad1673d5cb367c37defaf0db71e356d3e19d8be1"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 333. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n18",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "18"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 19,
+      "title": "Mapa 6 - Banho no leito e higiene do paciente crítico",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 6 - Banho no leito e higiene do paciente crítico",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Apresenta preparação, segurança, privacidade, avaliação da pele e proteção dos dispositivos."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-19-1.webp",
+          "alt": "Ilustração da apostila na página 19",
+          "sha256": "93ad4b6085048e3b02d1f83b72631a63741d1583667317f9e51fdf62c8975784"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 340. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n19",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "19"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 20,
+      "title": "Mapa 7 - Higiene oral na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 7 - Higiene oral na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Reforça avaliação da cavidade oral, técnica, frequência prescrita e prevenção de complicações."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-20-1.webp",
+          "alt": "Ilustração da apostila na página 20",
+          "sha256": "b2420cf6eeca02c5080e50c7815cdbaf15a55e5b01945358abb810a33b89db30"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 343. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n20",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "20"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 21,
+      "title": "Mapa 8 - Prevenção de pneumonia associada à ventilação",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 8 - Prevenção de pneumonia associada à\nventilação",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "Mapa 8 - Prevenção de pneumonia associada à",
+            "ventilação"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Resume medidas multiprofissionais, cuidados de enfermagem e sinais de alerta respiratório."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-21-1.webp",
+          "alt": "Ilustração da apostila na página 21",
+          "sha256": "f9e9f766ad253f63f4743f8c2677b18537f0c0382ea8df4f344bdd5877d42f90"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 344. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n21",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "21"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 22,
+      "title": "Mapa 9 - Mobilização precoce na UTI",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 9 - Mobilização precoce na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Mostra benefícios, critérios de segurança, planejamento e sinais para interromper a atividade."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-22-1.webp",
+          "alt": "Ilustração da apostila na página 22",
+          "sha256": "f5f7db2fd6759c3bd4565b1781cc3f96ec263ae4568ad4142f71106b74ead12e"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 347. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n22",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "22"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 23,
+      "title": "Mapa 10 - Passagem de plantão",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 10 - Passagem de plantão",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Estrutura uma comunicação objetiva sobre riscos, mudanças, dispositivos, metas e pendências."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-23-1.webp",
+          "alt": "Ilustração da apostila na página 23",
+          "sha256": "d8df2526689f6e09e0a9a16d63853276664e4ba9149d30a79c8cc07da14bd69b"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 349. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n23",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "23"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 24,
+      "title": "Mapa 11 - Transporte do paciente crítico",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa 11 - Transporte do paciente crítico",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Checklist visual de planejamento, monitorização, oxigênio, equipamentos, acessos e comunicação."
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/cuidados-paciente-critico-24-1.webp",
+          "alt": "Ilustração da apostila na página 24",
+          "sha256": "61b212597f7c08f43c8f3a612c081537e183c928fd1a633c8d5f68d5fc2ed108"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte: 350 mapas mentais UTI atualizado, p. 350. Material fornecido pelo usuário; reprodução para estudo."
+        },
+        {
+          "kind": "heading",
+          "text": "Situações para treinar o raciocínio",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Durante o banho, a SpO₂ cai e o ventilador alarma",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n24",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "24"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 25,
+      "title": "Diurese caiu nas últimas horas",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Suspenda a movimentação, observe paciente, tubo e circuito sem tração, peça ajuda e siga protocolo."
+        },
+        {
+          "kind": "text",
+          "text": "Depois registre o evento e a resposta."
+        },
+        {
+          "kind": "heading",
+          "text": "Diurese caiu nas últimas horas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Confirme volume e período, cheque dobras e posição do coletor, compare sinais de perfusão e"
+        },
+        {
+          "kind": "text",
+          "text": "balanço; comunique a equipe."
+        },
+        {
+          "kind": "heading",
+          "text": "Paciente antes calmo agora está muito sonolento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Verifique respiração, sinais vitais, glicemia conforme protocolo e infusões; comunique mudança"
+        },
+        {
+          "kind": "text",
+          "text": "neurológica imediatamente."
+        },
+        {
+          "kind": "heading",
+          "text": "Cateter periférico com dor e edema",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Avalie local e infusão, não continue usando acesso suspeito, avise enfermeiro e registre achados."
+        },
+        {
+          "kind": "heading",
+          "text": "Checklist breve de início de plantão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Identificação, alergias, metas, restrições e riscos."
+        },
+        {
+          "kind": "text",
+          "text": "• Paciente: respiração, perfusão, consciência, dor, pele e conforto."
+        },
+        {
+          "kind": "text",
+          "text": "• Dispositivos: fixação, identificação, integridade, parâmetros e alarmes."
+        },
+        {
+          "kind": "text",
+          "text": "• Bombas, medicações de alto risco, acessos, dieta, diurese e balanço."
+        },
+        {
+          "kind": "text",
+          "text": "• Mudanças importantes, comunicações e registros pendentes."
+        },
+        {
+          "kind": "heading",
+          "text": "Referências",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Fontes consultadas em 22/09/2026. Priorize sempre o protocolo atual do CTI e a orientação do"
+        },
+        {
+          "kind": "text",
+          "text": "preceptor."
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Caderno 4: Medidas de prevenção de infecção relacionada à assistência."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-4-medidas-de-p"
+        },
+        {
+          "kind": "text",
+          "text": "revencao-de-infeccao-relacionada-a-assistencia-a-saude.pdf"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Nota Técnica 05/2023: prevenção de lesão por pressão."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigent"
+        },
+        {
+          "kind": "text",
+          "text": "es/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-d"
+        },
+        {
+          "kind": "text",
+          "text": "e-lesao-por-pressao"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo de prevenção de quedas."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-prevencao-"
+        },
+        {
+          "kind": "text",
+          "text": "de-quedas"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo de segurança na prescrição, uso e administração de medicamentos."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "text",
+          "text": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "text",
+          "text": "SCCM. ICU Liberation Bundle (A-F) e diretriz PADIS 2025."
+        },
+        {
+          "kind": "text",
+          "text": "https://sccm.org/clinical-resources/iculiberation-home/abcdef-bundles"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n25",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "25"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-4-medidas-de-prevencao-de-infeccao-relacionada-a-assistencia-a-saude.pdf",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-4-medidas-de-p"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/caderno-4-medidas-de-prevencao-de-infeccao-relacionada-a-assistencia-a-saude.pdf",
+          "label": "revencao-de-infeccao-relacionada-a-assistencia-a-saude.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigent"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "label": "es/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-d"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "label": "e-lesao-por-pressao"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-prevencao-de-quedas",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-prevencao-"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-prevencao-de-quedas",
+          "label": "de-quedas"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/protocolo-de-seguranca-na-prescricao-uso-e-administracao-de-medicamentos",
+          "label": "na-prescricao-uso-e-administracao-de-medicamentos"
+        },
+        {
+          "kind": "external",
+          "href": "https://sccm.org/clinical-resources/iculiberation-home/abcdef-bundles",
+          "label": "https://sccm.org/clinical-resources/iculiberation-home/abcdef-bundles"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "title": "Página 26",
+      "category": "Cuidados com o paciente crítico",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "SCCM/ESICM. Surviving Sepsis Campaign, adultos 2026."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-m"
+        },
+        {
+          "kind": "text",
+          "text": "anagement-of-sepsis-and-septic-shock-2026"
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Registros de Enfermagem no Exercício da Profissão."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.cofen.gov.br/wp-content/uploads/2024/02/Registros-de-Enfermagem-no-Exercicio-da-Profissao.pdf"
+        },
+        {
+          "kind": "text",
+          "text": "AARC. Patient-Ventilator Assessment (2024)."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf"
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo 2026 para prevenção de ITU associada ao cateter vesical."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/"
+        },
+        {
+          "kind": "text",
+          "text": "prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf"
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Resolução nº 736/2024 - Processo de Enfermagem."
+        },
+        {
+          "kind": "text",
+          "text": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/"
+        },
+        {
+          "kind": "text",
+          "text": "SCCM. Atualização focal PADIS 2025."
+        },
+        {
+          "kind": "text",
+          "text": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO\n26",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CUIDADOS COM O PACIENTE CRÍTICO",
+            "26"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "label": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-m"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "label": "anagement-of-sepsis-and-septic-shock-2026"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/wp-content/uploads/2024/02/Registros-de-Enfermagem-no-Exercicio-da-Profissao.pdf",
+          "label": "https://www.cofen.gov.br/wp-content/uploads/2024/02/Registros-de-Enfermagem-no-Exercicio-da-Profissao.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf",
+          "label": "https://www.aarc.org/wp-content/uploads/2024/10/patient-ventilator-assessment-aarc-cpg.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf",
+          "label": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/prevencao-e-controle-de-infeccao-e-resistencia-microbiana/prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf",
+          "label": "prevencao-das-principais-iras/infeccao-do-trato-urinario/protocolo-3-prevencao-de-itu-final.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/",
+          "label": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/"
+        },
+        {
+          "kind": "external",
+          "href": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline",
+          "label": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "CUIDADOS COM O PACIENTE CRÍTICO",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "title": "Como estudar estas fichas",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "title": "03 Abordagem ABCDE",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "title": "08 Oximetria e oxigênio",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "title": "13 Pressão arterial invasiva (PAI)",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "title": "18 Reposição de volume",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "title": "23 Eletrólitos",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "title": "27 Mudança de decúbito",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "title": "6. Neurológico, sedação e delirium",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "title": "37 Família e acolhimento",
+      "start": 10,
+      "end": 10
+    },
+    {
+      "title": "42 Prevenção de quedas",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "title": "47 Deterioração inesperada",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "title": "Mapas mentais para revisão prática",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "title": "Mapa 1 - Admissão do paciente na UTI",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "title": "Mapa 2 - Checklist de enfermagem no paciente crítico",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "title": "Mapa 3 - Cuidados diários essenciais na UTI",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "title": "Mapa 4 - Avaliação da dor na UTI",
+      "start": 17,
+      "end": 17
+    },
+    {
+      "title": "Mapa 5 - Delirium na UTI",
+      "start": 18,
+      "end": 18
+    },
+    {
+      "title": "Mapa 6 - Banho no leito e higiene do paciente crítico",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "title": "Mapa 7 - Higiene oral na UTI",
+      "start": 20,
+      "end": 20
+    },
+    {
+      "title": "Mapa 8 - Prevenção de pneumonia associada à ventilação",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "title": "Mapa 9 - Mobilização precoce na UTI",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "title": "Mapa 10 - Passagem de plantão",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "title": "Mapa 11 - Transporte do paciente crítico",
+      "start": 24,
+      "end": 24
+    },
+    {
+      "title": "Diurese caiu nas últimas horas",
+      "start": 25,
+      "end": 25
+    },
+    {
+      "title": "Página 26",
+      "start": 26,
+      "end": 26
+    }
+  ]
+}

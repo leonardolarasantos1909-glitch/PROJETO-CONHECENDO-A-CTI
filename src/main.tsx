@@ -90,6 +90,8 @@ const V2ClinicalLibrary = lazy(() =>
     default: m.V2ClinicalLibrary,
   })),
 );
+const NativeApostilas = lazy(() => import("./features/apostilas/NativeApostilas"));
+const Pharmacology = lazy(() => import("./features/pharmacology/Pharmacology"));
 const ExpansionHub = lazy(() => import("./features/expansion/ExpansionHub"));
 const V2Studies = lazy(() =>
   import("./features/v2/V2Studies").then((m) => ({ default: m.V2Studies })),
@@ -277,6 +279,8 @@ function App() {
       pesquisa: "Pesquisa global",
       calculadora: "Calculadora de enfermagem",
       biblioteca: "Biblioteca clínica",
+      apostilas: "Apostilas nativas",
+      farmacologia: "Farmacologia intensiva",
       [emergencyRoute]: emergencyTitle,
     },
   );
@@ -554,6 +558,10 @@ function App() {
                   <Resuscitation />
                 )}
               </Suspense>
+            ) : route === "apostilas" ? (
+              <NativeApostilas key={routeBase} id={target} page={item} query={initialQuery} />
+            ) : route === "farmacologia" ? (
+              <Pharmacology key={routeBase} id={target} initialQuery={initialQuery} />
             ) : route === "biblioteca" ? (
               <V2ClinicalLibrary materialId={target}>
                 <PdfMaterials />

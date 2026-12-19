@@ -1,0 +1,3767 @@
+{
+  "version": 1,
+  "source": "/materiais/apostilas/curativos-feridas.pdf",
+  "sourceSha256": "25a8d1c4c1a8fd8359ea9d008134d7dbe3208f6347d33a732d697563a5fd2fd5",
+  "pageCount": 33,
+  "pages": [
+    {
+      "number": 1,
+      "title": "Capa",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-01-1.webp",
+          "alt": "Ilustração da apostila na página 1",
+          "sha256": "2fb0b716a54612f14dee10b77c0b67ac6366c0092dff7e14436f69824262c388"
+        },
+        {
+          "kind": "heading",
+          "text": "APOSTILA EM FICHAS • TÉCNICO DE ENFERMAGEM",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Avaliação, técnica, coberturas, prevenção, registros e situações críticas no CTI, emergência e APH."
+        },
+        {
+          "kind": "text",
+          "text": "Setembro de 2026 • Material educativo • Referências oficiais ao final"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n01",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "01"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 2,
+      "title": "Como usar esta apostila",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Como usar esta apostila",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O foco é desenvolver raciocínio seguro para observar a lesão, executar o cuidado prescrito, reconhecer\nalterações e comunicar o enfermeiro. O material não substitui avaliação, prescrição, capacitação\nprática ou protocolo institucional.",
+          "lines": [
+            "O foco é desenvolver raciocínio seguro para observar a lesão, executar o cuidado prescrito, reconhecer",
+            "alterações e comunicar o enfermeiro. O material não substitui avaliação, prescrição, capacitação",
+            "prática ou protocolo institucional."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Ciclo do curativo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Confirmar → avaliar dor e segurança → retirar atraumaticamente → observar → limpar conforme\nprotocolo → aplicar cobertura prescrita → fixar → reavaliar → registrar.",
+          "lines": [
+            "Confirmar → avaliar dor e segurança → retirar atraumaticamente → observar → limpar conforme",
+            "protocolo → aplicar cobertura prescrita → fixar → reavaliar → registrar."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Competência do técnico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Pela Resolução Cofen nº 787/2025, o técnico realiza cuidados de prevenção, tratamento e\nreabilitação de lesões cutâneas conforme prescrição e supervisão do enfermeiro; registra\ncaracterísticas, procedimento e materiais; orienta sobre o procedimento; e comunica alterações\nimediatamente. A seleção e prescrição de coberturas cabem ao enfermeiro.",
+          "lines": [
+            "Pela Resolução Cofen nº 787/2025, o técnico realiza cuidados de prevenção, tratamento e",
+            "reabilitação de lesões cutâneas conforme prescrição e supervisão do enfermeiro; registra",
+            "características, procedimento e materiais; orienta sobre o procedimento; e comunica alterações",
+            "imediatamente. A seleção e prescrição de coberturas cabem ao enfermeiro."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Objetivos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Avaliar sistematicamente pele, ferida, dor, exsudato, bordas e perilesão."
+        },
+        {
+          "kind": "text",
+          "text": "• Reconhecer coberturas e compreender sua função sem prescrever."
+        },
+        {
+          "kind": "text",
+          "text": "• Executar o curativo com técnica segura e mínima agressão ao tecido."
+        },
+        {
+          "kind": "text",
+          "text": "• Prevenir lesão por pressão e lesões relacionadas a dispositivos."
+        },
+        {
+          "kind": "text",
+          "text": "• Atuar com segurança em hemorragias, queimaduras e trauma."
+        },
+        {
+          "kind": "text",
+          "text": "• Registrar achados, materiais, resposta e comunicação."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n02",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "02"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "1. Pele, ferida e cicatrização",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "1. Pele, ferida e cicatrização",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A ferida é resultado de uma causa; o curativo é apenas uma parte do tratamento."
+        },
+        {
+          "kind": "heading",
+          "text": "Funções da pele",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nBarreira física, imunológica, sensorial e reguladora.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Barreira física, imunológica, sensorial e reguladora."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInspecione cor, temperatura, umidade, integridade e perfusão no cuidado diário.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inspecione cor, temperatura, umidade, integridade e perfusão no cuidado diário."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nPele frágil pode lesar durante banho, transferência, adesivos e dispositivos.",
+          "lines": [
+            "ATENÇÃO",
+            "Pele frágil pode lesar durante banho, transferência, adesivos e dispositivos."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Hemostasia e inflamação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nO organismo controla o sangramento e inicia a limpeza celular.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "O organismo controla o sangramento e inicia a limpeza celular."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nObserve sangramento, edema, calor, dor e evolução. Inflamação inicial não significa automaticamente\ninfecção.",
+          "lines": [
+            "NA PRÁTICA",
+            "Observe sangramento, edema, calor, dor e evolução. Inflamação inicial não significa automaticamente",
+            "infecção."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSangramento persistente ou deterioração sistêmica exige escalonamento.",
+          "lines": [
+            "ATENÇÃO",
+            "Sangramento persistente ou deterioração sistêmica exige escalonamento."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Proliferação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nForma-se tecido de granulação, vasos e epitélio.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Forma-se tecido de granulação, vasos e epitélio."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteja tecido viável, controle trauma e mantenha o ambiente prescrito.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteja tecido viável, controle trauma e mantenha o ambiente prescrito."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nGaze seca aderida pode remover tecido novo.",
+          "lines": [
+            "ATENÇÃO",
+            "Gaze seca aderida pode remover tecido novo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Remodelamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nO colágeno amadurece e a resistência aumenta gradualmente.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "O colágeno amadurece e a resistência aumenta gradualmente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteja a cicatriz e oriente contra trauma conforme plano.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteja a cicatriz e oriente contra trauma conforme plano."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nA cicatriz nunca recupera imediatamente a resistência da pele íntegra.",
+          "lines": [
+            "ATENÇÃO",
+            "A cicatriz nunca recupera imediatamente a resistência da pele íntegra."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Fatores que atrasam",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nHipoperfusão, hipóxia, pressão, edema, infecção, hiperglicemia, desnutrição, tabagismo e medicamentos\npodem interferir.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Hipoperfusão, hipóxia, pressão, edema, infecção, hiperglicemia, desnutrição, tabagismo e medicamentos",
+            "podem interferir."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nObserve o paciente inteiro: perfusão, mobilidade, nutrição, glicemia, dor e suporte hemodinâmico.",
+          "lines": [
+            "NA PRÁTICA",
+            "Observe o paciente inteiro: perfusão, mobilidade, nutrição, glicemia, dor e suporte hemodinâmico."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCobertura isolada não corrige a causa sistêmica.",
+          "lines": [
+            "ATENÇÃO",
+            "Cobertura isolada não corrige a causa sistêmica."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n03",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "03"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "Mapa visual • anatomia da pele",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa visual • anatomia da pele",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-04-1.webp",
+          "alt": "Ilustração da apostila na página 4",
+          "sha256": "2122d84919c3c733df323b03e9c63a7c2d14641c05d87e65ef70aed74962fbba"
+        },
+        {
+          "kind": "text",
+          "text": "Esquema didático elaborado para esta apostila; não representa escala anatômica."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n04",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "04"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "2. Avaliação sistemática da ferida",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "2. Avaliação sistemática da ferida",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A descrição padronizada permite comparar a evolução e orientar decisões do enfermeiro."
+        },
+        {
+          "kind": "heading",
+          "text": "Localização e provável causa",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nO local e o mecanismo ajudam a diferenciar pressão, trauma, umidade, cirurgia e doença vascular.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "O local e o mecanismo ajudam a diferenciar pressão, trauma, umidade, cirurgia e doença vascular."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse referência anatômica e lateralidade: calcâneo direito, região sacral, antebraço esquerdo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use referência anatômica e lateralidade: calcâneo direito, região sacral, antebraço esquerdo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão classifique toda lesão sacral como lesão por pressão.",
+          "lines": [
+            "ATENÇÃO",
+            "Não classifique toda lesão sacral como lesão por pressão."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Dimensões e profundidade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nComprimento, largura e profundidade permitem acompanhar a evolução.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Comprimento, largura e profundidade permitem acompanhar a evolução."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nMeça conforme protocolo, usando a mesma técnica; não explore trajetos cegamente.",
+          "lines": [
+            "NA PRÁTICA",
+            "Meça conforme protocolo, usando a mesma técnica; não explore trajetos cegamente."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nTúneis, descolamentos e estruturas expostas precisam do enfermeiro.",
+          "lines": [
+            "ATENÇÃO",
+            "Túneis, descolamentos e estruturas expostas precisam do enfermeiro."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Leito",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nGranulação, epitelização, esfacelo, escara e estruturas visíveis orientam o objetivo do cuidado.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Granulação, epitelização, esfacelo, escara e estruturas visíveis orientam o objetivo do cuidado."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDescreva proporção aproximada conforme treinamento e protocolo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Descreva proporção aproximada conforme treinamento e protocolo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCor isolada não define viabilidade ou infecção.",
+          "lines": [
+            "ATENÇÃO",
+            "Cor isolada não define viabilidade ou infecção."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Exsudato e odor",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nQuantidade, aspecto e mudança ao longo do tempo mostram equilíbrio de umidade e possível deterioração.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Quantidade, aspecto e mudança ao longo do tempo mostram equilíbrio de umidade e possível deterioração."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDescreva seroso, sanguinolento, serossanguinolento ou purulento e pequena/moderada/grande\nquantidade.",
+          "lines": [
+            "NA PRÁTICA",
+            "Descreva seroso, sanguinolento, serossanguinolento ou purulento e pequena/moderada/grande",
+            "quantidade."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nOdor deve ser reavaliado após limpeza; sozinho não confirma infecção.",
+          "lines": [
+            "ATENÇÃO",
+            "Odor deve ser reavaliado após limpeza; sozinho não confirma infecção."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Bordas e perilesão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nMacerada, descolada, hiperqueratótica, eritematosa, edemaciada ou frágil.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Macerada, descolada, hiperqueratótica, eritematosa, edemaciada ou frágil."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nObserve dermatite, adesivo, pressão e vazamento da cobertura.",
+          "lines": [
+            "NA PRÁTICA",
+            "Observe dermatite, adesivo, pressão e vazamento da cobertura."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEritema progressivo, calor, dor crescente ou bolhas hemorrágicas são alertas.",
+          "lines": [
+            "ATENÇÃO",
+            "Eritema progressivo, calor, dor crescente ou bolhas hemorrágicas são alertas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n05",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "05"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "Dor",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Dor",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nÉ achado clínico e também indicador de tolerância ao procedimento.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "É achado clínico e também indicador de tolerância ao procedimento."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAvalie antes, durante e depois; use analgesia prescrita e técnica atraumática.",
+          "lines": [
+            "NA PRÁTICA",
+            "Avalie antes, durante e depois; use analgesia prescrita e técnica atraumática."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDor desproporcional pode indicar complicação grave.",
+          "lines": [
+            "ATENÇÃO",
+            "Dor desproporcional pode indicar complicação grave."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mapa visual • tecidos do leito",
+          "level": 3
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-06-1.webp",
+          "alt": "Ilustração da apostila na página 6",
+          "sha256": "d2e7e26559f8504cb7078b043af3a176f7c9b88fcdb824c0681ade0775c7b490"
+        },
+        {
+          "kind": "text",
+          "text": "Reconhecimento visual educativo; a avaliação clínica considera o conjunto de achados."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n06",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "06"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "3. Preparação e técnica geral do curativo",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "3. Preparação e técnica geral do curativo",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A técnica correta reduz contaminação, trauma, dor e falhas de cobertura."
+        },
+        {
+          "kind": "heading",
+          "text": "Antes de começar",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nConfirmar paciente, prescrição, alergias, materiais, analgesia, posição e privacidade.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Confirmar paciente, prescrição, alergias, materiais, analgesia, posição e privacidade."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nExplique o procedimento; organize tudo antes de expor a lesão; avalie necessidade de ajuda.",
+          "lines": [
+            "NA PRÁTICA",
+            "Explique o procedimento; organize tudo antes de expor a lesão; avalie necessidade de ajuda."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão inicie se houver dúvida sobre cobertura, local ou frequência.",
+          "lines": [
+            "ATENÇÃO",
+            "Não inicie se houver dúvida sobre cobertura, local ou frequência."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Higiene das mãos e EPI",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAs precauções dependem do risco de contato, respingo e transmissão.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "As precauções dependem do risco de contato, respingo e transmissão."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nHigienize antes/depois; use luvas e demais EPI conforme técnica e protocolo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Higienize antes/depois; use luvas e demais EPI conforme técnica e protocolo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nLuva não substitui higiene das mãos.",
+          "lines": [
+            "ATENÇÃO",
+            "Luva não substitui higiene das mãos."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Retirada da cobertura",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDeve minimizar trauma e permitir observar o material removido.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Deve minimizar trauma e permitir observar o material removido."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nSolte adesivos no sentido do pelo/pele, sustente a pele e umedeça apenas se previsto.",
+          "lines": [
+            "NA PRÁTICA",
+            "Solte adesivos no sentido do pelo/pele, sustente a pele e umedeça apenas se previsto."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSangramento, dor intensa ou aderência inesperada: pare e reavalie.",
+          "lines": [
+            "ATENÇÃO",
+            "Sangramento, dor intensa ou aderência inesperada: pare e reavalie."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Limpeza",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRemove resíduos sem lesar tecido viável.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Remove resíduos sem lesar tecido viável."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse solução, método, pressão e temperatura conforme protocolo; SF 0,9% é comum, mas não é regra\nuniversal.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use solução, método, pressão e temperatura conforme protocolo; SF 0,9% é comum, mas não é regra",
+            "universal."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão aplique antisséptico ou produto caseiro indiscriminadamente no leito.",
+          "lines": [
+            "ATENÇÃO",
+            "Não aplique antisséptico ou produto caseiro indiscriminadamente no leito."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Aplicação e fixação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nA cobertura deve tocar o leito conforme indicação e permanecer sem compressão indevida.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "A cobertura deve tocar o leito conforme indicação e permanecer sem compressão indevida."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteja perilesão quando prescrito, preencha cavidades suavemente e fixe sem tração.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteja perilesão quando prescrito, preencha cavidades suavemente e fixe sem tração."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão compacte cavidades nem faça voltas circulares apertadas.",
+          "lines": [
+            "ATENÇÃO",
+            "Não compacte cavidades nem faça voltas circulares apertadas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n07",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "07"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "Após o procedimento",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Após o procedimento",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nConfirmar conforto, perfusão, sangramento, identificação e descarte.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Confirmar conforto, perfusão, sangramento, identificação e descarte."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nOrganize o paciente, higienize mãos, registre achados, materiais e resposta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Organize o paciente, higienize mãos, registre achados, materiais e resposta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nReavalie perfusão distal quando houver enfaixamento de membro.",
+          "lines": [
+            "ATENÇÃO",
+            "Reavalie perfusão distal quando houver enfaixamento de membro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n08",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "08"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 9,
+      "title": "4. Coberturas: função, indicação e limites",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "4. Coberturas: função, indicação e limites",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Conhecer a função evita improvisos. A escolha final depende do enfermeiro, da etiologia, perfusão,\nexsudato, profundidade, fabricante e protocolo.",
+          "lines": [
+            "Conhecer a função evita improvisos. A escolha final depende do enfermeiro, da etiologia, perfusão,",
+            "exsudato, profundidade, fabricante e protocolo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Gaze estéril",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nProteção, absorção e cobertura secundária.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Proteção, absorção e cobertura secundária."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nÚtil em diferentes montagens prescritas; observar saturação e aderência.",
+          "lines": [
+            "NA PRÁTICA",
+            "Útil em diferentes montagens prescritas; observar saturação e aderência."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nGaze seca diretamente sobre granulação pode traumatizar.",
+          "lines": [
+            "ATENÇÃO",
+            "Gaze seca diretamente sobre granulação pode traumatizar."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Não aderente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nReduz trauma na remoção.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Reduz trauma na remoção."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFeridas superficiais, pele frágil, incisões e áreas dolorosas selecionadas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Feridas superficiais, pele frágil, incisões e áreas dolorosas selecionadas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nTem absorção limitada e pode exigir cobertura secundária.",
+          "lines": [
+            "ATENÇÃO",
+            "Tem absorção limitada e pode exigir cobertura secundária."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Filme transparente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nBarreira semipermeável e visualização.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Barreira semipermeável e visualização."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteção da pele e feridas muito superficiais com baixo exsudato.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteção da pele e feridas muito superficiais com baixo exsudato."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão controla exsudato moderado/alto; risco de maceração.",
+          "lines": [
+            "ATENÇÃO",
+            "Não controla exsudato moderado/alto; risco de maceração."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Hidrocolóide",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nForma gel e mantém ambiente úmido.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Forma gel e mantém ambiente úmido."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFeridas selecionadas com baixo/moderado exsudato.",
+          "lines": [
+            "NA PRÁTICA",
+            "Feridas selecionadas com baixo/moderado exsudato."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCautela em infecção, isquemia e alto exsudato; o gel pode ter odor próprio.",
+          "lines": [
+            "ATENÇÃO",
+            "Cautela em infecção, isquemia e alto exsudato; o gel pode ter odor próprio."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Hidrogel",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDoa umidade.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Doa umidade."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFeridas secas selecionadas e desbridamento autolítico prescrito.",
+          "lines": [
+            "NA PRÁTICA",
+            "Feridas secas selecionadas e desbridamento autolítico prescrito."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nPode macerar; geralmente requer cobertura secundária.",
+          "lines": [
+            "ATENÇÃO",
+            "Pode macerar; geralmente requer cobertura secundária."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n09",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "09"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 10,
+      "title": "Espuma",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Espuma",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAbsorve e protege contra trauma.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Absorve e protege contra trauma."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nExsudato moderado e áreas vulneráveis; formatos para dispositivos.",
+          "lines": [
+            "NA PRÁTICA",
+            "Exsudato moderado e áreas vulneráveis; formatos para dispositivos."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nPode ressecar leito seco; escolha depende da anatomia.",
+          "lines": [
+            "ATENÇÃO",
+            "Pode ressecar leito seco; escolha depende da anatomia."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Alginato",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAlta absorção e gelificação na presença de exsudato.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Alta absorção e gelificação na presença de exsudato."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFeridas exsudativas e cavidades conforme prescrição.",
+          "lines": [
+            "NA PRÁTICA",
+            "Feridas exsudativas e cavidades conforme prescrição."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão usar em leito seco; não compactar; atenção a sangramento.",
+          "lines": [
+            "ATENÇÃO",
+            "Não usar em leito seco; não compactar; atenção a sangramento."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Hidrofibra",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAbsorção vertical e formação de gel.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Absorção vertical e formação de gel."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nExsudato moderado/alto e cavidades selecionadas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Exsudato moderado/alto e cavidades selecionadas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDepende de exsudato; requer margem e cobertura conforme fabricante.",
+          "lines": [
+            "ATENÇÃO",
+            "Depende de exsudato; requer margem e cobertura conforme fabricante."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Antimicrobianos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nProdutos com prata ou outras tecnologias para biocarga/infecção selecionada.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Produtos com prata ou outras tecnologias para biocarga/infecção selecionada."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUsar por indicação, tempo definido e reavaliação.",
+          "lines": [
+            "NA PRÁTICA",
+            "Usar por indicação, tempo definido e reavaliação."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão manter indefinidamente nem combinar sem avaliar compatibilidade.",
+          "lines": [
+            "ATENÇÃO",
+            "Não manter indefinidamente nem combinar sem avaliar compatibilidade."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Barreira cutânea",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nProtege contra umidade, efluentes e adesivos.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Protege contra umidade, efluentes e adesivos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nPerilesão, incontinência, estomas e pele frágil conforme produto.",
+          "lines": [
+            "NA PRÁTICA",
+            "Perilesão, incontinência, estomas e pele frágil conforme produto."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão substitui controle da causa e higiene adequada.",
+          "lines": [
+            "ATENÇÃO",
+            "Não substitui controle da causa e higiene adequada."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n10",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "10"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 11,
+      "title": "Mapa visual • decisão sobre coberturas",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa visual • decisão sobre coberturas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-11-1.webp",
+          "alt": "Ilustração da apostila na página 11",
+          "sha256": "62baa211f28a5541ef0269a1ece6444059d69dfcbe3f8cf6c1c286d0240991d1"
+        },
+        {
+          "kind": "text",
+          "text": "O fluxograma organiza o raciocínio, mas não substitui a prescrição do enfermeiro."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n11",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "11"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 12,
+      "title": "Mapa mental • curativos e coberturas na UTI",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa mental • curativos e coberturas na UTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-12-1.webp",
+          "alt": "Ilustração da apostila na página 12",
+          "sha256": "f2efabca337f2aaffbbe493be51e846270df363c86466258bebbd59c29fac245"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte visual: 350 mapas mentais UTI atualizado, página 345 do PDF enviado pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "Leitura crítica: Use o mapa para revisão. A indicação e a prescrição das coberturas cabem ao enfermeiro; o técnico executa o cuidado\nprescrito, observa a resposta e comunica alterações.",
+          "lines": [
+            "Leitura crítica: Use o mapa para revisão. A indicação e a prescrição das coberturas cabem ao enfermeiro; o técnico executa o cuidado",
+            "prescrito, observa a resposta e comunica alterações."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n12",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "12"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 13,
+      "title": "5. Desbridamento e controle de biocarga",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "5. Desbridamento e controle de biocarga",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Desbridar não significa simplesmente retirar qualquer tecido escuro ou amarelo."
+        },
+        {
+          "kind": "heading",
+          "text": "Autolítico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nUtiliza enzimas do organismo em ambiente úmido.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Utiliza enzimas do organismo em ambiente úmido."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nO técnico mantém a cobertura prescrita e observa evolução, vazamento e maceração.",
+          "lines": [
+            "NA PRÁTICA",
+            "O técnico mantém a cobertura prescrita e observa evolução, vazamento e maceração."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nÉ mais lento e depende de perfusão e seleção adequada.",
+          "lines": [
+            "ATENÇÃO",
+            "É mais lento e depende de perfusão e seleção adequada."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Enzimático",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAgente tópico prescrito atua sobre tecido desvitalizado.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Agente tópico prescrito atua sobre tecido desvitalizado."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAplique exatamente conforme prescrição e fabricante, protegendo a perilesão.",
+          "lines": [
+            "NA PRÁTICA",
+            "Aplique exatamente conforme prescrição e fabricante, protegendo a perilesão."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCompatibilidade com outros produtos pode ser crítica.",
+          "lines": [
+            "ATENÇÃO",
+            "Compatibilidade com outros produtos pode ser crítica."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mecânico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRemoção física; pode ser pouco seletiva e dolorosa.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Remoção física; pode ser pouco seletiva e dolorosa."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nSomente conforme técnica institucional e competência.",
+          "lines": [
+            "NA PRÁTICA",
+            "Somente conforme técnica institucional e competência."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\n“Gaze seca para arrancar” pode lesar tecido viável.",
+          "lines": [
+            "ATENÇÃO",
+            "“Gaze seca para arrancar” pode lesar tecido viável."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Instrumental conservador/cirúrgico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRemove tecido com instrumental e tem risco de sangramento.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Remove tecido com instrumental e tem risco de sangramento."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nCabe ao enfermeiro capacitado ou equipe habilitada conforme técnica e complexidade.",
+          "lines": [
+            "NA PRÁTICA",
+            "Cabe ao enfermeiro capacitado ou equipe habilitada conforme técnica e complexidade."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nConhecimento teórico não autoriza o técnico a executar desbridamento instrumental.",
+          "lines": [
+            "ATENÇÃO",
+            "Conhecimento teórico não autoriza o técnico a executar desbridamento instrumental."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Escara seca estável",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPode funcionar como cobertura biológica em situações selecionadas.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Pode funcionar como cobertura biológica em situações selecionadas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nMantenha protegida e comunique alterações conforme plano.",
+          "lines": [
+            "NA PRÁTICA",
+            "Mantenha protegida e comunique alterações conforme plano."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão remova escara seca estável de calcâneo/membro isquêmico sem avaliação de perfusão e prescrição.",
+          "lines": [
+            "ATENÇÃO",
+            "Não remova escara seca estável de calcâneo/membro isquêmico sem avaliação de perfusão e prescrição."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n13",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "13"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 14,
+      "title": "Infecção e biofilme",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Infecção e biofilme",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nInfecção resulta da interação entre microrganismos, tecido e hospedeiro.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Infecção resulta da interação entre microrganismos, tecido e hospedeiro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nObserve dor crescente, eritema em expansão, calor, edema, exsudato purulento, tecido friável, odor\npersistente e sinais sistêmicos.",
+          "lines": [
+            "NA PRÁTICA",
+            "Observe dor crescente, eritema em expansão, calor, edema, exsudato purulento, tecido friável, odor",
+            "persistente e sinais sistêmicos."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCultura e diagnóstico não se baseiam apenas na aparência; comunique o enfermeiro.",
+          "lines": [
+            "ATENÇÃO",
+            "Cultura e diagnóstico não se baseiam apenas na aparência; comunique o enfermeiro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n14",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "14"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 15,
+      "title": "6. Lesão por pressão e prevenção",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "6. Lesão por pressão e prevenção",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "No CTI, sedação, imobilidade, edema, vasopressores e dispositivos elevam muito o risco."
+        },
+        {
+          "kind": "heading",
+          "text": "Avaliação de risco e pele",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDeve ocorrer na admissão e periodicamente conforme protocolo.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Deve ocorrer na admissão e periodicamente conforme protocolo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInspecione proeminências, dispositivos, dobras, umidade e perfusão; comunique mudanças precoces.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inspecione proeminências, dispositivos, dobras, umidade e perfusão; comunique mudanças precoces."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEscala de risco não substitui inspeção clínica.",
+          "lines": [
+            "ATENÇÃO",
+            "Escala de risco não substitui inspeção clínica."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Reposicionamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRedistribui pressão e reduz tempo de exposição.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Redistribui pressão e reduz tempo de exposição."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nSiga plano individualizado, tolerância hemodinâmica e superfície de apoio; use equipe e dispositivos de\ntransferência.",
+          "lines": [
+            "NA PRÁTICA",
+            "Siga plano individualizado, tolerância hemodinâmica e superfície de apoio; use equipe e dispositivos de",
+            "transferência."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão existe frequência única segura para todos.",
+          "lines": [
+            "ATENÇÃO",
+            "Não existe frequência única segura para todos."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Calcâneos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nSão áreas de alto risco e podem desenvolver lesão profunda.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "São áreas de alto risco e podem desenvolver lesão profunda."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDescarregue totalmente quando prescrito, mantendo panturrilha apoiada e calcâneo livre.",
+          "lines": [
+            "NA PRÁTICA",
+            "Descarregue totalmente quando prescrito, mantendo panturrilha apoiada e calcâneo livre."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão use dispositivos improvisados que concentrem pressão.",
+          "lines": [
+            "ATENÇÃO",
+            "Não use dispositivos improvisados que concentrem pressão."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Umidade e incontinência",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nMaceram a pele e aumentam fricção.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Maceram a pele e aumentam fricção."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nHigiene suave, secagem sem atrito, barreira prescrita e plano de continência.",
+          "lines": [
+            "NA PRÁTICA",
+            "Higiene suave, secagem sem atrito, barreira prescrita e plano de continência."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDermatite associada à incontinência não é automaticamente LPP.",
+          "lines": [
+            "ATENÇÃO",
+            "Dermatite associada à incontinência não é automaticamente LPP."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Dispositivos médicos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nTOT, máscara, sonda, colar, cateter, sensor e fixação podem causar pressão.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "TOT, máscara, sonda, colar, cateter, sensor e fixação podem causar pressão."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInspecione sob/ao redor do dispositivo, reposicione quando permitido e use proteção prescrita.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inspecione sob/ao redor do dispositivo, reposicione quando permitido e use proteção prescrita."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão comprometa a função do dispositivo para aliviar pressão.",
+          "lines": [
+            "ATENÇÃO",
+            "Não comprometa a função do dispositivo para aliviar pressão."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n15",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "15"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 16,
+      "title": "Prona",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Prona",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nCria pontos de pressão em face, tórax, cristas ilíacas, joelhos e genitais.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Cria pontos de pressão em face, tórax, cristas ilíacas, joelhos e genitais."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse checklist antes/durante/depois; alinhe dispositivos e inspeções possíveis.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use checklist antes/durante/depois; alinhe dispositivos e inspeções possíveis."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nInstabilidade e via aérea têm prioridade durante qualquer reposicionamento.",
+          "lines": [
+            "ATENÇÃO",
+            "Instabilidade e via aérea têm prioridade durante qualquer reposicionamento."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mapa visual • lesão por pressão",
+          "level": 3
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-16-1.webp",
+          "alt": "Ilustração da apostila na página 16",
+          "sha256": "7862f921c43e14a72f78680c33f92ac0ce8226b8b9c9d467e83ad77db29e2d44"
+        },
+        {
+          "kind": "text",
+          "text": "Classificação didática baseada na descrição adotada em protocolos de segurança; confirmar pelo enfermeiro."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n16",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "16"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 17,
+      "title": "Mapa mental • prevenção de lesão por pressão na UTI",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa mental • prevenção de lesão por pressão na\nUTI",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "Mapa mental • prevenção de lesão por pressão na",
+            "UTI"
+          ]
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/curativos-feridas-17-1.webp",
+          "alt": "Ilustração da apostila na página 17",
+          "sha256": "d16faa4285196997bb14d8ae53e1460166e23cbdf118cc7b5e98e2b383772f4f"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte visual: 350 mapas mentais UTI atualizado, página 64 do PDF enviado pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "Leitura crítica: A prevenção é individualizada. O reposicionamento deve considerar tolerância clínica, perfusão, dispositivos e o protocolo\ninstitucional.",
+          "lines": [
+            "Leitura crítica: A prevenção é individualizada. O reposicionamento deve considerar tolerância clínica, perfusão, dispositivos e o protocolo",
+            "institucional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n17",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "17"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 18,
+      "title": "7. Feridas e dispositivos no CTI",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "7. Feridas e dispositivos no CTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O curativo deve preservar a terapia e permitir vigilância do paciente crítico."
+        },
+        {
+          "kind": "heading",
+          "text": "Ferida operatória",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nObservar bordas, aproximação, exsudato, dor, calor, edema e deiscência.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Observar bordas, aproximação, exsudato, dor, calor, edema e deiscência."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nManuseie conforme técnica e frequência prescritas; apoie a incisão durante mobilização quando orientado.",
+          "lines": [
+            "NA PRÁTICA",
+            "Manuseie conforme técnica e frequência prescritas; apoie a incisão durante mobilização quando orientado."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAbertura súbita, evisceração, sangramento ou secreção purulenta requer ação imediata.",
+          "lines": [
+            "ATENÇÃO",
+            "Abertura súbita, evisceração, sangramento ou secreção purulenta requer ação imediata."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Traqueostomia",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nSecreção, umidade, pressão da flange e fixação elevam risco.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Secreção, umidade, pressão da flange e fixação elevam risco."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFaça higiene e curativo conforme protocolo; mantenha fixação segura e observe pele periestoma.",
+          "lines": [
+            "NA PRÁTICA",
+            "Faça higiene e curativo conforme protocolo; mantenha fixação segura e observe pele periestoma."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca use material cortado que libere fibras junto ao estoma se o protocolo proibir.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca use material cortado que libere fibras junto ao estoma se o protocolo proibir."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Drenos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRisco de tração, vazamento, infecção e lesão por pressão.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Risco de tração, vazamento, infecção e lesão por pressão."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nObserve inserção, fixação, débito, aspecto e pele; mantenha sistema posicionado.",
+          "lines": [
+            "NA PRÁTICA",
+            "Observe inserção, fixação, débito, aspecto e pele; mantenha sistema posicionado."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nMudança abrupta de débito, perda de vácuo ou exteriorização exige comunicação.",
+          "lines": [
+            "ATENÇÃO",
+            "Mudança abrupta de débito, perda de vácuo ou exteriorização exige comunicação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Cateteres vasculares",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nCurativo protege inserção e permite vigilância.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Curativo protege inserção e permite vigilância."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse técnica e antisséptico do protocolo, respeite secagem, integridade e prazo de troca.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use técnica e antisséptico do protocolo, respeite secagem, integridade e prazo de troca."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão encubra secreção, sangramento ativo ou sinais de complicação sem avaliação.",
+          "lines": [
+            "ATENÇÃO",
+            "Não encubra secreção, sangramento ativo ou sinais de complicação sem avaliação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Estomas e incontinência",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nEfluentes podem causar dermatite e falha de adesão.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Efluentes podem causar dermatite e falha de adesão."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nLimpe suavemente, meça quando indicado e proteja pele periestoma conforme sistema.",
+          "lines": [
+            "NA PRÁTICA",
+            "Limpe suavemente, meça quando indicado e proteja pele periestoma conforme sistema."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nPele periestoma persistentemente úmida exige revisar adaptação e causa.",
+          "lines": [
+            "ATENÇÃO",
+            "Pele periestoma persistentemente úmida exige revisar adaptação e causa."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n18",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "18"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 19,
+      "title": "Terapia por pressão negativa",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Terapia por pressão negativa",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nControla exsudato e promove condições locais em feridas selecionadas.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Controla exsudato e promove condições locais em feridas selecionadas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nO técnico treinado monitora selo, alarme, reservatório, pele e sistema conforme prescrição.",
+          "lines": [
+            "NA PRÁTICA",
+            "O técnico treinado monitora selo, alarme, reservatório, pele e sistema conforme prescrição."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSangramento, dor súbita, perda persistente de selo ou instabilidade exigem interrupção/escalonamento\nconforme protocolo.",
+          "lines": [
+            "ATENÇÃO",
+            "Sangramento, dor súbita, perda persistente de selo ou instabilidade exigem interrupção/escalonamento",
+            "conforme protocolo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n19",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "19"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 20,
+      "title": "8. Emergência: feridas traumáticas",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "8. Emergência: feridas traumáticas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Na emergência, primeiro vêm ABCDE, controle de hemorragia e avaliação neurovascular."
+        },
+        {
+          "kind": "heading",
+          "text": "Abrasão e laceração",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPerda superficial ou ruptura irregular da pele.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Perda superficial ou ruptura irregular da pele."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nControle sangramento, proteja, avalie contaminação, mecanismo, dor, sensibilidade e movimento.",
+          "lines": [
+            "NA PRÁTICA",
+            "Controle sangramento, proteja, avalie contaminação, mecanismo, dor, sensibilidade e movimento."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão explore profundamente nem remova corpo estranho incrustado.",
+          "lines": [
+            "ATENÇÃO",
+            "Não explore profundamente nem remova corpo estranho incrustado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Perfuração e empalamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nO orifício externo pode ocultar trajeto profundo.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "O orifício externo pode ocultar trajeto profundo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEstabilize o objeto, comprima ao redor, monitore perfusão e prepare transporte/avaliação.",
+          "lines": [
+            "NA PRÁTICA",
+            "Estabilize o objeto, comprima ao redor, monitore perfusão e prepare transporte/avaliação."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca retire objeto empalado fora de ambiente/controlado indicado.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca retire objeto empalado fora de ambiente/controlado indicado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Avulsão e amputação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPerda/descolamento de tecido com risco hemorrágico e isquêmico.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Perda/descolamento de tecido com risco hemorrágico e isquêmico."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nControle hemorragia; preserve segmento conforme protocolo, protegido e refrigerado indiretamente.",
+          "lines": [
+            "NA PRÁTICA",
+            "Controle hemorragia; preserve segmento conforme protocolo, protegido e refrigerado indiretamente."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão coloque tecido diretamente no gelo ou água.",
+          "lines": [
+            "ATENÇÃO",
+            "Não coloque tecido diretamente no gelo ou água."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Esmagamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDano profundo pode exceder a aparência da pele.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Dano profundo pode exceder a aparência da pele."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAvalie perfusão, dor, edema, função e trauma associado; monitorize deterioração.",
+          "lines": [
+            "NA PRÁTICA",
+            "Avalie perfusão, dor, edema, função e trauma associado; monitorize deterioração."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDor crescente, parestesia, palidez ou pulso alterado são alertas.",
+          "lines": [
+            "ATENÇÃO",
+            "Dor crescente, parestesia, palidez ou pulso alterado são alertas."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Evisceração",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nExteriorização de vísceras por ferida abdominal.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Exteriorização de vísceras por ferida abdominal."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteja com cobertura estéril umedecida conforme protocolo, evite pressão direta e acione equipe\ncirúrgica.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteja com cobertura estéril umedecida conforme protocolo, evite pressão direta e acione equipe",
+            "cirúrgica."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão reintroduza vísceras nem ofereça alimento/líquido.",
+          "lines": [
+            "ATENÇÃO",
+            "Não reintroduza vísceras nem ofereça alimento/líquido."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n20",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "20"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 21,
+      "title": "Mordeduras",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mordeduras",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRisco de infecção, lesão profunda e profilaxias específicas.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Risco de infecção, lesão profunda e profilaxias específicas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nIrrigue conforme protocolo, identifique agente quando possível e avalie tétano/raiva pela equipe.",
+          "lines": [
+            "NA PRÁTICA",
+            "Irrigue conforme protocolo, identifique agente quando possível e avalie tétano/raiva pela equipe."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão feche ou trate como ferida simples sem avaliação.",
+          "lines": [
+            "ATENÇÃO",
+            "Não feche ou trate como ferida simples sem avaliação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n21",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "21"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 22,
+      "title": "9. APH: controle de hemorragias e proteção",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "9. APH: controle de hemorragias e proteção",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "No APH, o objetivo é controlar ameaça à vida, proteger a lesão e transportar com segurança."
+        },
+        {
+          "kind": "heading",
+          "text": "Compressão direta",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPrimeira medida para muitas hemorragias externas.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Primeira medida para muitas hemorragias externas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAplique gaze/tecido limpo e pressão firme contínua; fixe curativo compressivo quando controlado.",
+          "lines": [
+            "NA PRÁTICA",
+            "Aplique gaze/tecido limpo e pressão firme contínua; fixe curativo compressivo quando controlado."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite retirar repetidamente para “olhar”.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite retirar repetidamente para “olhar”."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Curativo saturado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRemover a primeira camada pode desfazer o coágulo.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Remover a primeira camada pode desfazer o coágulo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nReforce por cima e mantenha compressão; reavalie estado geral e perfusão distal.",
+          "lines": [
+            "NA PRÁTICA",
+            "Reforce por cima e mantenha compressão; reavalie estado geral e perfusão distal."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSangramento maciço exige protocolo específico e transporte prioritário.",
+          "lines": [
+            "ATENÇÃO",
+            "Sangramento maciço exige protocolo específico e transporte prioritário."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Torniquete",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nRecurso para hemorragia grave de extremidade quando indicado pelo protocolo.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Recurso para hemorragia grave de extremidade quando indicado pelo protocolo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAplicar somente com treinamento, material adequado, local e horário registrados; não afrouxar\nrotineiramente.",
+          "lines": [
+            "NA PRÁTICA",
+            "Aplicar somente com treinamento, material adequado, local e horário registrados; não afrouxar",
+            "rotineiramente."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nUso inadequado causa dano; siga protocolo do serviço.",
+          "lines": [
+            "ATENÇÃO",
+            "Uso inadequado causa dano; siga protocolo do serviço."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Ferida de tórax",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPode comprometer ventilação e evoluir rapidamente.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Pode comprometer ventilação e evoluir rapidamente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nPriorize ABC, cobertura específica somente conforme protocolo e monitore piora respiratória.",
+          "lines": [
+            "NA PRÁTICA",
+            "Priorize ABC, cobertura específica somente conforme protocolo e monitore piora respiratória."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCurativo inadequado pode agravar pneumotórax; não improvise sem treinamento.",
+          "lines": [
+            "ATENÇÃO",
+            "Curativo inadequado pode agravar pneumotórax; não improvise sem treinamento."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Objeto encravado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nA retirada pode desencadear hemorragia.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "A retirada pode desencadear hemorragia."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEstabilize com volume ao redor sem pressionar o objeto e monitore perfusão/respiração.",
+          "lines": [
+            "NA PRÁTICA",
+            "Estabilize com volume ao redor sem pressionar o objeto e monitore perfusão/respiração."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão encurte nem remova, salvo risco excepcional previsto em protocolo.",
+          "lines": [
+            "ATENÇÃO",
+            "Não encurte nem remova, salvo risco excepcional previsto em protocolo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n22",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "22"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 23,
+      "title": "Transporte",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Transporte",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nA cobertura precisa permanecer segura sem esconder deterioração.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "A cobertura precisa permanecer segura sem esconder deterioração."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre mecanismo, tempo, sangramento, medidas, perfusão e resposta; repasse de forma estruturada.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre mecanismo, tempo, sangramento, medidas, perfusão e resposta; repasse de forma estruturada."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão atrase transporte de paciente instável por curativo definitivo.",
+          "lines": [
+            "ATENÇÃO",
+            "Não atrase transporte de paciente instável por curativo definitivo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n23",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "23"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 24,
+      "title": "10. Queimaduras",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "10. Queimaduras",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A gravidade depende do mecanismo, profundidade, extensão, localização, idade, comorbidades e lesão\ninalatória.",
+          "lines": [
+            "A gravidade depende do mecanismo, profundidade, extensão, localização, idade, comorbidades e lesão",
+            "inalatória."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Primeira abordagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nInterromper o agente com segurança e priorizar ABCDE.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Interromper o agente com segurança e priorizar ABCDE."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRemova adornos e roupas não aderidas; proteja da hipotermia e avalie mecanismo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Remova adornos e roupas não aderidas; proteja da hipotermia e avalie mecanismo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nFace, pescoço, fumaça, rouquidão, fuligem e queimadura circunferencial são alertas.",
+          "lines": [
+            "ATENÇÃO",
+            "Face, pescoço, fumaça, rouquidão, fuligem e queimadura circunferencial são alertas."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Térmica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nCalor causa lesão progressiva enquanto a fonte permanece.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Calor causa lesão progressiva enquanto a fonte permanece."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nResfrie com água corrente conforme protocolo e tempo do evento; cubra com material limpo/não aderente.",
+          "lines": [
+            "NA PRÁTICA",
+            "Resfrie com água corrente conforme protocolo e tempo do evento; cubra com material limpo/não aderente."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão use gelo, pasta de dente, café, manteiga ou pomada aleatória.",
+          "lines": [
+            "ATENÇÃO",
+            "Não use gelo, pasta de dente, café, manteiga ou pomada aleatória."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Química",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nAgentes exigem descontaminação compatível.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Agentes exigem descontaminação compatível."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nProteja a equipe; remova roupa contaminada e pó seco antes da irrigação quando aplicável; identifique o\nproduto.",
+          "lines": [
+            "NA PRÁTICA",
+            "Proteja a equipe; remova roupa contaminada e pó seco antes da irrigação quando aplicável; identifique o",
+            "produto."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAlguns agentes têm condutas específicas: acione referência toxicológica/protocolo.",
+          "lines": [
+            "ATENÇÃO",
+            "Alguns agentes têm condutas específicas: acione referência toxicológica/protocolo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Elétrica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nA lesão externa pode ser pequena, com dano profundo e arritmia.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "A lesão externa pode ser pequena, com dano profundo e arritmia."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDesenergize a cena antes de tocar, monitore e procure pontos de entrada/saída.",
+          "lines": [
+            "NA PRÁTICA",
+            "Desenergize a cena antes de tocar, monitore e procure pontos de entrada/saída."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca subestime pela aparência da pele.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca subestime pela aparência da pele."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Profundidade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPode ser superficial, espessura parcial ou total.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Pode ser superficial, espessura parcial ou total."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDescreva cor, umidade, bolhas, dor e perfusão sem romper bolhas por conta própria.",
+          "lines": [
+            "NA PRÁTICA",
+            "Descreva cor, umidade, bolhas, dor e perfusão sem romper bolhas por conta própria."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nA profundidade pode evoluir; reavaliação é necessária.",
+          "lines": [
+            "ATENÇÃO",
+            "A profundidade pode evoluir; reavaliação é necessária."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n24",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "24"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 25,
+      "title": "Extensão e áreas especiais",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Extensão e áreas especiais",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nMãos, face, pés, genitais, períneo e grandes articulações têm alto impacto funcional.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Mãos, face, pés, genitais, períneo e grandes articulações têm alto impacto funcional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse método institucional para extensão e encaminhamento; mantenha temperatura corporal.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use método institucional para extensão e encaminhamento; mantenha temperatura corporal."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão aplique fórmula de reposição volêmica sem prescrição e dados corretos.",
+          "lines": [
+            "ATENÇÃO",
+            "Não aplique fórmula de reposição volêmica sem prescrição e dados corretos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n25",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "25"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 26,
+      "title": "11. Registros e comunicação",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "11. Registros e comunicação",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O prontuário deve permitir comparar a evolução e saber exatamente o que foi feito."
+        },
+        {
+          "kind": "heading",
+          "text": "Antes do curativo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDor, condição da cobertura anterior e motivo da troca.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Dor, condição da cobertura anterior e motivo da troca."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre vazamento, saturação, odor, deslocamento e queixas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre vazamento, saturação, odor, deslocamento e queixas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite apenas “curativo sujo”.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite apenas “curativo sujo”."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Características",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nLocal, dimensões quando atribuídas, leito, exsudato, bordas, perilesão, dor e sinais de alerta.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Local, dimensões quando atribuídas, leito, exsudato, bordas, perilesão, dor e sinais de alerta."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse termos objetivos e valores; fotografe somente com autorização e sistema institucional.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use termos objetivos e valores; fotografe somente com autorização e sistema institucional."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão use imagem pessoal ou aplicativo não autorizado.",
+          "lines": [
+            "ATENÇÃO",
+            "Não use imagem pessoal ou aplicativo não autorizado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Procedimento e materiais",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nSolução, técnica relevante, cobertura primária/secundária, fixação e quantidade.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Solução, técnica relevante, cobertura primária/secundária, fixação e quantidade."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre o que foi realmente usado e intercorrências.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre o que foi realmente usado e intercorrências."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão escreva “curativo realizado” como único dado.",
+          "lines": [
+            "ATENÇÃO",
+            "Não escreva “curativo realizado” como único dado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Resposta",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDor após, sangramento, perfusão, tolerância e condição final.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Dor após, sangramento, perfusão, tolerância e condição final."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInclua quem foi comunicado, horário e conduta recebida.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inclua quem foi comunicado, horário e conduta recebida."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nRegistro não substitui comunicação imediata.",
+          "lines": [
+            "ATENÇÃO",
+            "Registro não substitui comunicação imediata."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo completo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nEstrutura: horário + achados + procedimento + cobertura + resposta + comunicação + identificação.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Estrutura: horário + achados + procedimento + cobertura + resposta + comunicação + identificação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\n“10:20 - Curativo sacral conforme prescrição. Cobertura anterior com moderado exsudato seroso. Leito\ncom granulação predominante; bordas aderidas; perilesão sem maceração. Limpeza e cobertura prescrita\naplicadas. Dor 2/10 após. Sem sangramento. Enfermeira ciente.”",
+          "lines": [
+            "NA PRÁTICA",
+            "“10:20 - Curativo sacral conforme prescrição. Cobertura anterior com moderado exsudato seroso. Leito",
+            "com granulação predominante; bordas aderidas; perilesão sem maceração. Limpeza e cobertura prescrita",
+            "aplicadas. Dor 2/10 após. Sem sangramento. Enfermeira ciente.”"
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAdapte ao que foi observado; nunca copie automaticamente.",
+          "lines": [
+            "ATENÇÃO",
+            "Adapte ao que foi observado; nunca copie automaticamente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n26",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "26"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 27,
+      "title": "12. Consulta rápida de coberturas",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "12. Consulta rápida de coberturas",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Tabela didática: não é prescrição. Sempre confira prescrição, fabricante, compatibilidade e protocolo."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Cobertura",
+              "Função",
+              "Exsudato\ntípico",
+              "Cuidado principal"
+            ],
+            [
+              "Gaze",
+              "Proteção/absorção",
+              "Variável",
+              "Aderência e saturação"
+            ],
+            [
+              "Não aderente",
+              "Reduz trauma",
+              "Baixo",
+              "Precisa de secundária"
+            ],
+            [
+              "Filme",
+              "Barreira/visualização",
+              "Muito baixo",
+              "Macerar em exsudato"
+            ],
+            [
+              "Hidrocolóide",
+              "Gel/ambiente úmido",
+              "Baixo a moderado",
+              "Infecção/alto exsudato"
+            ],
+            [
+              "Hidrogel",
+              "Doa umidade",
+              "Leito seco",
+              "Macerar perilesão"
+            ],
+            [
+              "Espuma",
+              "Absorve/protege",
+              "Moderado",
+              "Leito seco"
+            ],
+            [
+              "Alginato",
+              "Alta absorção",
+              "Moderado a alto",
+              "Não usar seco/compactar"
+            ],
+            [
+              "Hidrofibra",
+              "Absorção vertical/gel",
+              "Moderado a alto",
+              "Depende de exsudato"
+            ],
+            [
+              "Prata/antimicrobi\nano",
+              "Controle selecionado de\nbiocarga",
+              "Conforme produto",
+              "Uso indefinido/compatibilidade"
+            ],
+            [
+              "Barreira",
+              "Protege pele",
+              "Não se aplica",
+              "Não corrige causa"
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Regra de ouro",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "A cobertura é escolhida pelo objetivo terapêutico, não apenas pelo nome da ferida. A mesma ferida\npode exigir produtos diferentes conforme fase, exsudato, perfusão e resposta.",
+          "lines": [
+            "A cobertura é escolhida pelo objetivo terapêutico, não apenas pelo nome da ferida. A mesma ferida",
+            "pode exigir produtos diferentes conforme fase, exsudato, perfusão e resposta."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n27",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "27"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 28,
+      "title": "13. Diferenciais importantes",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "13. Diferenciais importantes",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Condição",
+              "Mecanismo",
+              "Pistas",
+              "Prioridade"
+            ],
+            [
+              "LPP",
+              "Pressão/cisalhamento;\ngeralmente sobre proeminência\nou dispositivo",
+              "Eritema não branqueável, perda\ntecidual, descoloração profunda",
+              "Aliviar pressão +\navaliar/classificar"
+            ],
+            [
+              "Dermatite associada à\nincontinência",
+              "Contato com urina/fezes",
+              "Difusa, superficial, bordas\nirregulares, áreas de contato",
+              "Controle de umidade +\nbarreira"
+            ],
+            [
+              "Skin tear",
+              "Fricção/cisalhamento em pele\nfrágil",
+              "Retalho cutâneo parcial/total",
+              "Reposicionar retalho\nquando indicado +\natraumático"
+            ],
+            [
+              "MARSI",
+              "Adesivo médico",
+              "Eritema/ruptura persistente após\nremoção",
+              "Técnica de adesivo +\nbarreira"
+            ],
+            [
+              "Lesão arterial",
+              "Perfusão inadequada",
+              "Distal, dolorosa, seca/necrose,\nextremidade fria",
+              "Avaliação vascular; evitar\ndesbridar/comprimir sem\nindicação"
+            ],
+            [
+              "Lesão venosa",
+              "Hipertensão venosa",
+              "Região gaiter, edema, exsudato",
+              "Compressão somente após\navaliação/prescrição"
+            ],
+            [
+              "Neuropática",
+              "Perda de sensibilidade + pressão",
+              "Pontos plantares, calosidade",
+              "Descarga de pressão +\navaliação metabólica"
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n28",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "28"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 29,
+      "title": "14. Casos clínicos comentados",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "14. Casos clínicos comentados",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "CTI • noradrenalina e eritema sacral",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nPaciente sedado, edemaciado, extremidades frias e eritema sacral não branqueável.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Paciente sedado, edemaciado, extremidades frias e eritema sacral não branqueável."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nPriorizar perfusão e alívio de pressão, revisar superfícies/dispositivos, comunicar e registrar. Cobertura\nisolada não resolve hipoperfusão e pressão.",
+          "lines": [
+            "NA PRÁTICA",
+            "Priorizar perfusão e alívio de pressão, revisar superfícies/dispositivos, comunicar e registrar. Cobertura",
+            "isolada não resolve hipoperfusão e pressão."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "CTI • traqueostomia",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nSecreção abundante, maceração sob flange e marca de pressão lateral.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Secreção abundante, maceração sob flange e marca de pressão lateral."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAvaliar fixação, higiene, umidade, proteção prescrita e necessidade de revisão do dispositivo; comunicar\nprecocemente.",
+          "lines": [
+            "NA PRÁTICA",
+            "Avaliar fixação, higiene, umidade, proteção prescrita e necessidade de revisão do dispositivo; comunicar",
+            "precocemente."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Emergência • laceração por vidro",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nSangramento contínuo em antebraço e redução de movimento dos dedos.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Sangramento contínuo em antebraço e redução de movimento dos dedos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nHemostasia, avaliação neurovascular e suspeita de lesão profunda; não explorar a ferida nem assumir que\né apenas cutânea.",
+          "lines": [
+            "NA PRÁTICA",
+            "Hemostasia, avaliação neurovascular e suspeita de lesão profunda; não explorar a ferida nem assumir que",
+            "é apenas cutânea."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "APH • objeto transfixante",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nObjeto metálico atravessa a panturrilha, com sangramento ao redor.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Objeto metálico atravessa a panturrilha, com sangramento ao redor."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nNão retirar; estabilizar, comprimir ao redor, reavaliar perfusão distal, controlar choque e transportar.",
+          "lines": [
+            "NA PRÁTICA",
+            "Não retirar; estabilizar, comprimir ao redor, reavaliar perfusão distal, controlar choque e transportar."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Queimadura • líquido quente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nTórax e braço com áreas bolhosas; paciente tremendo.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Tórax e braço com áreas bolhosas; paciente tremendo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInterromper agente, ABCDE, resfriamento conforme protocolo, retirar adornos, prevenir hipotermia,\nproteger e encaminhar.",
+          "lines": [
+            "NA PRÁTICA",
+            "Interromper agente, ABCDE, resfriamento conforme protocolo, retirar adornos, prevenir hipotermia,",
+            "proteger e encaminhar."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n29",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "29"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 30,
+      "title": "Ferida • piora inesperada",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Ferida • piora inesperada",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE É / OBJETIVO\nDor intensa desproporcional, edema crescente, bolhas hemorrágicas e taquicardia.",
+          "lines": [
+            "O QUE É / OBJETIVO",
+            "Dor intensa desproporcional, edema crescente, bolhas hemorrágicas e taquicardia."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nSinal de possível infecção profunda/complicação grave: interromper cuidado não essencial, acionar equipe\nimediatamente e monitorizar.",
+          "lines": [
+            "NA PRÁTICA",
+            "Sinal de possível infecção profunda/complicação grave: interromper cuidado não essencial, acionar equipe",
+            "imediatamente e monitorizar."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe.",
+          "lines": [
+            "ATENÇÃO",
+            "O caso serve para raciocínio; condutas específicas dependem do protocolo e da avaliação da equipe."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n30",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "30"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 31,
+      "title": "15. Checklist de bolso",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "15. Checklist de bolso",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "☐ Paciente, prescrição, alergias, local e cobertura confirmados."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Dor avaliada e analgesia prescrita considerada."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Materiais completos, integridade e validade conferidas."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Higiene das mãos e EPI conforme risco."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Cobertura anterior retirada atraumaticamente e observada."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Leito, exsudato, odor, bordas e perilesão avaliados."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Sinais de alerta comunicados antes de prosseguir."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Limpeza e cobertura realizadas exatamente conforme plano."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Fixação sem tração ou comprometimento da perfusão."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Paciente confortável; sangramento e perfusão reavaliados."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Material descartado e ambiente organizado."
+        },
+        {
+          "kind": "text",
+          "text": "☐ Registro completo com materiais, resposta e comunicação."
+        },
+        {
+          "kind": "heading",
+          "text": "Pare e chame o enfermeiro",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Sangramento persistente; dor desproporcional; necrose rápida; crepitação; bolha hemorrágica;\neritema em expansão; exposição de estrutura; deiscência/evisceração; mudança abrupta de dreno;\nperfusão distal alterada; cobertura prescrita incompatível ou indisponível.",
+          "lines": [
+            "Sangramento persistente; dor desproporcional; necrose rápida; crepitação; bolha hemorrágica;",
+            "eritema em expansão; exposição de estrutura; deiscência/evisceração; mudança abrupta de dreno;",
+            "perfusão distal alterada; cobertura prescrita incompatível ou indisponível."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Erros que não podem virar rotina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Escolher cobertura por conta própria."
+        },
+        {
+          "kind": "text",
+          "text": "• Usar antisséptico indiscriminadamente no leito."
+        },
+        {
+          "kind": "text",
+          "text": "• Compactar material em cavidade."
+        },
+        {
+          "kind": "text",
+          "text": "• Massagear eritema não branqueável."
+        },
+        {
+          "kind": "text",
+          "text": "• Desbridar sem competência, avaliação e prescrição."
+        },
+        {
+          "kind": "text",
+          "text": "• Fixar enfaixamento apertado sem checar perfusão."
+        },
+        {
+          "kind": "text",
+          "text": "• Retirar objeto empalado."
+        },
+        {
+          "kind": "text",
+          "text": "• Aplicar gelo diretamente ou receitas caseiras em queimadura."
+        },
+        {
+          "kind": "text",
+          "text": "• Fotografar lesão em aparelho pessoal."
+        },
+        {
+          "kind": "text",
+          "text": "• Registrar apenas “curativo realizado”."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n31",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "31"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 32,
+      "title": "16. Exercícios de fixação",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "16. Exercícios de fixação",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "heading",
+          "text": "1. Cobertura saturada",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O que deve ser descrito antes de retirar? Quais riscos precisam ser comunicados?"
+        },
+        {
+          "kind": "heading",
+          "text": "2. Ferida seca com escara no calcâneo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Por que não se deve remover automaticamente?"
+        },
+        {
+          "kind": "heading",
+          "text": "3. Pele sacral úmida e difusamente avermelhada",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Quais dados ajudam a diferenciar dermatite de LPP?"
+        },
+        {
+          "kind": "heading",
+          "text": "4. Curativo compressivo no APH",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Como agir se a primeira camada saturar? O que reavaliar no membro?"
+        },
+        {
+          "kind": "heading",
+          "text": "5. Registro",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Reescreva “feito curativo, sem alterações” de forma objetiva e completa."
+        },
+        {
+          "kind": "heading",
+          "text": "6. Limite profissional",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Quem avalia e prescreve a cobertura? O que cabe ao técnico?"
+        },
+        {
+          "kind": "heading",
+          "text": "Gabarito orientador",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "1. Quantidade/aspecto do exsudato, odor, vazamento, dor e sangramento; comunicar deterioração,\nsecreção purulenta ou sangramento ativo.",
+          "lines": [
+            "1. Quantidade/aspecto do exsudato, odor, vazamento, dor e sangramento; comunicar deterioração,",
+            "secreção purulenta ou sangramento ativo."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "2. A conduta depende de perfusão, estabilidade e etiologia; escara seca estável pode não ser removida."
+        },
+        {
+          "kind": "text",
+          "text": "3. Relação com pressão, formato, profundidade, distribuição, umidade, incontinência, branqueamento e\nbordas.",
+          "lines": [
+            "3. Relação com pressão, formato, profundidade, distribuição, umidade, incontinência, branqueamento e",
+            "bordas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "4. Reforçar por cima sem retirar a primeira; manter pressão e reavaliar sangramento, pulso, cor,\ntemperatura, sensibilidade e enchimento capilar.",
+          "lines": [
+            "4. Reforçar por cima sem retirar a primeira; manter pressão e reavaliar sangramento, pulso, cor,",
+            "temperatura, sensibilidade e enchimento capilar."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "5. Incluir local, cobertura anterior, leito, exsudato, bordas/perilesão, limpeza, cobertura aplicada,\ndor/resposta e comunicação.",
+          "lines": [
+            "5. Incluir local, cobertura anterior, leito, exsudato, bordas/perilesão, limpeza, cobertura aplicada,",
+            "dor/resposta e comunicação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "6. O enfermeiro realiza avaliação integral e prescreve cobertura; o técnico executa o cuidado prescrito,\nobserva, registra e comunica alterações.",
+          "lines": [
+            "6. O enfermeiro realiza avaliação integral e prescreve cobertura; o técnico executa o cuidado prescrito,",
+            "observa, registra e comunica alterações."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n32",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "32"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 33,
+      "title": "Referências e materiais utilizados",
+      "category": "Curativos e cuidados com feridas",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Referências e materiais utilizados",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Consultadas em 23/09/2026. A prática deve seguir a versão vigente do protocolo institucional, a\nprescrição e a supervisão do enfermeiro.",
+          "lines": [
+            "Consultadas em 23/09/2026. A prática deve seguir a versão vigente do protocolo institucional, a",
+            "prescrição e a supervisão do enfermeiro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Material anterior do usuário: Apostila Curativos CTI, Emergência e APH 2026. Conteúdo revisado, ampliado e rediagramado no padrão atual\nda coleção.",
+          "lines": [
+            "Material anterior do usuário: Apostila Curativos CTI, Emergência e APH 2026. Conteúdo revisado, ampliado e rediagramado no padrão atual",
+            "da coleção."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Mapas mentais fornecidos pelo usuário: 350 mapas mentais UTI atualizado, páginas 64 e 345. Inseridos proporcionalmente e\nacompanhados de leitura crítica.",
+          "lines": [
+            "Mapas mentais fornecidos pelo usuário: 350 mapas mentais UTI atualizado, páginas 64 e 345. Inseridos proporcionalmente e",
+            "acompanhados de leitura crítica."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Resolução nº 787/2025 - atuação da equipe de enfermagem nas lesões cutâneas.\nhttps://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/",
+          "lines": [
+            "COFEN. Resolução nº 787/2025 - atuação da equipe de enfermagem nas lesões cutâneas.",
+            "https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Nota Técnica GVIMS/GGTES nº 05/2023 - prevenção de lesão por pressão.\nhttps://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvi\nms-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "lines": [
+            "ANVISA. Nota Técnica GVIMS/GGTES nº 05/2023 - prevenção de lesão por pressão.",
+            "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvi",
+            "ms-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Ministério da Saúde. Protocolos de Suporte Básico de Vida - SAMU 192.\nhttps://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_basico_vida.pdf",
+          "lines": [
+            "Ministério da Saúde. Protocolos de Suporte Básico de Vida - SAMU 192.",
+            "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_basico_vida.pdf"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Protocolo de cuidados de enfermagem às vítimas de queimaduras.\nhttps://biblioteca.cofen.gov.br/wp-content/uploads/2024/06/protocolo-cuidados-enfermagem-vitimas-queimadura.pdf",
+          "lines": [
+            "COFEN. Protocolo de cuidados de enfermagem às vítimas de queimaduras.",
+            "https://biblioteca.cofen.gov.br/wp-content/uploads/2024/06/protocolo-cuidados-enfermagem-vitimas-queimadura.pdf"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BRASIL. Lei nº 7.498/1986 - exercício profissional da Enfermagem.\nhttps://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/",
+          "lines": [
+            "BRASIL. Lei nº 7.498/1986 - exercício profissional da Enfermagem.",
+            "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BRASIL. Decreto nº 94.406/1987 - regulamentação da Lei nº 7.498/1986.\nhttps://www.cofen.gov.br/decreto-n-9440687/",
+          "lines": [
+            "BRASIL. Decreto nº 94.406/1987 - regulamentação da Lei nº 7.498/1986.",
+            "https://www.cofen.gov.br/decreto-n-9440687/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ANVISA. Protocolo para a prática de higiene das mãos em serviços de saúde.\nhttps://bibliotecadigital.anvisa.gov.br/jspui/handle/anvisa/1772",
+          "lines": [
+            "ANVISA. Protocolo para a prática de higiene das mãos em serviços de saúde.",
+            "https://bibliotecadigital.anvisa.gov.br/jspui/handle/anvisa/1772"
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "Aviso educativo",
+          "runs": [
+            [
+              {
+                "text": "Aviso educativo",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Imagens e esquemas são didáticos. Não substituem avaliação presencial, classificação pelo\nenfermeiro, indicação do fabricante, prescrição ou protocolo institucional.",
+          "lines": [
+            "Imagens e esquemas são didáticos. Não substituem avaliação presencial, classificação pelo",
+            "enfermeiro, indicação do fabricante, prescrição ou protocolo institucional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS\n33",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • CURATIVOS E CUIDADOS COM FERIDAS",
+            "33"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/",
+          "label": "https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "label": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvi"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-gvims-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao",
+          "label": "ms-ggtes-anvisa-no-05-2023-praticas-de-seguranca-do-paciente-em-servicos-de-saude-prevencao-de-lesao-por-pressao"
+        },
+        {
+          "kind": "external",
+          "href": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_basico_vida.pdf",
+          "label": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_basico_vida.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://biblioteca.cofen.gov.br/wp-content/uploads/2024/06/protocolo-cuidados-enfermagem-vitimas-queimadura.pdf",
+          "label": "https://biblioteca.cofen.gov.br/wp-content/uploads/2024/06/protocolo-cuidados-enfermagem-vitimas-queimadura.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/",
+          "label": "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/decreto-n-9440687/",
+          "label": "https://www.cofen.gov.br/decreto-n-9440687/"
+        },
+        {
+          "kind": "external",
+          "href": "https://bibliotecadigital.anvisa.gov.br/jspui/handle/anvisa/1772",
+          "label": "https://bibliotecadigital.anvisa.gov.br/jspui/handle/anvisa/1772"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Capa",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "title": "Como usar esta apostila",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "title": "1. Pele, ferida e cicatrização",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "title": "Mapa visual • anatomia da pele",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "title": "2. Avaliação sistemática da ferida",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "title": "Dor",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "title": "3. Preparação e técnica geral do curativo",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "title": "Após o procedimento",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "title": "4. Coberturas: função, indicação e limites",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "title": "Espuma",
+      "start": 10,
+      "end": 10
+    },
+    {
+      "title": "Mapa visual • decisão sobre coberturas",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "title": "Mapa mental • curativos e coberturas na UTI",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "title": "5. Desbridamento e controle de biocarga",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "title": "Infecção e biofilme",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "title": "6. Lesão por pressão e prevenção",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "title": "Prona",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "title": "Mapa mental • prevenção de lesão por pressão na UTI",
+      "start": 17,
+      "end": 17
+    },
+    {
+      "title": "7. Feridas e dispositivos no CTI",
+      "start": 18,
+      "end": 18
+    },
+    {
+      "title": "Terapia por pressão negativa",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "title": "8. Emergência: feridas traumáticas",
+      "start": 20,
+      "end": 20
+    },
+    {
+      "title": "Mordeduras",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "title": "9. APH: controle de hemorragias e proteção",
+      "start": 22,
+      "end": 22
+    },
+    {
+      "title": "Transporte",
+      "start": 23,
+      "end": 23
+    },
+    {
+      "title": "10. Queimaduras",
+      "start": 24,
+      "end": 24
+    },
+    {
+      "title": "Extensão e áreas especiais",
+      "start": 25,
+      "end": 25
+    },
+    {
+      "title": "11. Registros e comunicação",
+      "start": 26,
+      "end": 26
+    },
+    {
+      "title": "12. Consulta rápida de coberturas",
+      "start": 27,
+      "end": 27
+    },
+    {
+      "title": "13. Diferenciais importantes",
+      "start": 28,
+      "end": 28
+    },
+    {
+      "title": "14. Casos clínicos comentados",
+      "start": 29,
+      "end": 29
+    },
+    {
+      "title": "Ferida • piora inesperada",
+      "start": 30,
+      "end": 30
+    },
+    {
+      "title": "15. Checklist de bolso",
+      "start": 31,
+      "end": 31
+    },
+    {
+      "title": "16. Exercícios de fixação",
+      "start": 32,
+      "end": 32
+    },
+    {
+      "title": "Referências e materiais utilizados",
+      "start": 33,
+      "end": 33
+    }
+  ]
+}

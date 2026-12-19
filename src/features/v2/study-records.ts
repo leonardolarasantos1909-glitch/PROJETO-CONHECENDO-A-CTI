@@ -120,6 +120,9 @@ export function studyItem(href: string): SearchResult | undefined {
   if (route.startsWith("#escalas/avaliar") || route.startsWith("#escalas/avaliacao-completa") || route === "#rcp") return;
   const exact = itemsByHref.get(route);
   if (exact) return exact;
+  if (route.startsWith("#apostilas/")) {
+    return itemsByHref.get(`#biblioteca/${route.split("/")[1]}`);
+  }
   if (route.startsWith("#pdf/")) {
     const pdf = appPdfs.find((item) => route === `#pdf/${item.id}`);
     return pdf && itemsByHref.get(`#biblioteca/${pdf.id}`);

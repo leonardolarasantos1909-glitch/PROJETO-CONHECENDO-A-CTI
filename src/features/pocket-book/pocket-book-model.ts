@@ -47,18 +47,18 @@ export function pocketBookHref(page?: number, query = "") {
   return `#caderno${page ? `/${page}` : ""}${term ? `?q=${encodeURIComponent(term)}` : ""}`;
 }
 
-export function readPocketBook(value: unknown): PocketBook {
+export function readPocketBook(value: unknown, material: { href: string; sha256: string; pages: number } = sourceMaterial): PocketBook {
   const book = value as Partial<PocketBook> | null;
   if (
-    book?.version !== 1 || book.source !== pocketBookSource ||
-    book.sourceSha256 !== sourceMaterial.sha256 || book.pageCount !== pocketBookPageCount ||
+    book?.version !== 1 || book.source !== material.href ||
+    book.sourceSha256 !== material.sha256 || book.pageCount !== material.pages ||
     !Array.isArray(book.pages) || book.pages.length !== book.pageCount ||
     !book.pages.every((page, index) => page?.number === index + 1 &&
       typeof page.title === "string" && typeof page.category === "string" &&
       Array.isArray(page.blocks) && page.blocks.length > 0 &&
       Array.isArray(page.links) && page.links.every((link: PocketBookLink) =>
         typeof link?.label === "string" && (link.kind === "page"
-          ? Number.isInteger(link.page) && link.page >= 1 && link.page <= pocketBookPageCount
+          ? Number.isInteger(link.page) && link.page >= 1 && link.page <= material.pages
           : link.kind === "external" && typeof link.href === "string" && /^https?:\/\//i.test(link.href)))) ||
     !Array.isArray(book.chapters) || book.chapters.length === 0 ||
     book.chapters.at(-1)?.end !== book.pageCount ||

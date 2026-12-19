@@ -1,42 +1,32 @@
 import { useMemo, useState, type FormEvent } from "react";
+import { SpecialtyCases } from "../specialties/SpecialtyTraining";
+import "../neuro/neuro.css";
+import { intercorrenceCase } from "./intercurrence-cases";
+import { gasometryCases, labCollection } from "./lab-practice";
 import { FavoriteButton } from "../../Favorites";
 import { normalizeSearch } from "../../search";
-import { iotMedicationGroups } from "../emergency/iot-content";
 import { assessmentRoute } from "../scale-assessment/assessment-route";
 import { numberInput } from "../calculator/calculations";
 import { ExpansionLinks } from "./links";
 import { StructuredRecord } from "./Records";
 import { eventFields } from "./note-model";
 import { convertInfusion, infusionUnits, type InfusionUnit, type StrengthUnit } from "./infusion";
-import { drugMechanisms, events, labGroups, labSlug, sedativeGroups, vasoactiveGroups } from "./clinical-catalog";
+import { events, labGroups, labSlug, sedativeGroups, vasoactiveGroups } from "./clinical-catalog";
+import { drugSlug } from "../pharmacology/drugs";
 
 const sccm = "https://www.sccm.org/clinical-resources/iculiberation-home";
 const cofen = "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/";
 const anvisa = "https://consultas.anvisa.gov.br/#/bulario/";
 const format = new Intl.NumberFormat("pt-BR", { maximumSignificantDigits: 8 });
 
-const periIotDrugs = new Map(iotMedicationGroups.flatMap(({ drugs }) => drugs.map((drug) => [drug.name, drug] as const)));
-const dilutionAliases: Record<string, string> = {
-  Noradrenalina: "norepinefrina", Adrenalina: "epinefrina", "Nitroprussiato de sódio": "nitroprussiato",
-};
-
 function MedicationLinks({ groups }: { groups: typeof sedativeGroups | typeof vasoactiveGroups }) {
   return <section className="expansion-card">
-    <h2>Estudar medicamentos</h2>
-    {groups.map(([label, drugs]) => <details key={label}><summary className="expansion-summary">{label}</summary>
-      <div className="expansion-grid">{drugs.map((name) => {
-        const drug = periIotDrugs.get(name);
-        return <article key={name} className="expansion-card">
-          <h3>{name}</h3>
-          <p>{drugMechanisms[name]}</p>
-          {drug && <><p>{drug.purpose}</p><p><strong>Vigilância</strong> {drug.attention}</p><p><strong>Cuidados</strong> {drug.nursing}</p></>}
-          <a href={`#diluicao?q=${encodeURIComponent(dilutionAliases[name] ?? name)}`}>Consultar apresentações e diluições</a>
-        </article>;
-      })}</div>
-    </details>)}
+    <h2>Fichas farmacológicas</h2>
+    <ExpansionLinks items={groups.flatMap(([category, drugs]) => drugs.map((name) => ({
+      title: name, detail: category, href: `#farmacologia/${drugSlug(name)}`,
+    })))} />
     <p>Um fármaco pode ter mais de um efeito. Bloqueio neuromuscular exige avaliação independente de hipnose, analgesia e ventilação.</p>
-    <p className="expansion-reference">Confira contraindicações, efeitos adversos e a apresentação no <a href={anvisa}>Bulário da Anvisa</a>.
-      Consulte também o <a href="#cardio/medicamentos">CTI Cardio</a> e a <a href="#urgencia-emergencia/iot">Central de Intubação</a>.</p>
+    <p className="expansion-reference">Confira a bula no <a href={anvisa}>Bulário da Anvisa</a> e os protocolos da instituição.</p>
   </section>;
 }
 
@@ -146,6 +136,7 @@ function Labs({ subpage }: { subpage?: string }) {
   const search = normalizeSearch(query);
   const exams = all.filter(([name, alias]) => normalizeSearch(`${name} ${alias}`).includes(search));
   const exam = all.find(([name]) => name === selected)!;
+  const category = labGroups.find(([, group]) => group.some(([name]) => name === selected))?.[0];
   function compare(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     try {
@@ -175,7 +166,7 @@ function Labs({ subpage }: { subpage?: string }) {
     </section>
     <section className="expansion-card" aria-label="Exame selecionado"><h2>{exam[0]}</h2>
       <FavoriteButton id={`section.expansion.exames.${labSlug(exam[0])}`} />
-      <p>{exam[2]}</p><p>Unidade comum: {exam[3]}. Confira o método, a unidade e o intervalo no laudo. Valores críticos dependem do fluxo institucional.</p>
+      <p>{exam[2]}</p>{category && <p><strong>Coleta e conferência</strong> {labCollection[category]}</p>}<p>Unidade comum: {exam[3]}. Confira o método, a unidade e o intervalo no laudo. Valores críticos dependem do fluxo institucional.</p>
       <ExpansionLinks items={[{ title: "Referências do Caderno de Bolso", href: "#caderno/4" }, { title: "Gasometria arterial", href: "#caderno/6" }, { title: "Relação PaO₂/FiO₂", href: "#calculadora/pf" }, { title: "Exames no CTI Cardio", href: "#cardio/exames" }]} />
     </section>
     {exam[3] !== "resultado qualitativo" && <form className="expansion-card" onSubmit={compare}>
@@ -188,6 +179,11 @@ function Labs({ subpage }: { subpage?: string }) {
       {outcome && <p role="status">{outcome}</p>}
       {trend && <Trend {...trend} />}
     </form>}
+    {category === "Gasometria" && <section className="expansion-card expansion" aria-label="Simulação de gasometria">
+      <h2>Simulação de gasometria</h2>
+      <p>Compare os dados fictícios. Use o <a href="#caderno/6">intervalo didático do Caderno de Bolso</a> para conferir o exercício.</p>
+      <SpecialtyCases cases={gasometryCases} />
+    </section>}
   </>;
 }
 
@@ -212,17 +208,20 @@ function Events({ subpage }: { subpage?: string }) {
   if (!event) return <ExpansionLinks items={events.map(({ id, title, observation }) => ({
     title, href: `#plantao/intercorrencias/${id}`, detail: observation,
   }))} />;
+  const training = intercorrenceCase(event.id, event.title);
   return <>
     <section className="expansion-card">
       <a className="back" href="#plantao/intercorrencias">Todas as intercorrências</a>
       <h2>{event.title}</h2>
       <FavoriteButton id={`section.expansion.intercorrencias.${event.id}`} />
       <p>{event.observation}</p>
+      {training && <p><strong>Contexto para avaliação</strong><br />{training.context}</p>}
       <p><strong>Dados para comunicar</strong><br />{event.communicate}</p>
       <p>Em caso real, acione o fluxo institucional e comunique à equipe sem aguardar o registro. No exercício, distinga observação, avaliação da equipe e ação realizada.</p>
       <ExpansionLinks items={[{ title: "Consultar conteúdo relacionado", href: event.href }, { title: "Praticar SBAR", href: "#plantao/sbar" }]} />
       <p className="expansion-reference"><a href={cofen}>Cofen · Processo de Enfermagem</a> · Treinamento educacional, com revisão institucional pendente.</p>
     </section>
+    {training && <section className="expansion-card" aria-label="Caso fictício de intercorrência"><SpecialtyCases cases={[training]} /></section>}
     <StructuredRecord fields={eventFields} event title="Praticar anotação da intercorrência" />
   </>;
 }

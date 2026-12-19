@@ -1,0 +1,2698 @@
+{
+  "version": 1,
+  "source": "/materiais/apostilas/evolucao-anotacao-enfermagem.pdf",
+  "sourceSha256": "aa186acfd3ac34aa3ce2511532103fb84d31c9b7053c3b3a0674f1f05b91ba16",
+  "pageCount": 22,
+  "pages": [
+    {
+      "number": 1,
+      "title": "Capa",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/evolucao-anotacao-enfermagem-01-1.webp",
+          "alt": "Ilustração da apostila na página 1",
+          "sha256": "5ce829df1d25926887a9d2239c48bac7d8f917db867e69c9552ce2338048a9aa"
+        },
+        {
+          "kind": "heading",
+          "text": "APOSTILA EM FICHAS • ENFERMAGEM NO CTI ADULTO",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Registros seguros, anotações do técnico, evolução do enfermeiro, exemplos práticos e padrão\ninstitucional.",
+          "lines": [
+            "Registros seguros, anotações do técnico, evolução do enfermeiro, exemplos práticos e padrão",
+            "institucional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Setembro de 2026 • Material educativo • Referências oficiais ao final"
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n01",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "01"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 2,
+      "title": "Como usar esta apostila",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Como usar esta apostila",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Este material foi construído para estudo e consulta rápida no CTI adulto. Ele integra o conteúdo dos\nslides da Profª Enfª Bruna Martelli com as normas profissionais vigentes e com exemplos de situações\ncríticas.",
+          "lines": [
+            "Este material foi construído para estudo e consulta rápida no CTI adulto. Ele integra o conteúdo dos",
+            "slides da Profª Enfª Bruna Martelli com as normas profissionais vigentes e com exemplos de situações",
+            "críticas."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Ideia central",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Observar → cuidar → avaliar a resposta → comunicar → registrar. O prontuário precisa mostrar, em\nordem cronológica, o que aconteceu com o paciente, o que foi feito e qual foi a resposta.",
+          "lines": [
+            "Observar → cuidar → avaliar a resposta → comunicar → registrar. O prontuário precisa mostrar, em",
+            "ordem cronológica, o que aconteceu com o paciente, o que foi feito e qual foi a resposta."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Limite profissional",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "A evolução de enfermagem, como etapa do Processo de Enfermagem, é atribuição privativa do\nenfermeiro. O técnico participa executando cuidados, checando a prescrição, observando\nrespostas, comunicando alterações e realizando anotações de enfermagem sob supervisão.",
+          "lines": [
+            "A evolução de enfermagem, como etapa do Processo de Enfermagem, é atribuição privativa do",
+            "enfermeiro. O técnico participa executando cuidados, checando a prescrição, observando",
+            "respostas, comunicando alterações e realizando anotações de enfermagem sob supervisão."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Objetivos de aprendizagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "• Diferenciar anotação, evolução, checagem e comunicação."
+        },
+        {
+          "kind": "text",
+          "text": "• Produzir registros objetivos, cronológicos, completos e rastreáveis."
+        },
+        {
+          "kind": "text",
+          "text": "• Aplicar o padrão Recebo, Refere, Apresenta, Mantém e Realizado."
+        },
+        {
+          "kind": "text",
+          "text": "• Registrar medicamentos, dispositivos, feridas, eliminações e intercorrências."
+        },
+        {
+          "kind": "text",
+          "text": "• Reconhecer registros inadequados e corrigi-los de forma segura."
+        },
+        {
+          "kind": "text",
+          "text": "• Proteger sigilo, privacidade e dados do paciente."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n02",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "02"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "1. Registro de enfermagem: por que ele importa",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "1. Registro de enfermagem: por que ele importa",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O registro é parte do cuidado. Ele orienta decisões, sustenta a continuidade assistencial e demonstra o\ntrabalho realizado.",
+          "lines": [
+            "O registro é parte do cuidado. Ele orienta decisões, sustenta a continuidade assistencial e demonstra o",
+            "trabalho realizado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Continuidade do cuidado",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nO prontuário conecta turnos e profissionais.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "O prontuário conecta turnos e profissionais."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre informações que mudam conduta: condição atual, dispositivos, terapias, riscos, respostas e\npendências.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre informações que mudam conduta: condição atual, dispositivos, terapias, riscos, respostas e",
+            "pendências."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nUma anotação incompleta pode produzir repetição, atraso ou omissão de cuidado.",
+          "lines": [
+            "ATENÇÃO",
+            "Uma anotação incompleta pode produzir repetição, atraso ou omissão de cuidado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Segurança e qualidade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDados confiáveis permitem reconhecer tendências e avaliar resultados.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Dados confiáveis permitem reconhecer tendências e avaliar resultados."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nAnote valores exatos, horários e resposta do paciente. Compare com registros anteriores e comunique\npiora.",
+          "lines": [
+            "NA PRÁTICA",
+            "Anote valores exatos, horários e resposta do paciente. Compare com registros anteriores e comunique",
+            "piora."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\n“Paciente bem” ou “estável” não substitui dados observáveis.",
+          "lines": [
+            "ATENÇÃO",
+            "“Paciente bem” ou “estável” não substitui dados observáveis."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Valor ético e legal",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nO registro identifica quem realizou o cuidado e quando ele ocorreu.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "O registro identifica quem realizou o cuidado e quando ele ocorreu."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse autenticação profissional individual; nunca registre por outra pessoa nem compartilhe senha.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use autenticação profissional individual; nunca registre por outra pessoa nem compartilhe senha."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nRegistro não realizado ou feito de modo inconsistente fragiliza a assistência e a rastreabilidade.",
+          "lines": [
+            "ATENÇÃO",
+            "Registro não realizado ou feito de modo inconsistente fragiliza a assistência e a rastreabilidade."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Ensino, pesquisa e auditoria",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nRegistros qualificados permitem avaliar processos e melhorar a assistência.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Registros qualificados permitem avaliar processos e melhorar a assistência."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEscreva para que outro profissional compreenda sem precisar adivinhar.",
+          "lines": [
+            "NA PRÁTICA",
+            "Escreva para que outro profissional compreenda sem precisar adivinhar."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO prontuário pertence à assistência e deve respeitar finalidade, sigilo e acesso autorizado.",
+          "lines": [
+            "ATENÇÃO",
+            "O prontuário pertence à assistência e deve respeitar finalidade, sigilo e acesso autorizado."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n03",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "03"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "2. Anotação, evolução, checagem e comunicação",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "2. Anotação, evolução, checagem e comunicação",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Os quatro elementos se complementam, mas não são sinônimos."
+        },
+        {
+          "kind": "heading",
+          "text": "Anotação de enfermagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nRegistro pontual, cronológico e objetivo de dados observados, cuidados realizados e respostas.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Registro pontual, cronológico e objetivo de dados observados, cuidados realizados e respostas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nPode ser realizada por profissionais de enfermagem dentro de suas atribuições e deve conter data, hora e\nidentificação/autenticação.",
+          "lines": [
+            "NA PRÁTICA",
+            "Pode ser realizada por profissionais de enfermagem dentro de suas atribuições e deve conter data, hora e",
+            "identificação/autenticação."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO técnico não transforma a anotação em diagnóstico ou prescrição.",
+          "lines": [
+            "ATENÇÃO",
+            "O técnico não transforma a anotação em diagnóstico ou prescrição."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Evolução de enfermagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nAvaliação clínica deliberada do enfermeiro sobre respostas do paciente ao longo do período, vinculada ao\nProcesso de Enfermagem.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Avaliação clínica deliberada do enfermeiro sobre respostas do paciente ao longo do período, vinculada ao",
+            "Processo de Enfermagem."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nO enfermeiro interpreta os dados, avalia resultados e subsidia revisão do plano de cuidados.",
+          "lines": [
+            "NA PRÁTICA",
+            "O enfermeiro interpreta os dados, avalia resultados e subsidia revisão do plano de cuidados."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nÉ atividade privativa do enfermeiro conforme a Resolução Cofen nº 736/2024.",
+          "lines": [
+            "ATENÇÃO",
+            "É atividade privativa do enfermeiro conforme a Resolução Cofen nº 736/2024."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Checagem",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nConfirmação de que uma ação prescrita foi efetivamente realizada.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Confirmação de que uma ação prescrita foi efetivamente realizada."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nCheque somente após executar e registre justificativa/conduta quando não for possível realizar, conforme\no sistema institucional.",
+          "lines": [
+            "NA PRÁTICA",
+            "Cheque somente após executar e registre justificativa/conduta quando não for possível realizar, conforme",
+            "o sistema institucional."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca cheque antecipadamente ou por outro profissional.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca cheque antecipadamente ou por outro profissional."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Comunicação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nTransmissão imediata de informação relevante para a pessoa certa.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Transmissão imediata de informação relevante para a pessoa certa."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDiante de alteração, comunique antes de “terminar a anotação”; depois registre o achado, quem foi\navisado, horário e conduta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Diante de alteração, comunique antes de “terminar a anotação”; depois registre o achado, quem foi",
+            "avisado, horário e conduta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nRegistrar não substitui chamar ajuda em uma urgência.",
+          "lines": [
+            "ATENÇÃO",
+            "Registrar não substitui chamar ajuda em uma urgência."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n04",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "04"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "Comparação rápida",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Comparação rápida",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Use este quadro para escolher o tipo correto de registro e não ultrapassar o limite profissional."
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Elemento",
+              "Função principal"
+            ],
+            [
+              "Anotação",
+              "Fato pontual: observação, cuidado e resposta, em ordem cronológica."
+            ],
+            [
+              "Evolução",
+              "Avaliação clínica do enfermeiro sobre respostas e resultados do plano."
+            ],
+            [
+              "Checagem",
+              "Confirma execução da ação prescrita."
+            ],
+            [
+              "Comunicação",
+              "Faz a informação crítica chegar imediatamente à pessoa certa."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Responsável",
+              "Registro esperado"
+            ],
+            [
+              "Técnico de enfermagem",
+              "Anota dados observados e relatados, cuidados realizados, checagem,\nintercorrências, respostas e comunicações, sob supervisão."
+            ],
+            [
+              "Enfermeiro",
+              "Registra também suas anotações e realiza a evolução, o diagnóstico e a\nprescrição de enfermagem no Processo de Enfermagem."
+            ],
+            [
+              "Equipe multiprofissional",
+              "Cada profissão registra sua avaliação e conduta dentro das próprias\natribuições."
+            ],
+            [
+              "Regra de segurança",
+              "Ninguém registra, assina ou autentica por outro profissional."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Na dúvida",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Descreva o fato observado, comunique o enfermeiro e peça orientação. Não transforme uma\nobservação em diagnóstico nem omita informação por receio de registrar.",
+          "lines": [
+            "Descreva o fato observado, comunique o enfermeiro e peça orientação. Não transforme uma",
+            "observação em diagnóstico nem omita informação por receio de registrar."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n05",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "05"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "3. Características de um registro de qualidade",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "3. Características de um registro de qualidade",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A anotação deve reproduzir os fatos de modo fiel, compreensível e útil."
+        },
+        {
+          "kind": "heading",
+          "text": "Clareza e objetividade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nFrases diretas, sem julgamento ou ambiguidade.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Frases diretas, sem julgamento ou ambiguidade."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nPrefira “recusa banho, refere frio” a “paciente difícil e não colaborativo”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Prefira “recusa banho, refere frio” a “paciente difícil e não colaborativo”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite rótulos como “queixoso”, “agitado demais” ou “mal-educado”.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite rótulos como “queixoso”, “agitado demais” ou “mal-educado”."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Cronologia e oportunidade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nOs fatos devem aparecer na ordem em que ocorreram.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Os fatos devem aparecer na ordem em que ocorreram."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre logo após o cuidado ou observação. Se houver registro tardio, identifique-o conforme a política\ninstitucional.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre logo após o cuidado ou observação. Se houver registro tardio, identifique-o conforme a política",
+            "institucional."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão altere horário para simular registro contemporâneo.",
+          "lines": [
+            "ATENÇÃO",
+            "Não altere horário para simular registro contemporâneo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Precisão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDados mensuráveis descrevem melhor a situação.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Dados mensuráveis descrevem melhor a situação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse valor, unidade, local, aspecto, quantidade, intensidade e horário: PA 86/52 mmHg; diurese 20 mL; dor\n7/10.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use valor, unidade, local, aspecto, quantidade, intensidade e horário: PA 86/52 mmHg; diurese 20 mL; dor",
+            "7/10."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão use “normotenso”, “afebril” ou “diurese boa” quando o valor pode ser registrado.",
+          "lines": [
+            "ATENÇÃO",
+            "Não use “normotenso”, “afebril” ou “diurese boa” quando o valor pode ser registrado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Completude com concisão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nInclua o necessário sem copiar textos genéricos.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Inclua o necessário sem copiar textos genéricos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDiga o que observou, o que fez, como o paciente respondeu e quem foi comunicado.",
+          "lines": [
+            "NA PRÁTICA",
+            "Diga o que observou, o que fez, como o paciente respondeu e quem foi comunicado."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCopiar anotações anteriores pode perpetuar erros e ocultar mudança clínica.",
+          "lines": [
+            "ATENÇÃO",
+            "Copiar anotações anteriores pode perpetuar erros e ocultar mudança clínica."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Linguagem padronizada",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nTermos e siglas devem ser compreendidos pela equipe.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Termos e siglas devem ser compreendidos pela equipe."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse somente abreviações autorizadas pela instituição e escreva nomes de modo inequívoco.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use somente abreviações autorizadas pela instituição e escreva nomes de modo inequívoco."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAbreviações ambíguas aumentam risco, sobretudo em medicações.",
+          "lines": [
+            "ATENÇÃO",
+            "Abreviações ambíguas aumentam risco, sobretudo em medicações."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n06",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "06"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "4. O que o técnico de enfermagem deve registrar no CTI",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "4. O que o técnico de enfermagem deve registrar\nno CTI",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "4. O que o técnico de enfermagem deve registrar",
+            "no CTI"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "O conteúdo varia conforme o paciente, a prescrição e o protocolo, mas alguns grupos de informação\nsão recorrentes.",
+          "lines": [
+            "O conteúdo varia conforme o paciente, a prescrição e o protocolo, mas alguns grupos de informação",
+            "são recorrentes."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Condição observável",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nConsciência, comunicação, respiração, perfusão, dor, mobilidade, pele e comportamento.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Consciência, comunicação, respiração, perfusão, dor, mobilidade, pele e comportamento."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre achados e valores dentro de sua avaliação/competência, sem formular diagnóstico de\nenfermagem.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre achados e valores dentro de sua avaliação/competência, sem formular diagnóstico de",
+            "enfermagem."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nMudança súbita exige escalonamento imediato.",
+          "lines": [
+            "ATENÇÃO",
+            "Mudança súbita exige escalonamento imediato."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Cuidados realizados",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nHigiene, posicionamento, mobilização, prevenção, aspiração, curativos e demais ações executadas.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Higiene, posicionamento, mobilização, prevenção, aspiração, curativos e demais ações executadas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInclua horário, técnica relevante, tolerância e resposta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inclua horário, técnica relevante, tolerância e resposta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão registre como feito o que ficou pendente.",
+          "lines": [
+            "ATENÇÃO",
+            "Não registre como feito o que ficou pendente."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Terapias e dispositivos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nOxigênio, ventilação, acessos, sondas, cateteres, drenos, dietas e bombas.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Oxigênio, ventilação, acessos, sondas, cateteres, drenos, dietas e bombas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInforme local, condição, fixação, débito/aspecto quando aplicável e alterações comunicadas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Informe local, condição, fixação, débito/aspecto quando aplicável e alterações comunicadas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite afirmar posicionamento interno sem confirmação diagnóstica.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite afirmar posicionamento interno sem confirmação diagnóstica."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Medicamentos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nAdministração, horário, via, acesso, intercorrências e resposta quando clinicamente necessária.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Administração, horário, via, acesso, intercorrências e resposta quando clinicamente necessária."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFaça a checagem e registre dados adicionais exigidos: glicemia, pressão, dor, reação, infusão ou motivo\nde não administração.",
+          "lines": [
+            "NA PRÁTICA",
+            "Faça a checagem e registre dados adicionais exigidos: glicemia, pressão, dor, reação, infusão ou motivo",
+            "de não administração."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO prontuário não deve ocultar atraso, omissão ou reação adversa.",
+          "lines": [
+            "ATENÇÃO",
+            "O prontuário não deve ocultar atraso, omissão ou reação adversa."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n07",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "07"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "Eliminações e balanço",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Eliminações e balanço",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDiurese, evacuação, vômitos, drenos e outras perdas.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Diurese, evacuação, vômitos, drenos e outras perdas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nQuantifique quando possível e descreva aspecto relevante. Atualize o balanço nos horários definidos.",
+          "lines": [
+            "NA PRÁTICA",
+            "Quantifique quando possível e descreva aspecto relevante. Atualize o balanço nos horários definidos."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDébito reduzido ou mudança abrupta deve ser comunicada.",
+          "lines": [
+            "ATENÇÃO",
+            "Débito reduzido ou mudança abrupta deve ser comunicada."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Comunicações e eventos",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nAlterações, recusas, incidentes, condutas e profissionais avisados.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Alterações, recusas, incidentes, condutas e profissionais avisados."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre fato, horário, avaliação, ação, resposta e comunicação, sem acusação ou julgamento.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre fato, horário, avaliação, ação, resposta e comunicação, sem acusação ou julgamento."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nRelatório de incidente não substitui o registro assistencial no prontuário.",
+          "lines": [
+            "ATENÇÃO",
+            "Relatório de incidente não substitui o registro assistencial no prontuário."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n08",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "08"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 9,
+      "title": "Mapa visual • Processo de Enfermagem no paciente crítico",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Mapa visual • Processo de Enfermagem no paciente\ncrítico",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "Mapa visual • Processo de Enfermagem no paciente",
+            "crítico"
+          ]
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/evolucao-anotacao-enfermagem-09-1.webp",
+          "alt": "Ilustração da apostila na página 9",
+          "sha256": "c21d4bfcfeba5a80d03b3b39bea5423c6b11c537062aae988d20a0a561e293ad"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte visual: 350 mapas mentais UTI atualizado, página 25 do PDF enviado pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "Leitura crítica: O técnico participa da implementação, checagem, anotação e comunicação. Diagnóstico, prescrição e evolução de\nenfermagem são atribuições do enfermeiro.",
+          "lines": [
+            "Leitura crítica: O técnico participa da implementação, checagem, anotação e comunicação. Diagnóstico, prescrição e evolução de",
+            "enfermagem são atribuições do enfermeiro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n09",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "09"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 10,
+      "title": "5. Avaliação organizada da cabeça aos pés",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "5. Avaliação organizada da cabeça aos pés",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O método cefalocaudal ajuda a não esquecer informações importantes, mas deve ser adaptado à\ngravidade e à prioridade clínica.",
+          "lines": [
+            "O método cefalocaudal ajuda a não esquecer informações importantes, mas deve ser adaptado à",
+            "gravidade e à prioridade clínica."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Neurológico e comunicação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nNível de consciência, orientação, fala, resposta, pupilas quando indicado, sedação e dor.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Nível de consciência, orientação, fala, resposta, pupilas quando indicado, sedação e dor."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEx.: “sonolento, desperta ao chamado, responde com frases curtas; refere cefaleia 6/10”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Ex.: “sonolento, desperta ao chamado, responde com frases curtas; refere cefaleia 6/10”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nUse escalas apenas quando treinado, autorizado e conforme protocolo.",
+          "lines": [
+            "ATENÇÃO",
+            "Use escalas apenas quando treinado, autorizado e conforme protocolo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Respiratório",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nPadrão respiratório, suporte de O₂, SpO₂, secreção, tosse e tolerância.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Padrão respiratório, suporte de O₂, SpO₂, secreção, tosse e tolerância."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEx.: “em cateter nasal 2 L/min, SpO₂ 95%, FR 20 irpm, sem uso de musculatura acessória”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Ex.: “em cateter nasal 2 L/min, SpO₂ 95%, FR 20 irpm, sem uso de musculatura acessória”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDessaturação ou desconforto requer avaliação e comunicação imediatas.",
+          "lines": [
+            "ATENÇÃO",
+            "Dessaturação ou desconforto requer avaliação e comunicação imediatas."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Cardiovascular e perfusão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nPA, FC, ritmo exibido, perfusão, temperatura de extremidades, edema e sangramento.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "PA, FC, ritmo exibido, perfusão, temperatura de extremidades, edema e sangramento."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nCorrelacione valores do monitor com condição clínica e confirme medidas incoerentes.",
+          "lines": [
+            "NA PRÁTICA",
+            "Correlacione valores do monitor com condição clínica e confirme medidas incoerentes."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO técnico descreve o dado; interpretação diagnóstica cabe ao profissional competente.",
+          "lines": [
+            "ATENÇÃO",
+            "O técnico descreve o dado; interpretação diagnóstica cabe ao profissional competente."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Gastrointestinal e nutrição",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDieta, tolerância, abdome observado, náusea, vômito e evacuação.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Dieta, tolerância, abdome observado, náusea, vômito e evacuação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre via, volume administrado quando exigido, pausa, motivo e resposta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre via, volume administrado quando exigido, pausa, motivo e resposta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nDistensão, vômito ou risco de aspiração devem ser comunicados.",
+          "lines": [
+            "ATENÇÃO",
+            "Distensão, vômito ou risco de aspiração devem ser comunicados."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Geniturinário",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nVia de eliminação, volume e aspecto da urina, integridade do sistema coletor.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Via de eliminação, volume e aspecto da urina, integridade do sistema coletor."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEx.: “SVD em sistema fechado; 40 mL de urina amarelo-escura no período”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Ex.: “SVD em sistema fechado; 40 mL de urina amarelo-escura no período”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAnúria, sangue, obstrução ou desconexão exige ação imediata.",
+          "lines": [
+            "ATENÇÃO",
+            "Anúria, sangue, obstrução ou desconexão exige ação imediata."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n10",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "10"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 11,
+      "title": "Pele, mobilidade e dispositivos",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Pele, mobilidade e dispositivos",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nIntegridade, lesões, risco de pressão, posicionamento, acessos, drenos e fixações.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Integridade, lesões, risco de pressão, posicionamento, acessos, drenos e fixações."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nDescreva local, medida, aspecto e cuidado; registre mudança de decúbito e tolerância.",
+          "lines": [
+            "NA PRÁTICA",
+            "Descreva local, medida, aspecto e cuidado; registre mudança de decúbito e tolerância."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite termos genéricos como “pele íntegra” sem inspeção adequada.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite termos genéricos como “pele íntegra” sem inspeção adequada."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mapa visual • SAE na UTI",
+          "level": 3
+        },
+        {
+          "kind": "figure",
+          "src": "/apostilas/nativo/imagens/evolucao-anotacao-enfermagem-11-1.webp",
+          "alt": "Ilustração da apostila na página 11",
+          "sha256": "07e2b64bfded846ad6daa5c6c1e80824e3b166fc0d2a02c4764bb4eec7e55cd7"
+        },
+        {
+          "kind": "text",
+          "text": "Fonte visual: 350 mapas mentais UTI atualizado, página 26 do PDF enviado pelo usuário."
+        },
+        {
+          "kind": "text",
+          "text": "Leitura crítica: Use o mapa como revisão da organização do cuidado. As atribuições devem ser interpretadas conforme a Resolução\nCofen nº 736/2024 e os protocolos da instituição.",
+          "lines": [
+            "Leitura crítica: Use o mapa como revisão da organização do cuidado. As atribuições devem ser interpretadas conforme a Resolução",
+            "Cofen nº 736/2024 e os protocolos da instituição."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n11",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "11"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 12,
+      "title": "6. Registros em situações de alto risco",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "6. Registros em situações de alto risco",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "No CTI, a anotação precisa tornar visíveis alterações, respostas e decisões tomadas em tempo\noportuno.",
+          "lines": [
+            "No CTI, a anotação precisa tornar visíveis alterações, respostas e decisões tomadas em tempo",
+            "oportuno."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Deterioração clínica",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nMudança respiratória, circulatória ou neurológica deve ser registrada com dados objetivos.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Mudança respiratória, circulatória ou neurológica deve ser registrada com dados objetivos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nInclua horário, achados, valores, ações iniciais, profissionais acionados, condutas e resposta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Inclua horário, achados, valores, ações iniciais, profissionais acionados, condutas e resposta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nAtenda e comunique primeiro; registre assim que a situação estiver segura.",
+          "lines": [
+            "ATENÇÃO",
+            "Atenda e comunique primeiro; registre assim que a situação estiver segura."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Queda ou outro incidente",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDescreva os fatos sem procurar culpados.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Descreva os fatos sem procurar culpados."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre como e quando foi encontrado, avaliação, lesões/queixas, sinais vitais, profissionais comunicados\ne medidas adotadas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre como e quando foi encontrado, avaliação, lesões/queixas, sinais vitais, profissionais comunicados",
+            "e medidas adotadas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão escreva “sem dano” sem avaliação; siga também o sistema institucional de notificação.",
+          "lines": [
+            "ATENÇÃO",
+            "Não escreva “sem dano” sem avaliação; siga também o sistema institucional de notificação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Recusa",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nO paciente pode recusar um cuidado, mas precisa receber informação e avaliação adequadas.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "O paciente pode recusar um cuidado, mas precisa receber informação e avaliação adequadas."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre o cuidado oferecido, motivo referido entre aspas quando relevante, orientação, comunicação e\nnova abordagem.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre o cuidado oferecido, motivo referido entre aspas quando relevante, orientação, comunicação e",
+            "nova abordagem."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão use termos punitivos nem abandone o cuidado.",
+          "lines": [
+            "ATENÇÃO",
+            "Não use termos punitivos nem abandone o cuidado."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Reação a medicamento",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nSinais e sintomas após administração exigem correlação temporal e resposta rápida.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Sinais e sintomas após administração exigem correlação temporal e resposta rápida."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre medicamento, dose/rota/horário, achados, sinais vitais, interrupção quando indicada,\ncomunicação, conduta e resposta.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre medicamento, dose/rota/horário, achados, sinais vitais, interrupção quando indicada,",
+            "comunicação, conduta e resposta."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão conclua “alergia” sem avaliação; descreva os achados.",
+          "lines": [
+            "ATENÇÃO",
+            "Não conclua “alergia” sem avaliação; descreva os achados."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n12",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "12"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 13,
+      "title": "Parada cardiorrespiratória",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Parada cardiorrespiratória",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nA documentação deve reconstruir a sequência do evento e intervenções.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "A documentação deve reconstruir a sequência do evento e intervenções."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre horário do reconhecimento/acionamento, condições encontradas, RCP,\nritmo/choques/medicações segundo folha própria, profissionais e desfecho.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre horário do reconhecimento/acionamento, condições encontradas, RCP,",
+            "ritmo/choques/medicações segundo folha própria, profissionais e desfecho."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nUse o formulário institucional e evite estimar horários quando há fonte confiável.",
+          "lines": [
+            "ATENÇÃO",
+            "Use o formulário institucional e evite estimar horários quando há fonte confiável."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Óbito e cuidados pós-óbito",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nExigem respeito, identificação e cumprimento de fluxo legal e institucional.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Exigem respeito, identificação e cumprimento de fluxo legal e institucional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre constatação pelo profissional habilitado, horário informado, cuidados realizados, identificação,\npertences e destino conforme protocolo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre constatação pelo profissional habilitado, horário informado, cuidados realizados, identificação,",
+            "pertences e destino conforme protocolo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nO técnico não declara óbito.",
+          "lines": [
+            "ATENÇÃO",
+            "O técnico não declara óbito."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n13",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "13"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 14,
+      "title": "7. Papel, prontuário eletrônico e correções",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "7. Papel, prontuário eletrônico e correções",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "A forma muda, mas autenticidade, integridade, confidencialidade e rastreabilidade permanecem\nobrigatórias.",
+          "lines": [
+            "A forma muda, mas autenticidade, integridade, confidencialidade e rastreabilidade permanecem",
+            "obrigatórias."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Registro em papel",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDeve permanecer legível e sem espaços que permitam acréscimos indevidos.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Deve permanecer legível e sem espaços que permitam acréscimos indevidos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse caneta e identificação conforme a instituição. Em erro, siga a técnica institucional de correção\npreservando a leitura e a autoria.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use caneta e identificação conforme a instituição. Em erro, siga a técnica institucional de correção",
+            "preservando a leitura e a autoria."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca use corretivo, raspe, apague ou encubra o conteúdo.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca use corretivo, raspe, apague ou encubra o conteúdo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Registro eletrônico",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nA autenticação vincula a informação ao usuário que a inseriu.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "A autenticação vincula a informação ao usuário que a inseriu."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse somente seu acesso, confira paciente e tela antes de salvar e siga o mecanismo de adendo/correção\ndo sistema.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use somente seu acesso, confira paciente e tela antes de salvar e siga o mecanismo de adendo/correção",
+            "do sistema."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSenha compartilhada elimina rastreabilidade e viola segurança.",
+          "lines": [
+            "ATENÇÃO",
+            "Senha compartilhada elimina rastreabilidade e viola segurança."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Registro tardio",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nQuando o cuidado não pôde ser documentado no momento, a entrada precisa deixar isso transparente.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Quando o cuidado não pôde ser documentado no momento, a entrada precisa deixar isso transparente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse “registro tardio” ou recurso equivalente, informando hora real do fato e motivo, conforme política\ninstitucional.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use “registro tardio” ou recurso equivalente, informando hora real do fato e motivo, conforme política",
+            "institucional."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNunca altere retroativamente o horário para esconder atraso.",
+          "lines": [
+            "ATENÇÃO",
+            "Nunca altere retroativamente o horário para esconder atraso."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Cópia e preenchimento automático",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nFerramentas digitais podem acelerar o registro, mas aumentam o risco de informação desatualizada.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Ferramentas digitais podem acelerar o registro, mas aumentam o risco de informação desatualizada."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRevise cada campo, remova dados não aplicáveis e valide se o texto corresponde ao paciente naquele\nmomento.",
+          "lines": [
+            "NA PRÁTICA",
+            "Revise cada campo, remova dados não aplicáveis e valide se o texto corresponde ao paciente naquele",
+            "momento."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão copie evolução ou anotação de outro turno sem reavaliar.",
+          "lines": [
+            "ATENÇÃO",
+            "Não copie evolução ou anotação de outro turno sem reavaliar."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n14",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "14"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 15,
+      "title": "8. Sigilo, privacidade e LGPD",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "8. Sigilo, privacidade e LGPD",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Dados de saúde são sensíveis e devem ser acessados apenas para finalidades legítimas da\nassistência.",
+          "lines": [
+            "Dados de saúde são sensíveis e devem ser acessados apenas para finalidades legítimas da",
+            "assistência."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Acesso mínimo necessário",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nConsultar somente prontuários relacionados ao trabalho autorizado.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Consultar somente prontuários relacionados ao trabalho autorizado."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nFeche a tela ao se afastar, proteja impressos e descarte documentos conforme protocolo.",
+          "lines": [
+            "NA PRÁTICA",
+            "Feche a tela ao se afastar, proteja impressos e descarte documentos conforme protocolo."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nCuriosidade não é justificativa para acessar prontuário.",
+          "lines": [
+            "ATENÇÃO",
+            "Curiosidade não é justificativa para acessar prontuário."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Conversas e mensagens",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nInformação clínica não deve circular em espaços ou canais não autorizados.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Informação clínica não deve circular em espaços ou canais não autorizados."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nConverse em local adequado e use somente ferramentas institucionais aprovadas.",
+          "lines": [
+            "NA PRÁTICA",
+            "Converse em local adequado e use somente ferramentas institucionais aprovadas."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão fotografe tela, paciente ou prontuário com aparelho pessoal.",
+          "lines": [
+            "ATENÇÃO",
+            "Não fotografe tela, paciente ou prontuário com aparelho pessoal."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Respeito e dignidade",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nA linguagem do prontuário deve ser técnica e não discriminatória.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "A linguagem do prontuário deve ser técnica e não discriminatória."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nRegistre fatos, falas relevantes e comportamento observável, preservando contexto e dignidade.",
+          "lines": [
+            "NA PRÁTICA",
+            "Registre fatos, falas relevantes e comportamento observável, preservando contexto e dignidade."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nComentários depreciativos ou julgamentos não pertencem ao prontuário.",
+          "lines": [
+            "ATENÇÃO",
+            "Comentários depreciativos ou julgamentos não pertencem ao prontuário."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Compartilhamento com família",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nA equipe deve seguir autorização, vínculo e fluxo institucional.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "A equipe deve seguir autorização, vínculo e fluxo institucional."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEncaminhe solicitações clínicas ao profissional responsável e preserve informações diante de terceiros.",
+          "lines": [
+            "NA PRÁTICA",
+            "Encaminhe solicitações clínicas ao profissional responsável e preserve informações diante de terceiros."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão forneça diagnóstico ou prognóstico fora de sua atribuição.",
+          "lines": [
+            "ATENÇÃO",
+            "Não forneça diagnóstico ou prognóstico fora de sua atribuição."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n15",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "15"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 16,
+      "title": "9. Padrão institucional para registros e anotações de enfermagem",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "9. Padrão institucional para registros e anotações\nde enfermagem",
+          "role": "page-title",
+          "level": 2,
+          "lines": [
+            "9. Padrão institucional para registros e anotações",
+            "de enfermagem"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Este capítulo integra o material da Profª Enfª Bruna Martelli. O roteiro foi reorganizado para consulta\nprática e atualizado para contemplar registros em papel e eletrônicos.",
+          "lines": [
+            "Este capítulo integra o material da Profª Enfª Bruna Martelli. O roteiro foi reorganizado para consulta",
+            "prática e atualizado para contemplar registros em papel e eletrônicos."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Sequência para admissão",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "RECEBO → REFERE → APRESENTA → MANTÉM → REALIZADO."
+        },
+        {
+          "kind": "heading",
+          "text": "Sequência para rotina",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "REFERE → APRESENTA → MANTÉM → REALIZADO."
+        },
+        {
+          "kind": "heading",
+          "text": "RECEBO",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nSitua o início da assistência: origem, meio de transporte, acompanhante/equipe e condições iniciais\nrelevantes.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Situa o início da assistência: origem, meio de transporte, acompanhante/equipe e condições iniciais",
+            "relevantes."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\n“Recebo paciente proveniente do pronto atendimento, em maca, acompanhado pela equipe, monitorizado\ne em O₂ por máscara.”",
+          "lines": [
+            "NA PRÁTICA",
+            "“Recebo paciente proveniente do pronto atendimento, em maca, acompanhado pela equipe, monitorizado",
+            "e em O₂ por máscara.”"
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nConfirme identidade, alergias, terapias em curso e dispositivos no momento da transferência.",
+          "lines": [
+            "ATENÇÃO",
+            "Confirme identidade, alergias, terapias em curso e dispositivos no momento da transferência."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "REFERE",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nRegistra informação subjetiva relatada pelo paciente.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Registra informação subjetiva relatada pelo paciente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nUse linguagem fiel e, quando necessário, coloque a fala entre aspas: “refere ‘aperto no peito’ há cerca de\n20 minutos”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Use linguagem fiel e, quando necessário, coloque a fala entre aspas: “refere ‘aperto no peito’ há cerca de",
+            "20 minutos”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nSe o paciente não puder informar, registre a limitação e a fonte da informação.",
+          "lines": [
+            "ATENÇÃO",
+            "Se o paciente não puder informar, registre a limitação e a fonte da informação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "APRESENTA",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nDescreve o que é observado ou medido, preferencialmente em sequência cefalocaudal.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Descreve o que é observado ou medido, preferencialmente em sequência cefalocaudal."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nConsciência, respiração, circulação, dor, abdome, pele, mobilidade e outros achados, com valores exatos.",
+          "lines": [
+            "NA PRÁTICA",
+            "Consciência, respiração, circulação, dor, abdome, pele, mobilidade e outros achados, com valores exatos."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nEvite inferências diagnósticas e adjetivos vagos.",
+          "lines": [
+            "ATENÇÃO",
+            "Evite inferências diagnósticas e adjetivos vagos."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n16",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "16"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 17,
+      "title": "MANTÉM",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "MANTÉM",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nLista suportes e dispositivos presentes, com local, condição e dados relevantes.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Lista suportes e dispositivos presentes, com local, condição e dados relevantes."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEx.: “mantém CVC em jugular direita, curativo limpo e seco, sem hiperemia ou secreção observável”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Ex.: “mantém CVC em jugular direita, curativo limpo e seco, sem hiperemia ou secreção observável”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nInclua data de inserção apenas quando confirmada no prontuário ou identificação do dispositivo.",
+          "lines": [
+            "ATENÇÃO",
+            "Inclua data de inserção apenas quando confirmada no prontuário ou identificação do dispositivo."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "REALIZADO",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "O QUE SIGNIFICA\nRegistra cuidados e medicamentos executados, incluindo resposta.",
+          "lines": [
+            "O QUE SIGNIFICA",
+            "Registra cuidados e medicamentos executados, incluindo resposta."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "NA PRÁTICA\nEx.: “realizada mudança para decúbito lateral esquerdo, coxins posicionados; paciente tolerou sem\ndessaturação”.",
+          "lines": [
+            "NA PRÁTICA",
+            "Ex.: “realizada mudança para decúbito lateral esquerdo, coxins posicionados; paciente tolerou sem",
+            "dessaturação”."
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "ATENÇÃO\nNão omita intercorrência, pendência ou motivo de não realização.",
+          "lines": [
+            "ATENÇÃO",
+            "Não omita intercorrência, pendência ou motivo de não realização."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Regra prática do material institucional",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Anotar pelo menos uma vez por turno e sempre que necessário, seguindo o fluxo do serviço. A\nfrequência mínima institucional não limita o dever de registrar alterações, cuidados e respostas\nrelevantes imediatamente.",
+          "lines": [
+            "Anotar pelo menos uma vez por turno e sempre que necessário, seguindo o fluxo do serviço. A",
+            "frequência mínima institucional não limita o dever de registrar alterações, cuidados e respostas",
+            "relevantes imediatamente."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n17",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "17"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 18,
+      "title": "10. Exemplos práticos de anotações no CTI",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "10. Exemplos práticos de anotações no CTI",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Os modelos abaixo mostram estrutura e nível de detalhe. Devem ser adaptados ao paciente, ao\nsistema e ao protocolo local; nunca devem ser copiados sem avaliação.",
+          "lines": [
+            "Os modelos abaixo mostram estrutura e nível de detalhe. Devem ser adaptados ao paciente, ao",
+            "sistema e ao protocolo local; nunca devem ser copiados sem avaliação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Admissão",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "14:20 - Recebo paciente proveniente do centro cirúrgico, em maca, acompanhado por anestesista\ne equipe de enfermagem, monitorizado. Sonolento, desperta ao chamado, obedece a comandos\nsimples. Em máscara de O₂ a 5 L/min, SpO₂ 96%, FR 18 irpm; PA 112/68 mmHg, FC 88 bpm.\nMantém acesso venoso periférico em MSD, sem edema ou hiperemia, e SVD em sistema fechado,\ncom 120 mL de urina amarelo-clara. Pele sacral íntegra à inspeção. Realizada transferência para o\nleito com equipe, instalação de monitor e medidas de segurança. Enfermeira responsável\npresente na admissão. [identificação profissional]",
+          "lines": [
+            "14:20 - Recebo paciente proveniente do centro cirúrgico, em maca, acompanhado por anestesista",
+            "e equipe de enfermagem, monitorizado. Sonolento, desperta ao chamado, obedece a comandos",
+            "simples. Em máscara de O₂ a 5 L/min, SpO₂ 96%, FR 18 irpm; PA 112/68 mmHg, FC 88 bpm.",
+            "Mantém acesso venoso periférico em MSD, sem edema ou hiperemia, e SVD em sistema fechado,",
+            "com 120 mL de urina amarelo-clara. Pele sacral íntegra à inspeção. Realizada transferência para o",
+            "leito com equipe, instalação de monitor e medidas de segurança. Enfermeira responsável",
+            "presente na admissão. [identificação profissional]"
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Rotina do turno",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "08:10 - Refere dor em região abdominal, intensidade 6/10. Alerta e orientado, em ar ambiente,\nSpO₂ 97%, FR 19 irpm. Abdome distendido; mantém dreno em flanco direito, fixo, com 30 mL de\nconteúdo sero-hemático desde 06:00. Realizado posicionamento e administrado analgésico\nconforme prescrição. Enfermeira comunicada às 08:15. Às 08:50, paciente refere dor 2/10, sem\nnáusea. [identificação profissional]",
+          "lines": [
+            "08:10 - Refere dor em região abdominal, intensidade 6/10. Alerta e orientado, em ar ambiente,",
+            "SpO₂ 97%, FR 19 irpm. Abdome distendido; mantém dreno em flanco direito, fixo, com 30 mL de",
+            "conteúdo sero-hemático desde 06:00. Realizado posicionamento e administrado analgésico",
+            "conforme prescrição. Enfermeira comunicada às 08:15. Às 08:50, paciente refere dor 2/10, sem",
+            "náusea. [identificação profissional]"
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Medicação e resposta",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "10:00 - Glicemia capilar 248 mg/dL. Administrada insulina regular conforme prescrição, por via\nsubcutânea em abdome, após conferências. Paciente orientado quanto ao procedimento. Sem\nintercorrências imediatas. Enfermeira ciente do valor. [identificação profissional]",
+          "lines": [
+            "10:00 - Glicemia capilar 248 mg/dL. Administrada insulina regular conforme prescrição, por via",
+            "subcutânea em abdome, após conferências. Paciente orientado quanto ao procedimento. Sem",
+            "intercorrências imediatas. Enfermeira ciente do valor. [identificação profissional]"
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mudança clínica",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "16:42 - Paciente apresenta dispneia súbita, uso de musculatura acessória, SpO₂ 84% em cateter\nnasal 2 L/min, FR 32 irpm, FC 118 bpm. Cabeceira elevada e enfermeira/equipe médica acionadas\nimediatamente. Suporte de O₂ ajustado pela equipe conforme prescrição, com SpO₂ 93% às\n16:48. Permanece monitorizado. [identificação profissional]",
+          "lines": [
+            "16:42 - Paciente apresenta dispneia súbita, uso de musculatura acessória, SpO₂ 84% em cateter",
+            "nasal 2 L/min, FR 32 irpm, FC 118 bpm. Cabeceira elevada e enfermeira/equipe médica acionadas",
+            "imediatamente. Suporte de O₂ ajustado pela equipe conforme prescrição, com SpO₂ 93% às",
+            "16:48. Permanece monitorizado. [identificação profissional]"
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Recusa",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "Exemplo",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "18:30 - Oferecida higiene oral. Paciente recusa e refere “minha boca está dolorida”. Observada\nárea avermelhada em mucosa jugal direita, sem sangramento. Enfermeira comunicada às 18:34;\ncuidado adiado para avaliação e nova abordagem. [identificação profissional]",
+          "lines": [
+            "18:30 - Oferecida higiene oral. Paciente recusa e refere “minha boca está dolorida”. Observada",
+            "área avermelhada em mucosa jugal direita, sem sangramento. Enfermeira comunicada às 18:34;",
+            "cuidado adiado para avaliação e nova abordagem. [identificação profissional]"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n18",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "18"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 19,
+      "title": "11. Antes e depois: como tornar o registro útil",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "11. Antes e depois: como tornar o registro útil",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Evite",
+              "Prefira"
+            ],
+            [
+              "“Paciente bem.”",
+              "Melhor: alerta, orientado, sem queixas no momento; PA 118/74 mmHg,\nFC 76 bpm, SpO₂ 97% em ar ambiente."
+            ],
+            [
+              "“Diurese boa.”",
+              "Melhor: diurese de 350 mL no período, amarelo-clara, por SVD em\nsistema fechado."
+            ],
+            [
+              "“Acesso normal.”",
+              "Melhor: AVP em antebraço esquerdo, curativo limpo e seco, sem edema,\nhiperemia ou dor referida."
+            ],
+            [
+              "“Paciente agitado.”",
+              "Melhor: tenta retirar cateter nasal e levantar do leito, fala em tom\nelevado; desorientado quanto ao local."
+            ],
+            [
+              "“Feito curativo.”",
+              "Melhor: realizado curativo em região sacral conforme prescrição; lesão 2\nx 1 cm, leito avermelhado, pequena quantidade de exsudato seroso;\ncobertura aplicada."
+            ],
+            [
+              "“Médico ciente.”",
+              "Melhor: Dr(a). [nome] comunicado(a) às 14:12 sobre PA 82/48 mmHg;\navaliação realizada às 14:16 e conduta registrada."
+            ],
+            [
+              "“Não quis medicação.”",
+              "Melhor: paciente recusa medicação e refere “me deixa enjoado”;\norientado, enfermeira comunicada e dose não administrada conforme\nconduta."
+            ],
+            [
+              "“Sem alterações.”",
+              "Melhor: descreva os sistemas e dispositivos relevantes; “sem alterações”\nisolado não mostra o que foi avaliado."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Fórmula de uma boa anotação",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Horário + dado observado/relatado + cuidado/intervenção + resposta + comunicação +\nidentificação.",
+          "lines": [
+            "Horário + dado observado/relatado + cuidado/intervenção + resposta + comunicação +",
+            "identificação."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n19",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "19"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 20,
+      "title": "12. Checklist antes de finalizar o registro",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "12. Checklist antes de finalizar o registro",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "☐ Estou no prontuário do paciente correto?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ A data e o horário correspondem ao momento real?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Diferenciei o que o paciente referiu do que observei?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Usei valores, unidades, local e aspecto quando possível?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Registrei o cuidado realizado e a resposta?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Identifiquei alterações, pendências, recusas ou motivo de não realização?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Registrei quem foi comunicado e em que horário?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Evitei julgamento, rótulo e abreviação não padronizada?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Revisei erros de paciente, medicamento, via, dispositivo e lateralidade?"
+        },
+        {
+          "kind": "text",
+          "text": "☐ Assinei/autentiquei com minha própria identificação profissional?"
+        },
+        {
+          "kind": "heading",
+          "text": "Pergunta final",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Outro profissional, lendo apenas esta anotação, consegue compreender o que aconteceu, o que\nfoi feito e como o paciente respondeu?",
+          "lines": [
+            "Outro profissional, lendo apenas esta anotação, consegue compreender o que aconteceu, o que",
+            "foi feito e como o paciente respondeu?"
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Exercícios de fixação",
+          "level": 3
+        },
+        {
+          "kind": "heading",
+          "text": "1. Reescreva",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "“Paciente confuso, muito ruim, médico avisado.” Inclua comportamento observável, valores, horário,\nação e comunicação.",
+          "lines": [
+            "“Paciente confuso, muito ruim, médico avisado.” Inclua comportamento observável, valores, horário,",
+            "ação e comunicação."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "2. Diferencie",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Marque quais itens pertencem à anotação do técnico e quais exigem evolução/decisão do enfermeiro."
+        },
+        {
+          "kind": "heading",
+          "text": "3. Organize",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Coloque em ordem: Realizado, Recebo, Mantém, Refere, Apresenta."
+        },
+        {
+          "kind": "heading",
+          "text": "4. Analise",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Uma medicação foi checada, mas não administrada. Quais riscos existem e como corrigir o fluxo?"
+        },
+        {
+          "kind": "heading",
+          "text": "5. Simule",
+          "level": 3
+        },
+        {
+          "kind": "text",
+          "text": "Crie uma anotação de paciente ventilado com mudança de SpO₂, aspiração, comunicação e resposta."
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n20",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "20"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 21,
+      "title": "Gabarito orientador",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Gabarito orientador",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "1. Deve conter achados concretos (por exemplo, desorientação, tentativa de sair do leito, Glasgow se\naplicável), sinais vitais, horário, medidas de segurança, profissional comunicado e resposta.",
+          "lines": [
+            "1. Deve conter achados concretos (por exemplo, desorientação, tentativa de sair do leito, Glasgow se",
+            "aplicável), sinais vitais, horário, medidas de segurança, profissional comunicado e resposta."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "2. O técnico registra observações, cuidados, checagem e respostas. A evolução clínica no Processo de\nEnfermagem, diagnóstico e prescrição são do enfermeiro.",
+          "lines": [
+            "2. O técnico registra observações, cuidados, checagem e respostas. A evolução clínica no Processo de",
+            "Enfermagem, diagnóstico e prescrição são do enfermeiro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "3. Admissão: Recebo → Refere → Apresenta → Mantém → Realizado."
+        },
+        {
+          "kind": "text",
+          "text": "4. A checagem incorreta compromete a segurança. Comunicar imediatamente, seguir correção\ninstitucional, registrar o fato e nunca ocultar o erro.",
+          "lines": [
+            "4. A checagem incorreta compromete a segurança. Comunicar imediatamente, seguir correção",
+            "institucional, registrar o fato e nunca ocultar o erro."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "5. Deve reconstruir a sequência: condição inicial, valores, sinais observados, cuidado realizado dentro\nda competência, profissionais acionados e resposta.",
+          "lines": [
+            "5. Deve reconstruir a sequência: condição inicial, valores, sinais observados, cuidado realizado dentro",
+            "da competência, profissionais acionados e resposta."
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": "Mapa-resumo do registro seguro",
+          "level": 3
+        },
+        {
+          "kind": "table",
+          "rows": [
+            [
+              "Etapa",
+              "Pergunta-chave"
+            ],
+            [
+              "1. Identifique",
+              "Paciente, data, hora e autoria."
+            ],
+            [
+              "2. Observe",
+              "Dados subjetivos e objetivos, separados."
+            ],
+            [
+              "3. Faça",
+              "Cuidado, medicação ou medida de segurança."
+            ],
+            [
+              "4. Reavalie",
+              "Resposta e tendência."
+            ],
+            [
+              "5. Comunique",
+              "Alteração, profissional e horário."
+            ],
+            [
+              "6. Registre",
+              "Cronologia, precisão e sigilo."
+            ]
+          ],
+          "headerRows": [
+            0
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n21",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "21"
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 22,
+      "title": "Referências e materiais integrados",
+      "category": "Evolução e anotação de enfermagem",
+      "blocks": [
+        {
+          "kind": "heading",
+          "text": "Referências e materiais integrados",
+          "role": "page-title",
+          "level": 2
+        },
+        {
+          "kind": "text",
+          "text": "Consultadas em 23/09/2026. A prática deve seguir as normas vigentes e o protocolo institucional."
+        },
+        {
+          "kind": "text",
+          "text": "Material da professora integrado: MARTELLI, Bruna. Anotação de Enfermagem. Material de aula fornecido pelo usuário. Conteúdo\nreorganizado no capítulo “Padrão institucional para registros e anotações de enfermagem”.",
+          "lines": [
+            "Material da professora integrado: MARTELLI, Bruna. Anotação de Enfermagem. Material de aula fornecido pelo usuário. Conteúdo",
+            "reorganizado no capítulo “Padrão institucional para registros e anotações de enfermagem”."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Material visual fornecido pelo usuário: 350 mapas mentais UTI atualizado, páginas 25 e 26. Os mapas são auxiliares de revisão e foram\nacompanhados de leitura crítica.",
+          "lines": [
+            "Material visual fornecido pelo usuário: 350 mapas mentais UTI atualizado, páginas 25 e 26. Os mapas são auxiliares de revisão e foram",
+            "acompanhados de leitura crítica."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Resolução nº 736/2024 - Implementação do Processo de Enfermagem.\nhttps://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/",
+          "lines": [
+            "COFEN. Resolução nº 736/2024 - Implementação do Processo de Enfermagem.",
+            "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Resolução nº 754/2024 - Prontuário eletrônico e registros de enfermagem.\nhttps://www.cofen.gov.br/resolucao-cofen-no-754-de-16-de-maio-de-2024/",
+          "lines": [
+            "COFEN. Resolução nº 754/2024 - Prontuário eletrônico e registros de enfermagem.",
+            "https://www.cofen.gov.br/resolucao-cofen-no-754-de-16-de-maio-de-2024/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Guia de Recomendações para Registros de Enfermagem no Prontuário.\nhttps://www.cofen.gov.br/wp-content/uploads/2016/08/Guia-de-Recomenda%C3%A7%C3%B5es-CTLN-Vers%C3%A3o-Web.pdf",
+          "lines": [
+            "COFEN. Guia de Recomendações para Registros de Enfermagem no Prontuário.",
+            "https://www.cofen.gov.br/wp-content/uploads/2016/08/Guia-de-Recomenda%C3%A7%C3%B5es-CTLN-Vers%C3%A3o-Web.pdf"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "COFEN. Recomendações para registros de enfermagem.\nhttps://www.cofen.gov.br/recomendacoes-para-registro-de-enfermagem-no-prontuario-do-paciente-e-outros-documentos-de-enfermage\nm/",
+          "lines": [
+            "COFEN. Recomendações para registros de enfermagem.",
+            "https://www.cofen.gov.br/recomendacoes-para-registro-de-enfermagem-no-prontuario-do-paciente-e-outros-documentos-de-enfermage",
+            "m/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BRASIL. Lei nº 7.498/1986 - Exercício profissional da Enfermagem.\nhttps://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/",
+          "lines": [
+            "BRASIL. Lei nº 7.498/1986 - Exercício profissional da Enfermagem.",
+            "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BRASIL. Decreto nº 94.406/1987 - Regulamentação da Lei nº 7.498/1986.\nhttps://www.cofen.gov.br/decreto-n-9440687/",
+          "lines": [
+            "BRASIL. Decreto nº 94.406/1987 - Regulamentação da Lei nº 7.498/1986.",
+            "https://www.cofen.gov.br/decreto-n-9440687/"
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Ministério da Saúde. Proteção de dados pessoais e LGPD.\nhttps://www.gov.br/saude/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados-pessoais",
+          "lines": [
+            "Ministério da Saúde. Proteção de dados pessoais e LGPD.",
+            "https://www.gov.br/saude/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados-pessoais"
+          ]
+        },
+        {
+          "kind": "alert",
+          "text": "Aviso educativo",
+          "runs": [
+            [
+              {
+                "text": "Aviso educativo",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Esta apostila não substitui treinamento, protocolo institucional, supervisão do enfermeiro ou\navaliação clínica. Em divergência, siga a norma vigente e o fluxo do serviço.",
+          "lines": [
+            "Esta apostila não substitui treinamento, protocolo institucional, supervisão do enfermeiro ou",
+            "avaliação clínica. Em divergência, siga a norma vigente e o fluxo do serviço."
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO\n22",
+          "role": "footer",
+          "lines": [
+            "APOSTILA • EVOLUÇÃO E ANOTAÇÃO DE ENFERMAGEM NO CTI ADULTO",
+            "22"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/",
+          "label": "https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/resolucao-cofen-no-754-de-16-de-maio-de-2024/",
+          "label": "https://www.cofen.gov.br/resolucao-cofen-no-754-de-16-de-maio-de-2024/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/wp-content/uploads/2016/08/Guia-de-Recomenda%C3%A7%C3%B5es-CTLN-Vers%C3%A3o-Web.pdf",
+          "label": "https://www.cofen.gov.br/wp-content/uploads/2016/08/Guia-de-Recomenda%C3%A7%C3%B5es-CTLN-Vers%C3%A3o-Web.pdf"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/recomendacoes-para-registro-de-enfermagem-no-prontuario-do-paciente-e-outros-documentos-de-enfermagem/",
+          "label": "https://www.cofen.gov.br/recomendacoes-para-registro-de-enfermagem-no-prontuario-do-paciente-e-outros-documentos-de-enfermage"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/recomendacoes-para-registro-de-enfermagem-no-prontuario-do-paciente-e-outros-documentos-de-enfermagem/",
+          "label": "m/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/",
+          "label": "https://www.cofen.gov.br/lei-n-749886-de-25-de-junho-de-1986/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.cofen.gov.br/decreto-n-9440687/",
+          "label": "https://www.cofen.gov.br/decreto-n-9440687/"
+        },
+        {
+          "kind": "external",
+          "href": "https://www.gov.br/saude/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados-pessoais",
+          "label": "https://www.gov.br/saude/pt-br/acesso-a-informacao/privacidade-e-protecao-de-dados-pessoais"
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Capa",
+      "start": 1,
+      "end": 1
+    },
+    {
+      "title": "Como usar esta apostila",
+      "start": 2,
+      "end": 2
+    },
+    {
+      "title": "1. Registro de enfermagem: por que ele importa",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "title": "2. Anotação, evolução, checagem e comunicação",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "title": "Comparação rápida",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "title": "3. Características de um registro de qualidade",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "title": "4. O que o técnico de enfermagem deve registrar no CTI",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "title": "Eliminações e balanço",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "title": "Mapa visual • Processo de Enfermagem no paciente crítico",
+      "start": 9,
+      "end": 9
+    },
+    {
+      "title": "5. Avaliação organizada da cabeça aos pés",
+      "start": 10,
+      "end": 10
+    },
+    {
+      "title": "Pele, mobilidade e dispositivos",
+      "start": 11,
+      "end": 11
+    },
+    {
+      "title": "6. Registros em situações de alto risco",
+      "start": 12,
+      "end": 12
+    },
+    {
+      "title": "Parada cardiorrespiratória",
+      "start": 13,
+      "end": 13
+    },
+    {
+      "title": "7. Papel, prontuário eletrônico e correções",
+      "start": 14,
+      "end": 14
+    },
+    {
+      "title": "8. Sigilo, privacidade e LGPD",
+      "start": 15,
+      "end": 15
+    },
+    {
+      "title": "9. Padrão institucional para registros e anotações de enfermagem",
+      "start": 16,
+      "end": 16
+    },
+    {
+      "title": "MANTÉM",
+      "start": 17,
+      "end": 17
+    },
+    {
+      "title": "10. Exemplos práticos de anotações no CTI",
+      "start": 18,
+      "end": 18
+    },
+    {
+      "title": "11. Antes e depois: como tornar o registro útil",
+      "start": 19,
+      "end": 19
+    },
+    {
+      "title": "12. Checklist antes de finalizar o registro",
+      "start": 20,
+      "end": 20
+    },
+    {
+      "title": "Gabarito orientador",
+      "start": 21,
+      "end": 21
+    },
+    {
+      "title": "Referências e materiais integrados",
+      "start": 22,
+      "end": 22
+    }
+  ]
+}

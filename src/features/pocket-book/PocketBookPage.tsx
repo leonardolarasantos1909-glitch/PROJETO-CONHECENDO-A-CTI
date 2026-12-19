@@ -162,7 +162,7 @@ function ReadingFigure({ block, query }: { block: FigureBlock; query: string }) 
   );
 }
 
-function ReadingBlock({ block, query, headingId, tableLabel, references }: {
+export function ReadingBlock({ block, query, headingId, tableLabel, references }: {
   block: Block; query: string; headingId: string; tableLabel: string; references: ExternalLink[];
 }) {
   if (block.kind === "table") return <ReadingTable block={block} query={query} label={tableLabel} />;
