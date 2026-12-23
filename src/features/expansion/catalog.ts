@@ -1,5 +1,6 @@
 export const expansionTools = [
   { id: "anotacoes", title: "Central de Anotações", detail: "Gere um registro fictício a partir dos dados informados.", terms: "anotação inteligente revisor registro procedimentos", href: "#plantao/anotacoes" },
+  { id: "curativos", title: "Feridas e curativos", detail: "Treine a observação e a comunicação em um caso fictício e consulte a apostila.", terms: "feridas curativos pele lesão observação registro", href: "#plantao/curativos" },
   { id: "intercorrencias", title: "Central de Intercorrências", detail: "Reúna os achados observados e pratique a comunicação.", terms: "hipotensão dessaturação febre evento reação", href: "#plantao/intercorrencias" },
   { id: "passagem", title: "Passagem de plantão", detail: "Organize o resumo da internação, o estado atual e as pendências.", terms: "handoff transferência comunicação", href: "#plantao/passagem" },
   { id: "sbar", title: "Comunicação SBAR", detail: "Estruture situação, antecedentes, avaliação e solicitação.", terms: "SBAR ISBAR comunicação equipe", href: "#plantao/sbar" },

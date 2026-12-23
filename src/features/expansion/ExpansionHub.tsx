@@ -8,6 +8,7 @@ import { RecordCenter, StructuredRecord } from "./Records";
 import { handoffFields, sbarFields } from "./note-model";
 import { PcrPractice } from "./PcrPractice";
 import { Scenarios } from "./Scenarios";
+import { WoundTraining } from "./WoundTraining";
 import { ClinicalExpansion } from "./ClinicalExpansion";
 import "./expansion.css";
 
@@ -28,6 +29,7 @@ const simulation = [
   { title: "Casos do CTI Neuro", href: "#neuro/casos" },
   { title: "Casos do CTI Área 3", href: "#area-3/ferramentas/casos" },
   { title: "Simulação de acessos vasculares", href: "#acessos-vasculares/simulador" },
+  { title: "Treino de feridas e curativos", href: "#plantao/curativos" },
   { title: "Treino de anotações", href: "#plantao/anotacoes/treino" },
   { title: "Treino de passagem de plantão", href: "#plantao/passagem" },
   { title: "Treino de admissão", href: "#plantao/admissao" },
@@ -85,6 +87,7 @@ export default function ExpansionHub({ route, section, subpage }: { route: "plan
     {tool && <p className="expansion-alert">Use apenas dados fictícios. Esta ferramenta é educacional e não substitui o prontuário nem os fluxos institucionais.</p>}
     {simulationMode ? <>{section === "pcr" ? <PcrPractice /> : <Scenarios />}<ExpansionLinks items={simulation} /></>
       : !tool ? <PlantaoHome />
+      : tool.id === "curativos" ? <WoundTraining />
       : tool.id === "anotacoes" ? <RecordCenter mode={subpage} />
       : tool.id === "sbar" ? <StructuredRecord title="Estruturar SBAR" fields={sbarFields} />
       : tool.id === "passagem" ? <StructuredRecord title="Estruturar passagem de plantão" fields={handoffFields} />
